@@ -1,10 +1,10 @@
-# Contributing to awesome-seed-audio-1.0-usecases
+# Contributing to the Seed Audio guide
 
-Thank you for helping improve this Seed-Audio 1.0 usecase repository.
+The current guide covers Seed Audio 1.5. The historical archive preserves the Seed Audio 1.0 collection.
 
 ## What We Accept
 
-We accept public, source-linked Seed-Audio 1.0 cases with concrete evidence:
+We accept public, source-linked Seed Audio 1.5 cases with concrete evidence:
 
 - narration, dubbing, voiceover, or audiobook workflows
 - audio-first video generation workflows
@@ -23,7 +23,7 @@ Every proposed case must include:
 - usage takeaway
 - source-grounded notes
 - type: Demo, Tutorial, Evaluation, Integration, Benchmark, or Limit
-- publication date in `YYYY-MM-DD`
+- publication date in `YYYY-MM-DD`, or a labeled date of observation for an undated source
 
 ## Repository Policy
 

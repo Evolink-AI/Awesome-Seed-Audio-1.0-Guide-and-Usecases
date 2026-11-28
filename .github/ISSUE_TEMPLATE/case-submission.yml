@@ -1,5 +1,5 @@
-name: Submit a Seed-Audio 1.0 case
-description: Suggest a public, source-linked Seed-Audio 1.0 use case for this repository.
+name: Submit a Seed Audio 1.5 case
+description: Suggest a public, source-linked Seed Audio 1.5 use case for this repository.
 title: "Case submission: "
 labels:
   - case-submission
@@ -53,7 +53,7 @@ body:
     attributes:
       label: Submission checks
       options:
-        - label: The source is public and directly related to Seed-Audio 1.0.
+        - label: The source is public and directly related to Seed Audio 1.5.
           required: true
         - label: The submission does not include raw exports, private datasets, or local file paths.
           required: true

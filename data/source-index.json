@@ -146,5 +146,20 @@
     "run_id": "20260722-seed-audio-recurring-update",
     "query": "\"seed audio\"",
     "lookback_hours": 48
+  },
+  {
+    "id": "seed-audio-1-5-guide-sources",
+    "type": "public_provider_sources",
+    "model_version": "1.5",
+    "outputs": [
+      "data/use-cases-1.5.json",
+      "data/seed-audio-1.5-locales.json",
+      "README.md"
+    ],
+    "source_urls": [
+      "https://github.com/byteplus-sa/ComfyUI-BytePlus-ModelArk/releases/tag/v0.13.0",
+      "https://www.pippit.ai/tools/seed-audio-1-5-cinematic",
+      "https://popcraft.ai/models/seed-audio-1-5"
+    ]
   }
 ]

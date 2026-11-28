@@ -4,8 +4,8 @@
     "scripts": "public-tracked"
   },
   "banner_policy": {
-    "mode": "shared-r2",
-    "source": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo/Awesome-Seed-Audio-1.0-Guide-and-Usecases/images/en.png",
+    "mode": "shared-local",
+    "source": "images/seed-audio-1-5.png",
     "width": 760,
     "required_readmes": 11
   },
@@ -23,16 +23,12 @@
       "README_zh-CN.md": "案例",
       "README_zh-TW.md": "案例"
     },
-    "anchor_prefix": "case",
-    "section_anchor": "",
+    "anchor_prefix": "seed-audio-1-5-case",
+    "section_anchor": "scene-audio",
     "numbering_order": "document",
-    "menu_policy": "category",
+    "menu_policy": "per-case",
     "category_anchors": [
-      "audio-first-video",
-      "audio-drama-scene-generation",
-      "voice-reference-character-casting",
-      "tool-provider-integrations",
-      "social-narration-foley-cost-tests"
+      "scene-audio"
     ]
   },
   "requirements": {
@@ -41,7 +37,7 @@
     "localized_title_translation_exempt_numbers": []
   },
   "structured_data": {
-    "path": "data/use-cases.json",
+    "path": "data/use-cases-1.5.json",
     "items_key": "cases",
     "source_field": "source_url"
   }

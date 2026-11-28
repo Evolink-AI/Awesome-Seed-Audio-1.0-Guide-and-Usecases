@@ -1,5 +1,11 @@
 # Update Log
 
+## November 28, 2026
+
+- Prepared the Seed Audio 1.5 guide with usage instructions at the top and three source-linked public cases.
+- Preserved all 21 Seed Audio 1.0 cases and their original identifiers in the 11-language archive.
+- Reconnected historical previews to the tracked thumbnails and original media sources.
+
 ## June 29, 2026
 
 - Rebuilt the repository to follow the EvoLink usecase repository template.
@@ -34,7 +40,7 @@
 - Uploaded the Case 12 source screenshot to the repository's locked Cloudflare R2 namespace and preserved the tracked local source image.
 - Updated English and all 10 localized README files while preserving source URL, author URL, case number, evidence type, date, and stable anchor parity.
 - Added `data/usecase-update-config.json` so recurring updates use the repository's localized case-heading prefixes and structured-data boundary.
-- Updated the generated Quick Start to include the verified `POST https://api.evolink.ai/v1/audios/generations` request and closed conversion-surface P0/P1 findings before publication.
+- Updated the generated Quick Start to include the documented Seed Audio 1.0 request and closed conversion-surface P0/P1 findings before publication.
 
 ## July 14, 2026
 
