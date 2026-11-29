@@ -8,6 +8,7 @@ from datetime import date
 from pathlib import Path
 from urllib.parse import urlsplit
 import re
+import struct
 import sys
 
 sys.dont_write_bytecode = True
@@ -102,6 +103,16 @@ def main() -> int:
     banner = config["banner_policy"]["source"]
     if config["banner_policy"]["mode"] != "shared-r2" or not banner.startswith("https://") or ".r2.dev/github-repo-media/" not in banner:
         errors.append("The 1.5 cover must have a configured shared R2 URL")
+    try:
+        with (ROOT / "images/seed-audio-1-5.png").open("rb") as cover:
+            header = cover.read(24)
+        if len(header) != 24 or header[:16] != b"\x89PNG\r\n\x1a\n\x00\x00\x00\rIHDR":
+            raise ValueError("invalid PNG header")
+        width, height = struct.unpack(">II", header[16:])
+        if height == 0 or 2 * width != 5 * height:
+            errors.append(f"The 1.5 cover must have a 5:2 aspect ratio, found {width}x{height}")
+    except (OSError, ValueError):
+        errors.append("The 1.5 cover must be a readable PNG")
 
     for locale, entry in LOCALES.items():
         filename = entry["file"]
