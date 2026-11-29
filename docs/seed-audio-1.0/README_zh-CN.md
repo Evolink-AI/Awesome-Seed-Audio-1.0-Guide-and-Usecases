@@ -290,7 +290,7 @@
 - 实际流程：用 Midjourney 做角色和擂台素材，生成多条 Seedance 打斗片段并剪出最强片段，导出成片音频，交给 GPT-5.6 按画面写解说，再用包含时长、声线、环境、时间轴提示和 negative 约束的 Seed Audio 提示词生成解说。
 - 注意事项：作者说大约试了十次，时序仍未完全贴合，因此这更适合作为 Evaluation；预计还要继续改 prompt 或做手动同步。
 
-[![案例 13 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-13.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-13.mp4)
+[![案例 13 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-13.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-13-timing-fixed.mp4)
 
 [打开视频播放页](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-13.html)
 

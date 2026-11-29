@@ -290,7 +290,7 @@ Seed-Audio 1.0 の高シグナルなユースケース集です。
 - 実用ワークフロー: Midjourney でキャラクターとリング素材を作り、複数の Seedance 格闘パスを生成して強い部分を編集でつなぎ、完成音声を抽出し、GPT-5.6 に映像から実況を書かせたうえで、尺、声質、環境、タイムライン cue、negative 制約を含む Seed Audio prompt を作成します。
 - 注意点: 作者はおよそ 10 回試してもタイミングが完全には合わなかったと述べています。したがってこれは Tutorial ではなく Evaluation として扱い、prompt の再調整や手動同期を前提にしてください。
 
-[![ケース 13 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-13.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-13.mp4)
+[![ケース 13 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-13.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-13-timing-fixed.mp4)
 
 [動画再生ページを開く](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-13.html)
 

@@ -290,7 +290,7 @@ Tür: Tutorial | Tarih: 2026-07-12
 - Pratik iş akışı: Karakterleri ve ringi Midjourney'de oluşturun, birden çok Seedance dövüş geçişi üretin, en güçlü anları kurgulayın, son sesi çıkarın, GPT-5.6'ya klibe göre anlatım yazdırın ve ardından süre, ses tonu, ambiyans, zaman çizgisi cue'ları ve negative kısıtları içeren bir Seed Audio promptu kurun.
 - Dikkat noktaları: Kaynağa göre yaklaşık on denemeden sonra bile zamanlama tam oturmuyor. Bu yüzden bunu Tutorial değil Evaluation olarak ele alın; ek prompt iyileştirmesi veya manuel senkron bekleyin.
 
-[![Vaka 13 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-13.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-13.mp4)
+[![Vaka 13 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-13.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-13-timing-fixed.mp4)
 
 [Video oynatma sayfasını aç](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-13.html)
 

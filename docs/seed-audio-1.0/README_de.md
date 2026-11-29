@@ -290,7 +290,7 @@ Typ: Tutorial | Datum: 2026-07-12
 - Praktischer Workflow: Erstellen Sie Figuren und Ring in Midjourney, generieren Sie mehrere Seedance-Kampfpässe, schneiden Sie die stärksten Momente zusammen, extrahieren Sie das finale Audio, lassen Sie GPT-5.6 den Kommentar aus dem Clip schreiben und formulieren Sie anschließend einen Seed-Audio-Prompt mit Dauer, Stimme, Ambiente, Timeline-Cues und negative Constraints.
 - Worauf zu achten ist: Laut Quelle passte das Timing selbst nach etwa zehn Versuchen nicht exakt. Behandeln Sie den Fall deshalb als Evaluation statt als Tutorial und rechnen Sie mit weiterem Prompt-Tuning oder manueller Synchronisation.
 
-[![Fall 13 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-13.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-13.mp4)
+[![Fall 13 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-13.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-13-timing-fixed.mp4)
 
 [Video-Wiedergabeseite oeffnen](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-13.html)
 

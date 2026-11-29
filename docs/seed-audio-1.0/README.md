@@ -290,7 +290,7 @@ Type: Tutorial | Date: 2026-07-12
 - Practical workflow: create character and ring assets in Midjourney, generate multiple Seedance fight passes, edit the strongest segments together, extract the audio, ask GPT-5.6 to write the fight commentary from the finished clip, then prompt Seed Audio with duration, voice, ambience, timeline cues, and negative constraints.
 - Watch-outs: The author says roughly ten Seed Audio attempts still did not match the requested timing exactly, so keep this as an evaluation workflow and expect extra prompt refinement or manual sync work.
 
-[![Case 13 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-13.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-13.mp4)
+[![Case 13 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-13.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-13-timing-fixed.mp4)
 
 [Open video playback page](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-13.html)
 

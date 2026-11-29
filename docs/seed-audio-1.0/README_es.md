@@ -290,7 +290,7 @@ Tipo: Tutorial | Fecha: 2026-07-12
 - Flujo práctico: Cree personajes y ring en Midjourney, genere varias pasadas de pelea en Seedance, monte los mejores momentos, extraiga el audio final, pida a GPT-5.6 que redacte la narración según la acción y luego construya un prompt de Seed Audio con duración, voz, ambiente, marcas temporales y restricciones negative.
 - Precauciones: El autor afirma que, incluso tras unas diez generaciones, el timing no coincidía exactamente como quería. Trátelo como Evaluation, no como Tutorial, y espere más refinamiento de prompt o sincronización manual.
 
-[![Caso 13 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-13.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-13.mp4)
+[![Caso 13 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-13.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-13-timing-fixed.mp4)
 
 [Abrir página de reproducción de video](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-13.html)
 

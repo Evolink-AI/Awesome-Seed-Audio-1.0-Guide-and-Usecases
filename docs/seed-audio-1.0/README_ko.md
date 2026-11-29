@@ -290,7 +290,7 @@ Seed-Audio 1.0의 신뢰도 높은 사용 사례 저장소입니다.
 - 실제 워크플로: Midjourney로 캐릭터와 링 자산을 만들고, 여러 Seedance 격투 패스를 생성해 가장 강한 장면만 편집으로 묶고, 완성 오디오를 추출한 뒤 GPT-5.6이 영상 기반 해설을 쓰게 하며, 길이, 음성 톤, 환경, 타임라인 cue, negative 제약을 포함한 Seed Audio prompt로 해설을 생성합니다.
 - 주의점: 작성자는 약 10번 시도해도 원하는 타이밍에 완전히 맞지 않았다고 말합니다. 따라서 Tutorial이 아니라 Evaluation으로 취급하고, 추가 prompt 조정이나 수동 싱크 작업을 예상해야 합니다.
 
-[![사례 13 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-13.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-13.mp4)
+[![사례 13 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-13.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-13-timing-fixed.mp4)
 
 [동영상 재생 페이지 열기](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-13.html)
 
