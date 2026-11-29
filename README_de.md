@@ -144,7 +144,7 @@ Typ: Demo | Datum: 2026-11-28
 
 **Erstellen Sie einen Audio-First-Video-Workflow, bei dem Dialoge mit mehreren Sprechern und Hintergrundeffekte die spätere Videoerstellung leiten.**
 
-[Den vollständigen archivierten Fall lesen](docs/seed-audio-1.0/README_de.md#case-1)
+[Seed Audio 1.0 – Anwendungsfall](docs/seed-audio-1.0/README_de.md#case-1)
 
 Typ: Tutorial | Datum: 2026-06-26
 
@@ -155,7 +155,7 @@ Typ: Tutorial | Datum: 2026-06-26
 
 **Testen Sie, ob Seed-Audio 1.0 Timing- und Konsistenzprobleme in Videogeschichten mit mehreren Clips reduzieren kann.**
 
-[Den vollständigen archivierten Fall lesen](docs/seed-audio-1.0/README_de.md#case-2)
+[Seed Audio 1.0 – Anwendungsfall](docs/seed-audio-1.0/README_de.md#case-2)
 
 Typ: Evaluation | Datum: 2026-06-25
 
@@ -166,7 +166,7 @@ Typ: Evaluation | Datum: 2026-06-25
 
 **Strukturieren Sie einen dreistufigen Workflow: Audio generieren, ein Key Visual erstellen und dann beides als Seedance-Referenzen verwenden.**
 
-[Den vollständigen archivierten Fall lesen](docs/seed-audio-1.0/README_de.md#case-3)
+[Seed Audio 1.0 – Anwendungsfall](docs/seed-audio-1.0/README_de.md#case-3)
 
 Typ: Tutorial | Datum: 2026-06-27
 
@@ -177,7 +177,7 @@ Typ: Tutorial | Datum: 2026-06-27
 
 **Evaluieren Sie Seed-Audio 1.0 für kompakte Hörspielszenen mit mehreren Stimmen, Ambiente und Hintergrundmusik.**
 
-[Den vollständigen archivierten Fall lesen](docs/seed-audio-1.0/README_de.md#case-4)
+[Seed Audio 1.0 – Anwendungsfall](docs/seed-audio-1.0/README_de.md#case-4)
 
 Typ: Tutorial | Datum: 2026-06-28
 
@@ -188,7 +188,7 @@ Typ: Tutorial | Datum: 2026-06-28
 
 **Testen Sie das sprachliche Denken auf Szenenebene, wobei Seed-Audio Dialoge, Darbietungen und unterschiedliche Charakterstimmen generiert.**
 
-[Den vollständigen archivierten Fall lesen](docs/seed-audio-1.0/README_de.md#case-5)
+[Seed Audio 1.0 – Anwendungsfall](docs/seed-audio-1.0/README_de.md#case-5)
 
 Typ: Demo | Datum: 2026-06-27
 
@@ -199,7 +199,7 @@ Typ: Demo | Datum: 2026-06-27
 
 **Evaluieren Sie Referenz-Sprachworkflows für wiederkehrende MC- oder Serienkommentare vor der nachgelagerten Videogenerierung.**
 
-[Den vollständigen archivierten Fall lesen](docs/seed-audio-1.0/README_de.md#case-6)
+[Seed Audio 1.0 – Anwendungsfall](docs/seed-audio-1.0/README_de.md#case-6)
 
 Typ: Tutorial | Datum: 2026-06-27
 
@@ -210,7 +210,7 @@ Typ: Tutorial | Datum: 2026-06-27
 
 **Evaluieren Sie Seed-Audio 1.0 als Teil eines Assistenten-nativen kreativen Arbeitsbereichs für Voiceover, Stimmklonen und Synchronisation.**
 
-[Den vollständigen archivierten Fall lesen](docs/seed-audio-1.0/README_de.md#case-7)
+[Seed Audio 1.0 – Anwendungsfall](docs/seed-audio-1.0/README_de.md#case-7)
 
 Typ: Integration | Datum: 2026-06-27
 
@@ -221,7 +221,7 @@ Typ: Integration | Datum: 2026-06-27
 
 **Bewerten Sie die japanische Sprache, die Emotionsverfolgung, die Präzision des Referenzaudios und das Risiko hoher synthetischer Töne.**
 
-[Den vollständigen archivierten Fall lesen](docs/seed-audio-1.0/README_de.md#case-8)
+[Seed Audio 1.0 – Anwendungsfall](docs/seed-audio-1.0/README_de.md#case-8)
 
 Typ: Evaluation | Datum: 2026-06-26
 
@@ -232,7 +232,7 @@ Typ: Evaluation | Datum: 2026-06-26
 
 **Testen Sie Social-Story-Erzählformate, bei denen Textbeiträge zu Audio-First-Unterhaltung werden.**
 
-[Den vollständigen archivierten Fall lesen](docs/seed-audio-1.0/README_de.md#case-9)
+[Seed Audio 1.0 – Anwendungsfall](docs/seed-audio-1.0/README_de.md#case-9)
 
 Typ: Demo | Datum: 2026-06-29
 
@@ -243,7 +243,7 @@ Typ: Demo | Datum: 2026-06-29
 
 **Bewerten Sie das Referenzbild-Audio als frühe Charakter-Stimmenbesetzung, nicht als endgültige Stimm-Lock-Produktion.**
 
-[Den vollständigen archivierten Fall lesen](docs/seed-audio-1.0/README_de.md#case-10)
+[Seed Audio 1.0 – Anwendungsfall](docs/seed-audio-1.0/README_de.md#case-10)
 
 Typ: Evaluation | Datum: 2026-06-26
 
@@ -254,7 +254,7 @@ Typ: Evaluation | Datum: 2026-06-26
 
 **Evaluieren Sie Seed-Audio 1.0 als kostengünstige Iterationsschicht für Sprachausgabe und Geräusche, bevor Sie sich auf die Videogenerierung festlegen.**
 
-[Den vollständigen archivierten Fall lesen](docs/seed-audio-1.0/README_de.md#case-11)
+[Seed Audio 1.0 – Anwendungsfall](docs/seed-audio-1.0/README_de.md#case-11)
 
 Typ: Evaluation | Datum: 2026-06-25
 
@@ -265,7 +265,7 @@ Typ: Evaluation | Datum: 2026-06-25
 
 **Trennen Sie Musik, Soundeffekte und Stimme in eigene Durchläufe und lassen Sie Claude das Audio in Premiere montieren, während Timing und Fades manuell steuerbar bleiben.**
 
-[Den vollständigen archivierten Fall lesen](docs/seed-audio-1.0/README_de.md#case-12)
+[Seed Audio 1.0 – Anwendungsfall](docs/seed-audio-1.0/README_de.md#case-12)
 
 Typ: Tutorial | Datum: 2026-07-12
 
@@ -276,7 +276,7 @@ Typ: Tutorial | Datum: 2026-07-12
 
 **Verwenden Sie einen fertigen Seedance-Schnitt als Seed-Audio-Referenz, schreiben Sie daraus zeitcodierten Kampfkommentar und behandeln Sie Timing-Abgleich als zentrales Evaluationsrisiko.**
 
-[Den vollständigen archivierten Fall lesen](docs/seed-audio-1.0/README_de.md#case-13)
+[Seed Audio 1.0 – Anwendungsfall](docs/seed-audio-1.0/README_de.md#case-13)
 
 Typ: Evaluation | Datum: 2026-07-13
 
@@ -287,7 +287,7 @@ Typ: Evaluation | Datum: 2026-07-13
 
 **Klonen Sie Ihre eigene Stimme mit Seed Audio und nutzen Sie diese Erzählspur als Timing-Rückgrat für Motion-Graphics-Videos mit Text, Formanimation, BGM und Untertiteln.**
 
-[Den vollständigen archivierten Fall lesen](docs/seed-audio-1.0/README_de.md#case-14)
+[Seed Audio 1.0 – Anwendungsfall](docs/seed-audio-1.0/README_de.md#case-14)
 
 Typ: Tutorial | Datum: 2026-07-16
 
@@ -298,7 +298,7 @@ Typ: Tutorial | Datum: 2026-07-16
 
 **Geben Sie einem Agenten ein bestehendes Video, lassen Sie das Skript für einen neuen Ton umschreiben und nutzen Sie Seed Audio für ein passendes neues Voiceover, bevor die Visuals neu aufgebaut werden.**
 
-[Den vollständigen archivierten Fall lesen](docs/seed-audio-1.0/README_de.md#case-15)
+[Seed Audio 1.0 – Anwendungsfall](docs/seed-audio-1.0/README_de.md#case-15)
 
 Typ: Evaluation | Datum: 2026-07-14
 
@@ -309,7 +309,7 @@ Typ: Evaluation | Datum: 2026-07-14
 
 **Nutzen Sie ein einziges Porträt und nur einen Orchestrierungs-Prompt, damit ein MCP-Workflow in Codex/GPT mehrere Seedance-Szenen, Seed-Audio-Narration, Musik und das finale Packaging in einem Durchlauf erzeugt.**
 
-[Den vollständigen archivierten Fall lesen](docs/seed-audio-1.0/README_de.md#case-16)
+[Seed Audio 1.0 – Anwendungsfall](docs/seed-audio-1.0/README_de.md#case-16)
 
 Typ: Integration | Datum: 2026-07-17
 
@@ -320,7 +320,7 @@ Typ: Integration | Datum: 2026-07-17
 
 **Fixieren Sie zuerst Figuren und Stills, richten Sie dann die Trailer-Schnitte an Musik-Timestamps aus und nutzen Sie Seed Audio nur dort, wo Narration oder Akzent-Sounddesign präzise landen müssen.**
 
-[Den vollständigen archivierten Fall lesen](docs/seed-audio-1.0/README_de.md#case-17)
+[Seed Audio 1.0 – Anwendungsfall](docs/seed-audio-1.0/README_de.md#case-17)
 
 Typ: Tutorial | Datum: 2026-07-17
 
@@ -331,7 +331,7 @@ Typ: Tutorial | Datum: 2026-07-17
 
 **Behandeln Sie ein oder zwei Referenzbilder als visuellen Lock, lassen Sie Seed Audio den Score liefern und erweitern Sie den Kurzfilm mit Seedance zu einem fertigen animierten Clip.**
 
-[Den vollständigen archivierten Fall lesen](docs/seed-audio-1.0/README_de.md#case-18)
+[Seed Audio 1.0 – Anwendungsfall](docs/seed-audio-1.0/README_de.md#case-18)
 
 Typ: Demo | Datum: 2026-07-16
 
@@ -342,7 +342,7 @@ Typ: Demo | Datum: 2026-07-16
 
 **behalte den fertigen Clip visuell unverändert und tausche nur die Tonspur aus, um vor der Produktionsentscheidung Emotion, Akzent und Stimm-Leakage zwischen Seed Audio und anderen TTS-Stacks zu vergleichen.**
 
-[Den vollständigen archivierten Fall lesen](docs/seed-audio-1.0/README_de.md#case-19)
+[Seed Audio 1.0 – Anwendungsfall](docs/seed-audio-1.0/README_de.md#case-19)
 
 Typ: Evaluation | Datum: 2026-07-20
 
@@ -353,7 +353,7 @@ Typ: Evaluation | Datum: 2026-07-20
 
 **beschreibe Raumton, Atmosphäre, Figurenverhalten und Dialog als eine einzige Seed-Audio-Szene und nutze das fertige Audio zusammen mit Figurenbildern erneut als Performance-Referenz für das nachgelagerte Videomodell.**
 
-[Den vollständigen archivierten Fall lesen](docs/seed-audio-1.0/README_de.md#case-20)
+[Seed Audio 1.0 – Anwendungsfall](docs/seed-audio-1.0/README_de.md#case-20)
 
 Typ: Tutorial | Datum: 2026-07-20
 
@@ -364,7 +364,7 @@ Typ: Tutorial | Datum: 2026-07-20
 
 **führe einen kurzen arabischen Dialog- oder Voiceover-Test aus, bevor du Seed Audio in einem nicht unterstützten Sprach-Workflow fest einplanst, denn die aktuelle Version kann selbst dann scheitern, wenn der übrige Ablauf in unterstützten Sprachen brauchbar ist.**
 
-[Den vollständigen archivierten Fall lesen](docs/seed-audio-1.0/README_de.md#case-21)
+[Seed Audio 1.0 – Anwendungsfall](docs/seed-audio-1.0/README_de.md#case-21)
 
 Typ: Limit | Datum: 2026-07-21
 

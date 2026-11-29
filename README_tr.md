@@ -144,7 +144,7 @@ Tür: Demo | Tarih: 2026-11-28
 
 **Çok hoparlörlü diyaloğun ve arka plan efektlerinin daha sonraki video oluşturmaya rehberlik ettiği, öncelikli ses video iş akışı oluşturun.**
 
-[Arşivdeki örneği bütünüyle oku](docs/seed-audio-1.0/README_tr.md#case-1)
+[Seed Audio 1.0 örneği](docs/seed-audio-1.0/README_tr.md#case-1)
 
 Tür: Tutorial | Tarih: 2026-06-26
 
@@ -155,7 +155,7 @@ Tür: Tutorial | Tarih: 2026-06-26
 
 **Seed-Audio 1.0'un çok klipli video hikayelerinde zamanlama ve tutarlılık sorunlarını azaltıp azaltamayacağını test edin.**
 
-[Arşivdeki örneği bütünüyle oku](docs/seed-audio-1.0/README_tr.md#case-2)
+[Seed Audio 1.0 örneği](docs/seed-audio-1.0/README_tr.md#case-2)
 
 Tür: Evaluation | Tarih: 2026-06-25
 
@@ -166,7 +166,7 @@ Tür: Evaluation | Tarih: 2026-06-25
 
 **Üç adımlı bir iş akışı yapılandırın: ses oluşturun, önemli bir görsel oluşturun ve ardından her ikisini de Seedance referansları olarak kullanın.**
 
-[Arşivdeki örneği bütünüyle oku](docs/seed-audio-1.0/README_tr.md#case-3)
+[Seed Audio 1.0 örneği](docs/seed-audio-1.0/README_tr.md#case-3)
 
 Tür: Tutorial | Tarih: 2026-06-27
 
@@ -177,7 +177,7 @@ Tür: Tutorial | Tarih: 2026-06-27
 
 **Çoklu ses, ambiyans ve arka plan müziği içeren kompakt sesli drama sahneleri için Seed-Audio 1.0'u değerlendirin.**
 
-[Arşivdeki örneği bütünüyle oku](docs/seed-audio-1.0/README_tr.md#case-4)
+[Seed Audio 1.0 örneği](docs/seed-audio-1.0/README_tr.md#case-4)
 
 Tür: Tutorial | Tarih: 2026-06-28
 
@@ -188,7 +188,7 @@ Tür: Tutorial | Tarih: 2026-06-28
 
 **Seed-Audio'nun diyalog, sunum ve farklı karakter sesleri ürettiği sahne düzeyinde dil muhakemesini test edin.**
 
-[Arşivdeki örneği bütünüyle oku](docs/seed-audio-1.0/README_tr.md#case-5)
+[Seed Audio 1.0 örneği](docs/seed-audio-1.0/README_tr.md#case-5)
 
 Tür: Demo | Tarih: 2026-06-27
 
@@ -199,7 +199,7 @@ Tür: Demo | Tarih: 2026-06-27
 
 **Aşağı yönde video oluşturmadan önce yinelenen MC veya seri anlatım için referans ses iş akışlarını değerlendirin.**
 
-[Arşivdeki örneği bütünüyle oku](docs/seed-audio-1.0/README_tr.md#case-6)
+[Seed Audio 1.0 örneği](docs/seed-audio-1.0/README_tr.md#case-6)
 
 Tür: Tutorial | Tarih: 2026-06-27
 
@@ -210,7 +210,7 @@ Tür: Tutorial | Tarih: 2026-06-27
 
 **Seed-Audio 1.0'u seslendirme, ses klonlama ve dublaj için asistan-yerel yaratıcı çalışma alanının parçası olarak değerlendirin.**
 
-[Arşivdeki örneği bütünüyle oku](docs/seed-audio-1.0/README_tr.md#case-7)
+[Seed Audio 1.0 örneği](docs/seed-audio-1.0/README_tr.md#case-7)
 
 Tür: Integration | Tarih: 2026-06-27
 
@@ -221,7 +221,7 @@ Tür: Integration | Tarih: 2026-06-27
 
 **Japonca konuşmayı, duygu takibini, referans ses hassasiyetini ve yüksek perdeli sentetik ses riskini değerlendirin.**
 
-[Arşivdeki örneği bütünüyle oku](docs/seed-audio-1.0/README_tr.md#case-8)
+[Seed Audio 1.0 örneği](docs/seed-audio-1.0/README_tr.md#case-8)
 
 Tür: Evaluation | Tarih: 2026-06-26
 
@@ -232,7 +232,7 @@ Tür: Evaluation | Tarih: 2026-06-26
 
 **Metin gönderilerinin önce ses eğlencesine dönüştüğü sosyal hikaye anlatım formatlarını test edin.**
 
-[Arşivdeki örneği bütünüyle oku](docs/seed-audio-1.0/README_tr.md#case-9)
+[Seed Audio 1.0 örneği](docs/seed-audio-1.0/README_tr.md#case-9)
 
 Tür: Demo | Tarih: 2026-06-29
 
@@ -243,7 +243,7 @@ Tür: Demo | Tarih: 2026-06-29
 
 **Referans görüntü sesini, son ses kilidi üretimi olarak değil, erken karakter seslendirmesi olarak değerlendirin.**
 
-[Arşivdeki örneği bütünüyle oku](docs/seed-audio-1.0/README_tr.md#case-10)
+[Seed Audio 1.0 örneği](docs/seed-audio-1.0/README_tr.md#case-10)
 
 Tür: Evaluation | Tarih: 2026-06-26
 
@@ -254,7 +254,7 @@ Tür: Evaluation | Tarih: 2026-06-26
 
 **Seed-Audio 1.0'u video oluşturmaya başlamadan önce seslendirme ve foley için düşük maliyetli bir yineleme katmanı olarak değerlendirin.**
 
-[Arşivdeki örneği bütünüyle oku](docs/seed-audio-1.0/README_tr.md#case-11)
+[Seed Audio 1.0 örneği](docs/seed-audio-1.0/README_tr.md#case-11)
 
 Tür: Evaluation | Tarih: 2026-06-25
 
@@ -265,7 +265,7 @@ Tür: Evaluation | Tarih: 2026-06-25
 
 **Müzik, efekt ve sesi ayrı geçişlerde üretin; Claude'un bunları Premiere'de birleştirmesini sağlarken zamanlama ve fade ayarlarını elle kontrol edin.**
 
-[Arşivdeki örneği bütünüyle oku](docs/seed-audio-1.0/README_tr.md#case-12)
+[Seed Audio 1.0 örneği](docs/seed-audio-1.0/README_tr.md#case-12)
 
 Tür: Tutorial | Tarih: 2026-07-12
 
@@ -276,7 +276,7 @@ Tür: Tutorial | Tarih: 2026-07-12
 
 **Tamamlanmış bir Seedance kurgusunu Seed Audio referansı olarak kullanın, aksiyondan zaman kodlu dövüş anlatımı üretin ve zaman eşleşmesini ana değerlendirme riski olarak görün.**
 
-[Arşivdeki örneği bütünüyle oku](docs/seed-audio-1.0/README_tr.md#case-13)
+[Seed Audio 1.0 örneği](docs/seed-audio-1.0/README_tr.md#case-13)
 
 Tür: Evaluation | Tarih: 2026-07-13
 
@@ -287,7 +287,7 @@ Tür: Evaluation | Tarih: 2026-07-13
 
 **Seed Audio ile kendi sesinizi klonlayın ve bu anlatımı metin, şekil animasyonu, BGM ve altyazı içeren motion graphics videolar için zamanlama omurgası olarak kullanın.**
 
-[Arşivdeki örneği bütünüyle oku](docs/seed-audio-1.0/README_tr.md#case-14)
+[Seed Audio 1.0 örneği](docs/seed-audio-1.0/README_tr.md#case-14)
 
 Tür: Tutorial | Tarih: 2026-07-16
 
@@ -298,7 +298,7 @@ Tür: Tutorial | Tarih: 2026-07-16
 
 **Mevcut bir videoyu bir ajana verin, yeni tona göre senaryoyu yeniden yazdırın ve görselleri yeniden kurmadan önce Seed Audio ile buna uygun yeni bir seslendirme üretin.**
 
-[Arşivdeki örneği bütünüyle oku](docs/seed-audio-1.0/README_tr.md#case-15)
+[Seed Audio 1.0 örneği](docs/seed-audio-1.0/README_tr.md#case-15)
 
 Tür: Evaluation | Tarih: 2026-07-14
 
@@ -309,7 +309,7 @@ Tür: Evaluation | Tarih: 2026-07-14
 
 **tek bir portre ve tek bir orkestrasyon promptu kullanarak Codex/GPT MCP iş akışının tek çalışmada çok sahneli Seedance görüntüleri, Seed Audio anlatımı, müzik ve final paketlemesini üretmesini sağlayın.**
 
-[Arşivdeki örneği bütünüyle oku](docs/seed-audio-1.0/README_tr.md#case-16)
+[Seed Audio 1.0 örneği](docs/seed-audio-1.0/README_tr.md#case-16)
 
 Tür: Integration | Tarih: 2026-07-17
 
@@ -320,7 +320,7 @@ Tür: Integration | Tarih: 2026-07-17
 
 **önce karakterleri ve still görüntüleri kilitleyin, sonra fragman kesmelerini müzik zaman damgalarına hizalayın ve Seed Audio'yu yalnızca anlatımın veya vurgu ses tasarımının tam yere düşmesi gereken anlarda kullanın.**
 
-[Arşivdeki örneği bütünüyle oku](docs/seed-audio-1.0/README_tr.md#case-17)
+[Seed Audio 1.0 örneği](docs/seed-audio-1.0/README_tr.md#case-17)
 
 Tür: Tutorial | Tarih: 2026-07-17
 
@@ -331,7 +331,7 @@ Tür: Tutorial | Tarih: 2026-07-17
 
 **bir veya iki referans görseli görsel kilit olarak kullanın, skoru Seed Audio'ya bırakın ve Seedance ile kısa filmi tamamlanmış bir animasyon klibine genişletin.**
 
-[Arşivdeki örneği bütünüyle oku](docs/seed-audio-1.0/README_tr.md#case-18)
+[Seed Audio 1.0 örneği](docs/seed-audio-1.0/README_tr.md#case-18)
 
 Tür: Demo | Tarih: 2026-07-16
 
@@ -342,7 +342,7 @@ Tür: Demo | Tarih: 2026-07-16
 
 **üretim TTS yığınını seçmeden önce bitmiş klibin görüntüsünü sabit tutup yalnızca sesi değiştirerek Seed Audio ile diğer TTS’ler arasında duygu, aksan ve kaynak ses sızıntısını karşılaştırın.**
 
-[Arşivdeki örneği bütünüyle oku](docs/seed-audio-1.0/README_tr.md#case-19)
+[Seed Audio 1.0 örneği](docs/seed-audio-1.0/README_tr.md#case-19)
 
 Tür: Evaluation | Tarih: 2026-07-20
 
@@ -353,7 +353,7 @@ Tür: Evaluation | Tarih: 2026-07-20
 
 **oda tonu, ambiyans, karakter davranışı ve diyaloğu Seed Audio içinde tek bir sahne olarak tarif edin; ardından tamamlanan sesi karakter görselleriyle birlikte sonraki video modeli için performans referansı olarak yeniden kullanın.**
 
-[Arşivdeki örneği bütünüyle oku](docs/seed-audio-1.0/README_tr.md#case-20)
+[Seed Audio 1.0 örneği](docs/seed-audio-1.0/README_tr.md#case-20)
 
 Tür: Tutorial | Tarih: 2026-07-20
 
@@ -364,7 +364,7 @@ Tür: Tutorial | Tarih: 2026-07-20
 
 **desteklenmeyen dil akışlarında Seed Audio’ya bağlanmadan önce kısa bir Arapça diyalog ya da voiceover testi çalıştırın; çünkü mevcut sürüm desteklenen dillerde işe yarasa bile burada doğrudan başarısız olabilir.**
 
-[Arşivdeki örneği bütünüyle oku](docs/seed-audio-1.0/README_tr.md#case-21)
+[Seed Audio 1.0 örneği](docs/seed-audio-1.0/README_tr.md#case-21)
 
 Tür: Limit | Tarih: 2026-07-21
 

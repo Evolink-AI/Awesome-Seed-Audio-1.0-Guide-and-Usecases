@@ -144,7 +144,7 @@ Type: Demo | Date: 2026-11-28
 
 **build an audio-first video pipeline where a public Seed Audio prompt creates six-character dialogue and background effects before image and Seedance video generation.**
 
-[Read the full archived case](docs/seed-audio-1.0/README.md#case-1)
+[Seed Audio 1.0 case](docs/seed-audio-1.0/README.md#case-1)
 
 Type: Tutorial | Date: 2026-06-26
 
@@ -155,7 +155,7 @@ Type: Tutorial | Date: 2026-06-26
 
 **evaluate agent-assisted soundscape generation for multi-clip story videos, including the remaining mismatch risk between effects and on-screen action.**
 
-[Read the full archived case](docs/seed-audio-1.0/README.md#case-2)
+[Seed Audio 1.0 case](docs/seed-audio-1.0/README.md#case-2)
 
 Type: Evaluation | Date: 2026-06-25
 
@@ -166,7 +166,7 @@ Type: Evaluation | Date: 2026-06-25
 
 **use a three-step official workflow: generate Seed-Audio first, create a key visual, then feed both audio and visual references into Seedance 2 reference-to-video.**
 
-[Read the full archived case](docs/seed-audio-1.0/README.md#case-3)
+[Seed Audio 1.0 case](docs/seed-audio-1.0/README.md#case-3)
 
 Type: Tutorial | Date: 2026-06-27
 
@@ -177,7 +177,7 @@ Type: Tutorial | Date: 2026-06-27
 
 **write script-format audio drama prompts with ambience, character voices, background music, and line-level performance direction.**
 
-[Read the full archived case](docs/seed-audio-1.0/README.md#case-4)
+[Seed Audio 1.0 case](docs/seed-audio-1.0/README.md#case-4)
 
 Type: Tutorial | Date: 2026-06-28
 
@@ -188,7 +188,7 @@ Type: Tutorial | Date: 2026-06-28
 
 **test scene-level dialogue reasoning where Seed-Audio writes delivery and character voices from a compact situational prompt.**
 
-[Read the full archived case](docs/seed-audio-1.0/README.md#case-5)
+[Seed Audio 1.0 case](docs/seed-audio-1.0/README.md#case-5)
 
 Type: Demo | Date: 2026-06-27
 
@@ -199,7 +199,7 @@ Type: Demo | Date: 2026-06-27
 
 **generate a recurring MC voice from reference material, split the resulting audio, and use it as a Seedance 2.0 lip-sync reference.**
 
-[Read the full archived case](docs/seed-audio-1.0/README.md#case-6)
+[Seed Audio 1.0 case](docs/seed-audio-1.0/README.md#case-6)
 
 Type: Tutorial | Date: 2026-06-27
 
@@ -210,7 +210,7 @@ Type: Tutorial | Date: 2026-06-27
 
 **route voiceovers, voice cloning, and multilingual dubbing through Claude via Higgsfield MCP, with Seed Audio 1.0 as part of the audio stack.**
 
-[Read the full archived case](docs/seed-audio-1.0/README.md#case-7)
+[Seed Audio 1.0 case](docs/seed-audio-1.0/README.md#case-7)
 
 Type: Integration | Date: 2026-06-27
 
@@ -221,7 +221,7 @@ Type: Integration | Date: 2026-06-27
 
 **evaluate Japanese speech stability, emotion following, reference-audio precision, and high-pitch mechanical artifacts from hands-on use.**
 
-[Read the full archived case](docs/seed-audio-1.0/README.md#case-8)
+[Seed Audio 1.0 case](docs/seed-audio-1.0/README.md#case-8)
 
 Type: Evaluation | Date: 2026-06-26
 
@@ -232,7 +232,7 @@ Type: Evaluation | Date: 2026-06-26
 
 **turn public text-story posts into narrated social entertainment and evaluate whether the format can become a repeatable content engine.**
 
-[Read the full archived case](docs/seed-audio-1.0/README.md#case-9)
+[Seed Audio 1.0 case](docs/seed-audio-1.0/README.md#case-9)
 
 Type: Demo | Date: 2026-06-29
 
@@ -243,7 +243,7 @@ Type: Demo | Date: 2026-06-29
 
 **use reference images for early character voice casting while treating pitch and tone stability as unresolved production risks.**
 
-[Read the full archived case](docs/seed-audio-1.0/README.md#case-10)
+[Seed Audio 1.0 case](docs/seed-audio-1.0/README.md#case-10)
 
 Type: Evaluation | Date: 2026-06-26
 
@@ -254,7 +254,7 @@ Type: Evaluation | Date: 2026-06-26
 
 **use Seed-Audio as a low-cost test layer for voice acting and foley before committing to downstream video generation.**
 
-[Read the full archived case](docs/seed-audio-1.0/README.md#case-11)
+[Seed Audio 1.0 case](docs/seed-audio-1.0/README.md#case-11)
 
 Type: Evaluation | Date: 2026-06-25
 
@@ -265,7 +265,7 @@ Type: Evaluation | Date: 2026-06-25
 
 **separate music, sound effects, and voice passes, then let Claude assemble the generated audio in Premiere while preserving manual control over timing and fades.**
 
-[Read the full archived case](docs/seed-audio-1.0/README.md#case-12)
+[Seed Audio 1.0 case](docs/seed-audio-1.0/README.md#case-12)
 
 Type: Tutorial | Date: 2026-07-12
 
@@ -276,7 +276,7 @@ Type: Tutorial | Date: 2026-07-12
 
 **use a finished Seedance edit as Seed Audio reference input, draft time-coded commentary from the action, and treat timing alignment as the main evaluation risk.**
 
-[Read the full archived case](docs/seed-audio-1.0/README.md#case-13)
+[Seed Audio 1.0 case](docs/seed-audio-1.0/README.md#case-13)
 
 Type: Evaluation | Date: 2026-07-13
 
@@ -287,7 +287,7 @@ Type: Evaluation | Date: 2026-07-13
 
 **clone your own voice in Seed Audio, then use the generated narration as the timing spine for storyboarded motion-graphics videos with text, shape animation, BGM, and subtitles.**
 
-[Read the full archived case](docs/seed-audio-1.0/README.md#case-14)
+[Seed Audio 1.0 case](docs/seed-audio-1.0/README.md#case-14)
 
 Type: Tutorial | Date: 2026-07-16
 
@@ -298,7 +298,7 @@ Type: Tutorial | Date: 2026-07-16
 
 **give an agent an existing video, let it rewrite the script for a new tone, and use Seed Audio to synthesize a matching replacement voiceover before rebuilding the visuals.**
 
-[Read the full archived case](docs/seed-audio-1.0/README.md#case-15)
+[Seed Audio 1.0 case](docs/seed-audio-1.0/README.md#case-15)
 
 Type: Evaluation | Date: 2026-07-14
 
@@ -309,7 +309,7 @@ Type: Evaluation | Date: 2026-07-14
 
 **use a single portrait plus one orchestration prompt to let a Codex/GPT MCP workflow generate multi-scene Seedance shots, Seed Audio narration, score, and packaging in one run.**
 
-[Read the full archived case](docs/seed-audio-1.0/README.md#case-16)
+[Seed Audio 1.0 case](docs/seed-audio-1.0/README.md#case-16)
 
 Type: Integration | Date: 2026-07-17
 
@@ -320,7 +320,7 @@ Type: Integration | Date: 2026-07-17
 
 **lock characters and stills first, then map trailer cuts to music timestamps and use Seed Audio where narration or accent sound design needs to land precisely.**
 
-[Read the full archived case](docs/seed-audio-1.0/README.md#case-17)
+[Seed Audio 1.0 case](docs/seed-audio-1.0/README.md#case-17)
 
 Type: Tutorial | Date: 2026-07-17
 
@@ -331,7 +331,7 @@ Type: Tutorial | Date: 2026-07-17
 
 **treat one or two reference images as the visual lock, then let Seed Audio provide the score while Seedance expands the short into a finished animated clip.**
 
-[Read the full archived case](docs/seed-audio-1.0/README.md#case-18)
+[Seed Audio 1.0 case](docs/seed-audio-1.0/README.md#case-18)
 
 Type: Demo | Date: 2026-07-16
 
@@ -342,7 +342,7 @@ Type: Demo | Date: 2026-07-16
 
 **swap only the audio on the same finished clip to compare emotion, accent, and clone leakage across Seed Audio and rival TTS models before locking a production voice stack.**
 
-[Read the full archived case](docs/seed-audio-1.0/README.md#case-19)
+[Seed Audio 1.0 case](docs/seed-audio-1.0/README.md#case-19)
 
 Type: Evaluation | Date: 2026-07-20
 
@@ -353,7 +353,7 @@ Type: Evaluation | Date: 2026-07-20
 
 **describe room tone, ambient sound, character behavior, and dialogue as one Seed Audio scene, then reuse the finished audio plus character images as performance reference for the downstream video model.**
 
-[Read the full archived case](docs/seed-audio-1.0/README.md#case-20)
+[Seed Audio 1.0 case](docs/seed-audio-1.0/README.md#case-20)
 
 Type: Tutorial | Date: 2026-07-20
 
@@ -364,7 +364,7 @@ Type: Tutorial | Date: 2026-07-20
 
 **run a short Arabic dialogue or voiceover check before committing to Seed Audio in unsupported-language pipelines, because the current release can fail even when the setup is otherwise usable for supported languages.**
 
-[Read the full archived case](docs/seed-audio-1.0/README.md#case-21)
+[Seed Audio 1.0 case](docs/seed-audio-1.0/README.md#case-21)
 
 Type: Limit | Date: 2026-07-21
 

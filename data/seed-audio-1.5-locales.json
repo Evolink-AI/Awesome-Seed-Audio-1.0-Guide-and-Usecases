@@ -28,7 +28,7 @@
       "section": "Section",
       "purpose": "Purpose",
       "landing": "Read the Seed Audio 1.5 overview on EvoLink",
-      "archive_case": "Read the full archived case",
+      "archive_case": "Seed Audio 1.0 case",
       "first_clip": "Seed Audio 1.5 node in text-to-audio mode"
     },
     "steps": [
@@ -81,7 +81,7 @@
       "section": "章节",
       "purpose": "用途",
       "landing": "查看 EvoLink 的 Seed Audio 1.5 介绍",
-      "archive_case": "查看完整历史案例",
+      "archive_case": "Seed Audio 1.0 案例",
       "first_clip": "文本生成音频模式下的 Seed Audio 1.5 节点"
     },
     "steps": [
@@ -150,7 +150,7 @@
       "section": "章節",
       "purpose": "用途",
       "landing": "查看 EvoLink 的 Seed Audio 1.5 介紹",
-      "archive_case": "查看完整歷史案例",
+      "archive_case": "Seed Audio 1.0 案例",
       "first_clip": "文字生成音訊模式下的 Seed Audio 1.5 節點"
     },
     "steps": [
@@ -219,7 +219,7 @@
       "section": "Sección",
       "purpose": "Finalidad",
       "landing": "Ver la descripción de Seed Audio 1.5 en EvoLink",
-      "archive_case": "Leer el caso archivado completo",
+      "archive_case": "Caso de Seed Audio 1.0",
       "first_clip": "Nodo Seed Audio 1.5 en modo de texto a audio"
     },
     "steps": [
@@ -288,7 +288,7 @@
       "section": "Seção",
       "purpose": "Finalidade",
       "landing": "Ver a apresentação do Seed Audio 1.5 no EvoLink",
-      "archive_case": "Ler o caso arquivado completo",
+      "archive_case": "Caso do Seed Audio 1.0",
       "first_clip": "Nó Seed Audio 1.5 no modo de texto para áudio"
     },
     "steps": [
@@ -357,7 +357,7 @@
       "section": "セクション",
       "purpose": "目的",
       "landing": "EvoLink の Seed Audio 1.5 概要を見る",
-      "archive_case": "保存済みの事例全文を読む",
+      "archive_case": "Seed Audio 1.0 の事例",
       "first_clip": "テキスト音声生成モードの Seed Audio 1.5 ノード"
     },
     "steps": [
@@ -426,7 +426,7 @@
       "section": "섹션",
       "purpose": "목적",
       "landing": "EvoLink의 Seed Audio 1.5 소개 보기",
-      "archive_case": "보관된 사례 전문 읽기",
+      "archive_case": "Seed Audio 1.0 사례",
       "first_clip": "텍스트 오디오 모드의 Seed Audio 1.5 노드"
     },
     "steps": [
@@ -495,7 +495,7 @@
       "section": "Abschnitt",
       "purpose": "Zweck",
       "landing": "Seed Audio 1.5 bei EvoLink ansehen",
-      "archive_case": "Den vollständigen archivierten Fall lesen",
+      "archive_case": "Seed Audio 1.0 – Anwendungsfall",
       "first_clip": "Seed Audio 1.5-Knoten im Text-zu-Audio-Modus"
     },
     "steps": [
@@ -564,7 +564,7 @@
       "section": "Section",
       "purpose": "Objectif",
       "landing": "Consulter la présentation de Seed Audio 1.5 sur EvoLink",
-      "archive_case": "Lire le cas archivé en entier",
+      "archive_case": "Cas d’usage de Seed Audio 1.0",
       "first_clip": "Nœud Seed Audio 1.5 en mode texte vers audio"
     },
     "steps": [
@@ -633,7 +633,7 @@
       "section": "Bölüm",
       "purpose": "Amaç",
       "landing": "EvoLink'te Seed Audio 1.5 tanıtımını aç",
-      "archive_case": "Arşivdeki örneği bütünüyle oku",
+      "archive_case": "Seed Audio 1.0 örneği",
       "first_clip": "Metinden ses üretme modundaki Seed Audio 1.5 düğümü"
     },
     "steps": [
@@ -702,7 +702,7 @@
       "section": "Раздел",
       "purpose": "Назначение",
       "landing": "Открыть обзор Seed Audio 1.5 на EvoLink",
-      "archive_case": "Читать архивный пример полностью",
+      "archive_case": "Пример Seed Audio 1.0",
       "first_clip": "Узел Seed Audio 1.5 в режиме синтеза звука из текста"
     },
     "steps": [

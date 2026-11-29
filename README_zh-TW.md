@@ -144,7 +144,7 @@ Popcraft 展示兩段成品。配音影片標註聲音層，廣告呈現多個�
 
 **建立音訊優先的影片工作流，讓多人對白和背景音效引導後續影片生成。**
 
-[查看完整歷史案例](docs/seed-audio-1.0/README_zh-TW.md#case-1)
+[Seed Audio 1.0 案例](docs/seed-audio-1.0/README_zh-TW.md#case-1)
 
 類型: Tutorial | 日期: 2026-06-26
 
@@ -155,7 +155,7 @@ Popcraft 展示兩段成品。配音影片標註聲音層，廣告呈現多個�
 
 **測試 Seed-Audio 1.0 是否能減少多片段故事影片中的節奏和一致性問題。**
 
-[查看完整歷史案例](docs/seed-audio-1.0/README_zh-TW.md#case-2)
+[Seed Audio 1.0 案例](docs/seed-audio-1.0/README_zh-TW.md#case-2)
 
 類型: Evaluation | 日期: 2026-06-25
 
@@ -166,7 +166,7 @@ Popcraft 展示兩段成品。配音影片標註聲音層，廣告呈現多個�
 
 **組織三步工作流：先生成音訊，再建立關鍵視覺圖，最後把兩者作為 Seedance 參考。**
 
-[查看完整歷史案例](docs/seed-audio-1.0/README_zh-TW.md#case-3)
+[Seed Audio 1.0 案例](docs/seed-audio-1.0/README_zh-TW.md#case-3)
 
 類型: Tutorial | 日期: 2026-06-27
 
@@ -177,7 +177,7 @@ Popcraft 展示兩段成品。配音影片標註聲音層，廣告呈現多個�
 
 **評估 Seed-Audio 1.0 在多聲音、環境聲和背景音樂並存的短音訊劇場景中的表現。**
 
-[查看完整歷史案例](docs/seed-audio-1.0/README_zh-TW.md#case-4)
+[Seed Audio 1.0 案例](docs/seed-audio-1.0/README_zh-TW.md#case-4)
 
 類型: Tutorial | 日期: 2026-06-28
 
@@ -188,7 +188,7 @@ Popcraft 展示兩段成品。配音影片標註聲音層，廣告呈現多個�
 
 **測試場景級語言推理能力：由 Seed-Audio 生成對白、語氣和不同角色聲音。**
 
-[查看完整歷史案例](docs/seed-audio-1.0/README_zh-TW.md#case-5)
+[Seed Audio 1.0 案例](docs/seed-audio-1.0/README_zh-TW.md#case-5)
 
 類型: Demo | 日期: 2026-06-27
 
@@ -199,7 +199,7 @@ Popcraft 展示兩段成品。配音影片標註聲音層，廣告呈現多個�
 
 **在進入後續影片生成前，評估適用於固定 MC 或系列旁白的參考聲音工作流。**
 
-[查看完整歷史案例](docs/seed-audio-1.0/README_zh-TW.md#case-6)
+[Seed Audio 1.0 案例](docs/seed-audio-1.0/README_zh-TW.md#case-6)
 
 類型: Tutorial | 日期: 2026-06-27
 
@@ -210,7 +210,7 @@ Popcraft 展示兩段成品。配音影片標註聲音層，廣告呈現多個�
 
 **評估 Seed-Audio 1.0 在面向助手的創意工作區中，承擔旁白、聲音克隆和多語配音的價值。**
 
-[查看完整歷史案例](docs/seed-audio-1.0/README_zh-TW.md#case-7)
+[Seed Audio 1.0 案例](docs/seed-audio-1.0/README_zh-TW.md#case-7)
 
 類型: Integration | 日期: 2026-06-27
 
@@ -221,7 +221,7 @@ Popcraft 展示兩段成品。配音影片標註聲音層，廣告呈現多個�
 
 **評估日語語音、情緒跟隨、參考音訊精度，以及高聲線可能出現機械感的風險。**
 
-[查看完整歷史案例](docs/seed-audio-1.0/README_zh-TW.md#case-8)
+[Seed Audio 1.0 案例](docs/seed-audio-1.0/README_zh-TW.md#case-8)
 
 類型: Evaluation | 日期: 2026-06-26
 
@@ -232,7 +232,7 @@ Popcraft 展示兩段成品。配音影片標註聲音層，廣告呈現多個�
 
 **測試把文字貼文轉成音訊優先娛樂內容的社群故事旁白格式。**
 
-[查看完整歷史案例](docs/seed-audio-1.0/README_zh-TW.md#case-9)
+[Seed Audio 1.0 案例](docs/seed-audio-1.0/README_zh-TW.md#case-9)
 
 類型: Demo | 日期: 2026-06-29
 
@@ -243,7 +243,7 @@ Popcraft 展示兩段成品。配音影片標註聲音層，廣告呈現多個�
 
 **把參考圖生成音訊用於早期角色聲音探索，而不是最終鎖定角色聲音。**
 
-[查看完整歷史案例](docs/seed-audio-1.0/README_zh-TW.md#case-10)
+[Seed Audio 1.0 案例](docs/seed-audio-1.0/README_zh-TW.md#case-10)
 
 類型: Evaluation | 日期: 2026-06-26
 
@@ -254,7 +254,7 @@ Popcraft 展示兩段成品。配音影片標註聲音層，廣告呈現多個�
 
 **在投入影片生成前，把 Seed-Audio 1.0 作為聲音表演和擬音的低成本迭代層來評估。**
 
-[查看完整歷史案例](docs/seed-audio-1.0/README_zh-TW.md#case-11)
+[Seed Audio 1.0 案例](docs/seed-audio-1.0/README_zh-TW.md#case-11)
 
 類型: Evaluation | 日期: 2026-06-25
 
@@ -265,7 +265,7 @@ Popcraft 展示兩段成品。配音影片標註聲音層，廣告呈現多個�
 
 **將音樂、音效和人聲拆成獨立生成，再讓 Claude 把音訊組裝進 Premiere，同時保留對節奏與淡入淡出的手動控制。**
 
-[查看完整歷史案例](docs/seed-audio-1.0/README_zh-TW.md#case-12)
+[Seed Audio 1.0 案例](docs/seed-audio-1.0/README_zh-TW.md#case-12)
 
 類型: Tutorial | 日期: 2026-07-12
 
@@ -276,7 +276,7 @@ Popcraft 展示兩段成品。配音影片標註聲音層，廣告呈現多個�
 
 **先把 Seedance 成片當作 Seed Audio 的參考輸入，再依照畫面動作生成帶時間軸的解說詞，並把時序對齊視為主要評估風險。**
 
-[查看完整歷史案例](docs/seed-audio-1.0/README_zh-TW.md#case-13)
+[Seed Audio 1.0 案例](docs/seed-audio-1.0/README_zh-TW.md#case-13)
 
 類型: Evaluation | 日期: 2026-07-13
 
@@ -287,7 +287,7 @@ Popcraft 展示兩段成品。配音影片標註聲音層，廣告呈現多個�
 
 **先用 Seed Audio 複製自己的聲音，再把生成的旁白當作時間軸骨架，驅動帶文字、圖形動畫、BGM 和字幕的動態圖形影片。**
 
-[查看完整歷史案例](docs/seed-audio-1.0/README_zh-TW.md#case-14)
+[Seed Audio 1.0 案例](docs/seed-audio-1.0/README_zh-TW.md#case-14)
 
 類型: Tutorial | 日期: 2026-07-16
 
@@ -298,7 +298,7 @@ Popcraft 展示兩段成品。配音影片標註聲音層，廣告呈現多個�
 
 **把現有影片交給 agent，讓它為新的情緒方向重寫腳本，再用 Seed Audio 合成匹配的新旁白，最後重建畫面。**
 
-[查看完整歷史案例](docs/seed-audio-1.0/README_zh-TW.md#case-15)
+[Seed Audio 1.0 案例](docs/seed-audio-1.0/README_zh-TW.md#case-15)
 
 類型: Evaluation | 日期: 2026-07-14
 
@@ -309,7 +309,7 @@ Popcraft 展示兩段成品。配音影片標註聲音層，廣告呈現多個�
 
 **用一張人像加一條總控 prompt，就能讓 Codex/GPT 的 MCP 工作流在一次執行裡完成多場景 Seedance 鏡頭、Seed Audio 旁白、配樂與成片包裝。**
 
-[查看完整歷史案例](docs/seed-audio-1.0/README_zh-TW.md#case-16)
+[Seed Audio 1.0 案例](docs/seed-audio-1.0/README_zh-TW.md#case-16)
 
 類型: Integration | 日期: 2026-07-17
 
@@ -320,7 +320,7 @@ Popcraft 展示兩段成品。配音影片標註聲音層，廣告呈現多個�
 
 **先鎖定角色與靜幀，再把預告片剪輯對齊到音樂時間點，並只在需要精準落點的旁白或強調音效位置使用 Seed Audio。**
 
-[查看完整歷史案例](docs/seed-audio-1.0/README_zh-TW.md#case-17)
+[Seed Audio 1.0 案例](docs/seed-audio-1.0/README_zh-TW.md#case-17)
 
 類型: Tutorial | 日期: 2026-07-17
 
@@ -331,7 +331,7 @@ Popcraft 展示兩段成品。配音影片標註聲音層，廣告呈現多個�
 
 **把一張或兩張參考圖當作視覺鎖定層，再讓 Seed Audio 負責配樂，最後由 Seedance 把短片擴展成完整動畫。**
 
-[查看完整歷史案例](docs/seed-audio-1.0/README_zh-TW.md#case-18)
+[Seed Audio 1.0 案例](docs/seed-audio-1.0/README_zh-TW.md#case-18)
 
 類型: Demo | 日期: 2026-07-16
 
@@ -342,7 +342,7 @@ Popcraft 展示兩段成品。配音影片標註聲音層，廣告呈現多個�
 
 **在鎖定正式 TTS 方案前，先保持成片畫面不變，只替換音軌，就能更快比較 Seed Audio 與其他 TTS 的情緒、口音和原聲洩漏問題。**
 
-[查看完整歷史案例](docs/seed-audio-1.0/README_zh-TW.md#case-19)
+[Seed Audio 1.0 案例](docs/seed-audio-1.0/README_zh-TW.md#case-19)
 
 類型: Evaluation | 日期: 2026-07-20
 
@@ -353,7 +353,7 @@ Popcraft 展示兩段成品。配音影片標註聲音層，廣告呈現多個�
 
 **把房間音、環境聲、角色行為和對白當成一個 Seed Audio 場景一次生成，再把完成音訊和角色圖片一起作為後續影片模型的表演參考。**
 
-[查看完整歷史案例](docs/seed-audio-1.0/README_zh-TW.md#case-20)
+[Seed Audio 1.0 案例](docs/seed-audio-1.0/README_zh-TW.md#case-20)
 
 類型: Tutorial | 日期: 2026-07-20
 
@@ -364,7 +364,7 @@ Popcraft 展示兩段成品。配音影片標註聲音層，廣告呈現多個�
 
 **在把 Seed Audio 用進未支援語言流程前，先做一次短的阿拉伯語對白或 voiceover 測試，因為目前版本即使在支援語言可用，到了未支援語言也可能直接失敗。**
 
-[查看完整歷史案例](docs/seed-audio-1.0/README_zh-TW.md#case-21)
+[Seed Audio 1.0 案例](docs/seed-audio-1.0/README_zh-TW.md#case-21)
 
 類型: Limit | 日期: 2026-07-21
 

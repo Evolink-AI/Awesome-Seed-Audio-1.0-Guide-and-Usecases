@@ -144,7 +144,7 @@ Popcraft의 더빙 영상에는 음원 구성 표시가 있고, 광고는 여러
 
 **다중 화자 대화와 배경 효과가 이후 비디오 생성을 안내하는 오디오 우선 비디오 워크플로우를 구축합니다.**
 
-[보관된 사례 전문 읽기](docs/seed-audio-1.0/README_ko.md#case-1)
+[Seed Audio 1.0 사례](docs/seed-audio-1.0/README_ko.md#case-1)
 
 유형: Tutorial | 날짜: 2026-06-26
 
@@ -155,7 +155,7 @@ Popcraft의 더빙 영상에는 음원 구성 표시가 있고, 광고는 여러
 
 **Seed-Audio 1.0이 다중 클립 비디오 스토리의 타이밍 및 일관성 문제를 줄일 수 있는지 테스트합니다.**
 
-[보관된 사례 전문 읽기](docs/seed-audio-1.0/README_ko.md#case-2)
+[Seed Audio 1.0 사례](docs/seed-audio-1.0/README_ko.md#case-2)
 
 유형: Evaluation | 날짜: 2026-06-25
 
@@ -166,7 +166,7 @@ Popcraft의 더빙 영상에는 음원 구성 표시가 있고, 광고는 여러
 
 **3단계 작업 흐름을 구성합니다. 즉, 오디오를 생성하고 주요 시각적 요소를 만든 다음 두 가지를 모두 Seedance 참조로 사용합니다.**
 
-[보관된 사례 전문 읽기](docs/seed-audio-1.0/README_ko.md#case-3)
+[Seed Audio 1.0 사례](docs/seed-audio-1.0/README_ko.md#case-3)
 
 유형: Tutorial | 날짜: 2026-06-27
 
@@ -177,7 +177,7 @@ Popcraft의 더빙 영상에는 음원 구성 표시가 있고, 광고는 여러
 
 **다양한 목소리, 분위기, 배경 음악이 포함된 컴팩트한 오디오 드라마 장면을 위해 Seed-Audio 1.0을 평가해 보세요.**
 
-[보관된 사례 전문 읽기](docs/seed-audio-1.0/README_ko.md#case-4)
+[Seed Audio 1.0 사례](docs/seed-audio-1.0/README_ko.md#case-4)
 
 유형: Tutorial | 날짜: 2026-06-28
 
@@ -188,7 +188,7 @@ Popcraft의 더빙 영상에는 음원 구성 표시가 있고, 광고는 여러
 
 **Seed-Audio가 대화, 전달 및 고유한 캐릭터 음성을 생성하는 장면 수준 언어 추론을 테스트합니다.**
 
-[보관된 사례 전문 읽기](docs/seed-audio-1.0/README_ko.md#case-5)
+[Seed Audio 1.0 사례](docs/seed-audio-1.0/README_ko.md#case-5)
 
 유형: Demo | 날짜: 2026-06-27
 
@@ -199,7 +199,7 @@ Popcraft의 더빙 영상에는 음원 구성 표시가 있고, 광고는 여러
 
 **다운스트림 비디오 생성 전에 반복되는 MC 또는 시리즈 내레이션에 대한 참조 음성 워크플로를 평가합니다.**
 
-[보관된 사례 전문 읽기](docs/seed-audio-1.0/README_ko.md#case-6)
+[Seed Audio 1.0 사례](docs/seed-audio-1.0/README_ko.md#case-6)
 
 유형: Tutorial | 날짜: 2026-06-27
 
@@ -210,7 +210,7 @@ Popcraft의 더빙 영상에는 음원 구성 표시가 있고, 광고는 여러
 
 **음성 해설, 음성 복제 및 더빙을 위한 보조 네이티브 창의적 작업 공간의 일부로 Seed-Audio 1.0을 평가해 보세요.**
 
-[보관된 사례 전문 읽기](docs/seed-audio-1.0/README_ko.md#case-7)
+[Seed Audio 1.0 사례](docs/seed-audio-1.0/README_ko.md#case-7)
 
 유형: Integration | 날짜: 2026-06-27
 
@@ -221,7 +221,7 @@ Popcraft의 더빙 영상에는 음원 구성 표시가 있고, 광고는 여러
 
 **일본어 음성, 감정 추종, 참조 오디오 정밀도 및 고음 합성음 위험을 평가합니다.**
 
-[보관된 사례 전문 읽기](docs/seed-audio-1.0/README_ko.md#case-8)
+[Seed Audio 1.0 사례](docs/seed-audio-1.0/README_ko.md#case-8)
 
 유형: Evaluation | 날짜: 2026-06-26
 
@@ -232,7 +232,7 @@ Popcraft의 더빙 영상에는 음원 구성 표시가 있고, 광고는 여러
 
 **텍스트 게시물이 오디오 우선 엔터테인먼트가 되는 사회 이야기 내레이션 형식을 테스트합니다.**
 
-[보관된 사례 전문 읽기](docs/seed-audio-1.0/README_ko.md#case-9)
+[Seed Audio 1.0 사례](docs/seed-audio-1.0/README_ko.md#case-9)
 
 유형: Demo | 날짜: 2026-06-29
 
@@ -243,7 +243,7 @@ Popcraft의 더빙 영상에는 음원 구성 표시가 있고, 광고는 여러
 
 **참조 이미지 오디오를 최종 음성 잠금 제작이 아닌 초기 캐릭터 음성 캐스팅으로 평가합니다.**
 
-[보관된 사례 전문 읽기](docs/seed-audio-1.0/README_ko.md#case-10)
+[Seed Audio 1.0 사례](docs/seed-audio-1.0/README_ko.md#case-10)
 
 유형: Evaluation | 날짜: 2026-06-26
 
@@ -254,7 +254,7 @@ Popcraft의 더빙 영상에는 음원 구성 표시가 있고, 광고는 여러
 
 **비디오 생성을 시작하기 전에 성우 및 폴리를 위한 저비용 반복 레이어로 Seed-Audio 1.0을 평가해 보세요.**
 
-[보관된 사례 전문 읽기](docs/seed-audio-1.0/README_ko.md#case-11)
+[Seed Audio 1.0 사례](docs/seed-audio-1.0/README_ko.md#case-11)
 
 유형: Evaluation | 날짜: 2026-06-25
 
@@ -265,7 +265,7 @@ Popcraft의 더빙 영상에는 음원 구성 표시가 있고, 광고는 여러
 
 **음악, 효과음, 음성을 별도 패스로 생성한 뒤 Claude가 Premiere에서 조립하게 하고 타이밍과 페이드는 수동으로 제어하세요.**
 
-[보관된 사례 전문 읽기](docs/seed-audio-1.0/README_ko.md#case-12)
+[Seed Audio 1.0 사례](docs/seed-audio-1.0/README_ko.md#case-12)
 
 유형: Tutorial | 날짜: 2026-07-12
 
@@ -276,7 +276,7 @@ Popcraft의 더빙 영상에는 음원 구성 표시가 있고, 광고는 여러
 
 **완성된 Seedance 편집본을 Seed Audio의 참조 입력으로 쓰고, 화면 액션에 맞춘 타임코드 해설을 만든 뒤, 타이밍 정합을 핵심 평가 리스크로 다루세요.**
 
-[보관된 사례 전문 읽기](docs/seed-audio-1.0/README_ko.md#case-13)
+[Seed Audio 1.0 사례](docs/seed-audio-1.0/README_ko.md#case-13)
 
 유형: Evaluation | 날짜: 2026-07-13
 
@@ -287,7 +287,7 @@ Popcraft의 더빙 영상에는 음원 구성 표시가 있고, 광고는 여러
 
 **Seed Audio로 자신의 목소리를 복제한 뒤, 그 내레이션을 시간축의 뼈대로 삼아 텍스트, 도형 애니메이션, BGM, 자막이 들어가는 모션그래픽 영상을 구성합니다.**
 
-[보관된 사례 전문 읽기](docs/seed-audio-1.0/README_ko.md#case-14)
+[Seed Audio 1.0 사례](docs/seed-audio-1.0/README_ko.md#case-14)
 
 유형: Tutorial | 날짜: 2026-07-16
 
@@ -298,7 +298,7 @@ Popcraft의 더빙 영상에는 음원 구성 표시가 있고, 광고는 여러
 
 **기존 영상을 agent에게 넘겨 새로운 톤으로 스크립트를 다시 쓰게 하고, Seed Audio로 맞는 새 보이스오버를 만든 뒤 화면을 다시 구성합니다.**
 
-[보관된 사례 전문 읽기](docs/seed-audio-1.0/README_ko.md#case-15)
+[Seed Audio 1.0 사례](docs/seed-audio-1.0/README_ko.md#case-15)
 
 유형: Evaluation | 날짜: 2026-07-14
 
@@ -309,7 +309,7 @@ Popcraft의 더빙 영상에는 음원 구성 표시가 있고, 광고는 여러
 
 **한 장의 portrait와 하나의 orchestration prompt만으로 Codex/GPT MCP workflow가 여러 Seedance 장면, Seed Audio 내레이션, 음악, 최종 패키징까지 한 번에 만들게 할 수 있습니다.**
 
-[보관된 사례 전문 읽기](docs/seed-audio-1.0/README_ko.md#case-16)
+[Seed Audio 1.0 사례](docs/seed-audio-1.0/README_ko.md#case-16)
 
 유형: Integration | 날짜: 2026-07-17
 
@@ -320,7 +320,7 @@ Popcraft의 더빙 영상에는 음원 구성 표시가 있고, 광고는 여러
 
 **먼저 캐릭터와 스틸을 고정한 뒤 트레일러 컷을 음악 타임스탬프에 맞추고, 내레이션이나 강조 사운드가 정확히 떨어져야 하는 지점에만 Seed Audio를 사용하세요.**
 
-[보관된 사례 전문 읽기](docs/seed-audio-1.0/README_ko.md#case-17)
+[Seed Audio 1.0 사례](docs/seed-audio-1.0/README_ko.md#case-17)
 
 유형: Tutorial | 날짜: 2026-07-17
 
@@ -331,7 +331,7 @@ Popcraft의 더빙 영상에는 음원 구성 표시가 있고, 광고는 여러
 
 **한두 장의 참조 이미지를 시각 고정축으로 두고 Seed Audio가 음악을 맡게 한 뒤, Seedance로 짧은 영상을 완성된 애니메이션 클립으로 확장합니다.**
 
-[보관된 사례 전문 읽기](docs/seed-audio-1.0/README_ko.md#case-18)
+[Seed Audio 1.0 사례](docs/seed-audio-1.0/README_ko.md#case-18)
 
 유형: Demo | 날짜: 2026-07-16
 
@@ -342,7 +342,7 @@ Popcraft의 더빙 영상에는 음원 구성 표시가 있고, 광고는 여러
 
 **최종 TTS 스택을 고르기 전에 완성된 클립의 화면은 그대로 두고 오디오만 바꿔서, Seed Audio와 다른 TTS의 감정 표현, 억양, 원음 누출을 빠르게 비교합니다.**
 
-[보관된 사례 전문 읽기](docs/seed-audio-1.0/README_ko.md#case-19)
+[Seed Audio 1.0 사례](docs/seed-audio-1.0/README_ko.md#case-19)
 
 유형: Evaluation | 날짜: 2026-07-20
 
@@ -353,7 +353,7 @@ Popcraft의 더빙 영상에는 음원 구성 표시가 있고, 광고는 여러
 
 **방의 소리, 배경음, 캐릭터 행동, 대사를 Seed Audio에서 하나의 장면으로 만들고, 완성된 오디오를 캐릭터 이미지와 함께 후속 영상 모델의 퍼포먼스 레퍼런스로 다시 사용합니다.**
 
-[보관된 사례 전문 읽기](docs/seed-audio-1.0/README_ko.md#case-20)
+[Seed Audio 1.0 사례](docs/seed-audio-1.0/README_ko.md#case-20)
 
 유형: Tutorial | 날짜: 2026-07-20
 
@@ -364,7 +364,7 @@ Popcraft의 더빙 영상에는 음원 구성 표시가 있고, 광고는 여러
 
 **지원되지 않는 언어 파이프라인에서 Seed Audio를 전제로 잡기 전에 짧은 아랍어 대화나 voiceover 테스트를 먼저 돌리세요. 현재 버전은 지원 언어에서 괜찮아 보여도 비지원 언어에서는 바로 무너질 수 있습니다.**
 
-[보관된 사례 전문 읽기](docs/seed-audio-1.0/README_ko.md#case-21)
+[Seed Audio 1.0 사례](docs/seed-audio-1.0/README_ko.md#case-21)
 
 유형: Limit | 날짜: 2026-07-21
 

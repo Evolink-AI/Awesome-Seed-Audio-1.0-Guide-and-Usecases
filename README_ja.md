@@ -144,7 +144,7 @@ Popcraft は、音の層を画面に示す吹き替えと、複数の声や効�
 
 **マルチスピーカーの対話と背景効果が後のビデオ生成をガイドする、オーディオファーストのビデオワークフローを構築します。**
 
-[保存済みの事例全文を読む](docs/seed-audio-1.0/README_ja.md#case-1)
+[Seed Audio 1.0 の事例](docs/seed-audio-1.0/README_ja.md#case-1)
 
 タイプ: Tutorial | 日付: 2026-06-26
 
@@ -155,7 +155,7 @@ Popcraft は、音の層を画面に示す吹き替えと、複数の声や効�
 
 **Seed-Audio 1.0 がマルチクリップ ビデオ ストーリーのタイミングと一貫性の問題を軽減できるかどうかをテストします。**
 
-[保存済みの事例全文を読む](docs/seed-audio-1.0/README_ja.md#case-2)
+[Seed Audio 1.0 の事例](docs/seed-audio-1.0/README_ja.md#case-2)
 
 タイプ: Evaluation | 日付: 2026-06-25
 
@@ -166,7 +166,7 @@ Popcraft は、音の層を画面に示す吹き替えと、複数の声や効�
 
 **音声の生成、キービジュアルの作成、両方を Seedance リファレンスとして使用するという 3 ステップのワークフローを構築します。**
 
-[保存済みの事例全文を読む](docs/seed-audio-1.0/README_ja.md#case-3)
+[Seed Audio 1.0 の事例](docs/seed-audio-1.0/README_ja.md#case-3)
 
 タイプ: Tutorial | 日付: 2026-06-27
 
@@ -177,7 +177,7 @@ Popcraft は、音の層を画面に示す吹き替えと、複数の声や効�
 
 **複数の音声、アンビエンス、BGM を備えたコンパクトなオーディオ ドラマ シーン用の Seed-Audio 1.0 を評価します。**
 
-[保存済みの事例全文を読む](docs/seed-audio-1.0/README_ja.md#case-4)
+[Seed Audio 1.0 の事例](docs/seed-audio-1.0/README_ja.md#case-4)
 
 タイプ: Tutorial | 日付: 2026-06-28
 
@@ -188,7 +188,7 @@ Popcraft は、音の層を画面に示す吹き替えと、複数の声や効�
 
 **Seed-Audio が対話、伝達、および明確なキャラクターの声を生成するシーンレベルの言語推論をテストします。**
 
-[保存済みの事例全文を読む](docs/seed-audio-1.0/README_ja.md#case-5)
+[Seed Audio 1.0 の事例](docs/seed-audio-1.0/README_ja.md#case-5)
 
 タイプ: Demo | 日付: 2026-06-27
 
@@ -199,7 +199,7 @@ Popcraft は、音の層を画面に示す吹き替えと、複数の声や効�
 
 **ダウンストリームビデオ生成前に、反復的な MC またはシリーズのナレーションのリファレンス音声ワークフローを評価します。**
 
-[保存済みの事例全文を読む](docs/seed-audio-1.0/README_ja.md#case-6)
+[Seed Audio 1.0 の事例](docs/seed-audio-1.0/README_ja.md#case-6)
 
 タイプ: Tutorial | 日付: 2026-06-27
 
@@ -210,7 +210,7 @@ Popcraft は、音の層を画面に示す吹き替えと、複数の声や効�
 
 **ナレーション、音声クローン、およびダビングのためのアシスタントネイティブのクリエイティブワークスペースの一部として Seed-Audio 1.0 を評価します。**
 
-[保存済みの事例全文を読む](docs/seed-audio-1.0/README_ja.md#case-7)
+[Seed Audio 1.0 の事例](docs/seed-audio-1.0/README_ja.md#case-7)
 
 タイプ: Integration | 日付: 2026-06-27
 
@@ -221,7 +221,7 @@ Popcraft は、音の層を画面に示す吹き替えと、複数の声や効�
 
 **日本語の音声、感情の追従性、基準音声の精度、高音の合成音のリスクを評価します。**
 
-[保存済みの事例全文を読む](docs/seed-audio-1.0/README_ja.md#case-8)
+[Seed Audio 1.0 の事例](docs/seed-audio-1.0/README_ja.md#case-8)
 
 タイプ: Evaluation | 日付: 2026-06-26
 
@@ -232,7 +232,7 @@ Popcraft は、音の層を画面に示す吹き替えと、複数の声や効�
 
 **テキスト投稿がオーディオファーストのエンターテイメントになるソーシャルストーリーのナレーション形式をテストします。**
 
-[保存済みの事例全文を読む](docs/seed-audio-1.0/README_ja.md#case-9)
+[Seed Audio 1.0 の事例](docs/seed-audio-1.0/README_ja.md#case-9)
 
 タイプ: Demo | 日付: 2026-06-29
 
@@ -243,7 +243,7 @@ Popcraft は、音の層を画面に示す吹き替えと、複数の声や効�
 
 **最終的なボイスロック制作ではなく、初期のキャラクターボイスキャストとして参照イメージオーディオを評価します。**
 
-[保存済みの事例全文を読む](docs/seed-audio-1.0/README_ja.md#case-10)
+[Seed Audio 1.0 の事例](docs/seed-audio-1.0/README_ja.md#case-10)
 
 タイプ: Evaluation | 日付: 2026-06-26
 
@@ -254,7 +254,7 @@ Popcraft は、音の層を画面に示す吹き替えと、複数の声や効�
 
 **ビデオ生成に取り組む前に、音声演技とフォーリー用の低コストの反復レイヤーとして Seed-Audio 1.0 を評価します。**
 
-[保存済みの事例全文を読む](docs/seed-audio-1.0/README_ja.md#case-11)
+[Seed Audio 1.0 の事例](docs/seed-audio-1.0/README_ja.md#case-11)
 
 タイプ: Evaluation | 日付: 2026-06-25
 
@@ -265,7 +265,7 @@ Popcraft は、音の層を画面に示す吹き替えと、複数の声や効�
 
 **音楽、効果音、音声を別々に生成し、Claude に Premiere 上で組み立てさせながら、タイミングとフェードを手動で調整できる状態を保ちます。**
 
-[保存済みの事例全文を読む](docs/seed-audio-1.0/README_ja.md#case-12)
+[Seed Audio 1.0 の事例](docs/seed-audio-1.0/README_ja.md#case-12)
 
 タイプ: Tutorial | 日付: 2026-07-12
 
@@ -276,7 +276,7 @@ Popcraft は、音の層を画面に示す吹き替えと、複数の声や効�
 
 **完成した Seedance 編集を Seed Audio の参照入力にし、映像アクションから時間指定の実況文を作り、タイミング一致を主な評価リスクとして扱います。**
 
-[保存済みの事例全文を読む](docs/seed-audio-1.0/README_ja.md#case-13)
+[Seed Audio 1.0 の事例](docs/seed-audio-1.0/README_ja.md#case-13)
 
 タイプ: Evaluation | 日付: 2026-07-13
 
@@ -287,7 +287,7 @@ Popcraft は、音の層を画面に示す吹き替えと、複数の声や効�
 
 **Seed Audio で自分の声をクローン化し、そのナレーションを時間軸の骨格として、テキスト、図形アニメーション、BGM、字幕を含むモーショングラフィックス動画を組み立てます。**
 
-[保存済みの事例全文を読む](docs/seed-audio-1.0/README_ja.md#case-14)
+[Seed Audio 1.0 の事例](docs/seed-audio-1.0/README_ja.md#case-14)
 
 タイプ: Tutorial | 日付: 2026-07-16
 
@@ -298,7 +298,7 @@ Popcraft は、音の層を画面に示す吹き替えと、複数の声や効�
 
 **既存の動画を agent に渡し、新しいトーン向けに script を書き換えさせてから、Seed Audio で合う voiceover を生成し、映像を組み直します。**
 
-[保存済みの事例全文を読む](docs/seed-audio-1.0/README_ja.md#case-15)
+[Seed Audio 1.0 の事例](docs/seed-audio-1.0/README_ja.md#case-15)
 
 タイプ: Evaluation | 日付: 2026-07-14
 
@@ -309,7 +309,7 @@ Popcraft は、音の層を画面に示す吹き替えと、複数の声や効�
 
 **1枚の人物写真と1本の総合指示だけで、Codex/GPT の MCP 連携に複数の Seedance 映像、Seed Audio のナレーション、音楽、仕上げ処理まで一括で進めさせます。**
 
-[保存済みの事例全文を読む](docs/seed-audio-1.0/README_ja.md#case-16)
+[Seed Audio 1.0 の事例](docs/seed-audio-1.0/README_ja.md#case-16)
 
 タイプ: Integration | 日付: 2026-07-17
 
@@ -320,7 +320,7 @@ Popcraft は、音の層を画面に示す吹き替えと、複数の声や効�
 
 **先に登場人物と静止画を固め、その後で予告編のカットを音楽の時間軸に合わせ、正確な入りが必要なナレーションや強調効果音だけに Seed Audio を使います。**
 
-[保存済みの事例全文を読む](docs/seed-audio-1.0/README_ja.md#case-17)
+[Seed Audio 1.0 の事例](docs/seed-audio-1.0/README_ja.md#case-17)
 
 タイプ: Tutorial | 日付: 2026-07-17
 
@@ -331,7 +331,7 @@ Popcraft は、音の層を画面に示す吹き替えと、複数の声や効�
 
 **1〜2 枚の参照画像を見た目の固定軸にし、Seed Audio に音楽を任せ、Seedance で短編を完成したアニメ映像へ広げます。**
 
-[保存済みの事例全文を読む](docs/seed-audio-1.0/README_ja.md#case-18)
+[Seed Audio 1.0 の事例](docs/seed-audio-1.0/README_ja.md#case-18)
 
 タイプ: Demo | 日付: 2026-07-16
 
@@ -342,7 +342,7 @@ Popcraft は、音の層を画面に示す吹き替えと、複数の声や効�
 
 **本番の TTS スタックを決める前に、完成クリップの映像を固定したまま音声だけ差し替え、Seed Audio と他の TTS の感情表現、訛り、元音声の残り方を比べます。**
 
-[保存済みの事例全文を読む](docs/seed-audio-1.0/README_ja.md#case-19)
+[Seed Audio 1.0 の事例](docs/seed-audio-1.0/README_ja.md#case-19)
 
 タイプ: Evaluation | 日付: 2026-07-20
 
@@ -353,7 +353,7 @@ Popcraft は、音の層を画面に示す吹き替えと、複数の声や効�
 
 **部屋の音、環境音、キャラクターの振る舞い、台詞を Seed Audio 上で一つのシーンとしてまとめて作り、その完成音声をキャラクター画像と一緒に動画モデルの演技リファレンスとして再利用します。**
 
-[保存済みの事例全文を読む](docs/seed-audio-1.0/README_ja.md#case-20)
+[Seed Audio 1.0 の事例](docs/seed-audio-1.0/README_ja.md#case-20)
 
 タイプ: Tutorial | 日付: 2026-07-20
 
@@ -364,7 +364,7 @@ Popcraft は、音の層を画面に示す吹き替えと、複数の声や効�
 
 **非対応言語パイプラインで Seed Audio を前提にする前に、短いアラビア語の台詞や voiceover テストを走らせてください。現行版は対応言語では使えても、非対応言語では破綻する可能性があります。**
 
-[保存済みの事例全文を読む](docs/seed-audio-1.0/README_ja.md#case-21)
+[Seed Audio 1.0 の事例](docs/seed-audio-1.0/README_ja.md#case-21)
 
 タイプ: Limit | 日付: 2026-07-21
 
