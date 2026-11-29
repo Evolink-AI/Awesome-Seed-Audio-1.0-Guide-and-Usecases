@@ -11,11 +11,12 @@ from pathlib import Path
 from urllib.parse import quote
 
 sys.dont_write_bytecode = True
-from build_seed_audio_1_5 import HISTORY, load_data, render_archive, render_homepage
+from build_seed_audio_1_5 import HISTORY, catalog_rows, load_data, render_archive, render_homepage
 
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = json.loads((ROOT / "data" / "use-cases.json").read_text(encoding="utf-8"))
+BANNERS = load_data("usecase-update-config.json")["banner_policy"]
 CASE_TRANSLATIONS = json.loads((ROOT / "data" / "use-case-translations.json").read_text(encoding="utf-8"))
 VOICE_DATA = json.loads((ROOT / "data" / "voice-list.json").read_text(encoding="utf-8"))
 VOICE_SOURCES = VOICE_DATA["voices"]
@@ -613,7 +614,7 @@ def build_header(locale: str) -> list[str]:
     return [
         "<div align=\"center\">",
         "",
-        f"<a href=\"{banner_url}\"><img src=\"images/en.png\" alt=\"Seed-Audio 1.0 usecase repository banner\" width=\"760\"></a>",
+        f"<a href=\"{banner_url}\"><img src=\"{BANNERS['archive_source']}\" alt=\"Seed-Audio 1.0 usecase repository banner\" width=\"760\"></a>",
         "",
         "[![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](LICENSE)",
         f"[![Try it on Evolink](https://img.shields.io/badge/Try_it_on-Evolink-black)]({badge_url})",
@@ -692,19 +693,19 @@ def build_case_details(locale: str) -> list[str]:
             ]
         )
         media = case.get("media") or {}
-        if media.get("type") == "video" and media.get("thumbnail_path") and media.get("download_url"):
+        if media.get("type") == "video" and media.get("poster_url") and media.get("remote_url"):
             player_url = f"{PAGES_PLAYER_BASE}/case-{case['number']:02d}.html"
-            poster_url = media["thumbnail_path"]
+            poster_url = media["poster_url"]
             lines.extend(
                 [
-                    f"[![{tr(locale, 'case')} {case['number']} video preview]({poster_url})]({player_url})",
+                    f"[![{tr(locale, 'case')} {case['number']} video preview]({poster_url})]({media['remote_url']})",
                     "",
                     f"[{tr(locale, 'open_video')}]({player_url})",
                     "",
                 ]
             )
-        elif media.get("type") == "image" and media.get("path"):
-            image_url = media["path"]
+        elif media.get("type") == "image" and media.get("remote_url"):
+            image_url = media["remote_url"]
             lines.extend(
                 [
                     f"![{tr(locale, 'case')} {case['number']} media]({image_url})",
@@ -788,8 +789,8 @@ def build_player_page(case: dict) -> str:
     source_url = html.escape(case["source_url"], quote=True)
     author = html.escape(case["author"])
     author_url = html.escape(case["author_url"], quote=True)
-    video_src = html.escape(media["download_url"], quote=True)
-    poster_src = html.escape(f"../../{media['thumbnail_path']}", quote=True)
+    video_src = html.escape(media["remote_url"], quote=True)
+    poster_src = html.escape(media["poster_url"], quote=True)
     case_url = f"{REPOSITORY_URL}/blob/main/{HISTORY}/README.md#case-{number}"
     return f"""<!doctype html>
 <html lang="en">
@@ -883,11 +884,28 @@ def build_player_pages() -> None:
         media = case.get("media") or {}
         if media.get("type") != "video":
             continue
-        if not media.get("download_url") or not media.get("thumbnail_path"):
+        if not media.get("remote_url") or not media.get("poster_url"):
             continue
         path = player_dir / f"case-{case['number']:02d}.html"
         path.write_text(build_player_page(case), encoding="utf-8")
         print(f"wrote {path.relative_to(ROOT)}")
+
+
+def homepage_cases(locale: str, rows: list[dict], copy: dict) -> list[dict]:
+    result = []
+    for case in rows:
+        if case["model_version"] == "1.0":
+            result.append({
+                **case,
+                "title": localized_case_title(locale, case),
+                "takeaway": localized_takeaway(locale, case),
+            })
+        elif locale != "en":
+            title, takeaway, notes = copy["cases"][str(case["alias"])]
+            result.append({**case, "title": title, "takeaway": takeaway, "notes": notes})
+        else:
+            result.append(case)
+    return result
 
 
 def main() -> int:
@@ -898,10 +916,17 @@ def main() -> int:
     archive.mkdir(parents=True, exist_ok=True)
     current = load_data("use-cases-1.5.json")["cases"]
     current_copy = load_data("seed-audio-1.5-locales.json")
+    catalog = catalog_rows(current, DATA["cases"])
+    fields = ("number", "title", "takeaway", "category", "source_url", "author", "author_url", "type", "date", "model_version")
+    index = {"cases": [{field: case[field] for field in fields} for case in catalog]}
+    (ROOT / "data/usecase-catalog.json").write_text(json.dumps(index, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     for key, loc in LOCALES.items():
         path = ROOT / loc["file"]
         copy = current_copy[key]
-        path.write_text(render_homepage(key, LOCALES, badge, current, copy), encoding="utf-8")
+        path.write_text(
+            render_homepage(key, LOCALES, badge, homepage_cases(key, catalog, copy), copy, BANNERS["source"]),
+            encoding="utf-8",
+        )
         archive_path = archive / loc["file"]
         archive_path.write_text(
             render_archive(build_readme(key), loc["file"], copy["headings"]["quick"]),

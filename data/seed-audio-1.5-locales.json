@@ -2,7 +2,7 @@
   "en": {
     "headings": {
       "title": "Guide and Use Cases",
-      "quick": "How to use Seed Audio 1.5 (Quick Start)",
+      "quick": "Quick Start",
       "docs": "Open the BytePlus node guide",
       "history": "Browse all 21 Seed Audio 1.0 cases",
       "intro": "Introduction",
@@ -10,7 +10,7 @@
       "count": "selected Seed Audio 1.5 cases",
       "menu": "Menu",
       "case": "Case",
-      "goal": "What to try",
+      "goal": "What it shows",
       "workflows": "Scene audio workflows",
       "by": "by",
       "observed": "Date observed. The source gives no publication date.",
@@ -20,7 +20,16 @@
       "related": "Related Repositories",
       "ack": "Acknowledge",
       "coast": "Play the coastal scene",
-      "sample": "Copy this starter prompt"
+      "sample": "Copy this starter prompt",
+      "start_here": "How to use Seed Audio 1.5",
+      "category": "Category",
+      "type": "Type",
+      "date": "Date",
+      "section": "Section",
+      "purpose": "Purpose",
+      "landing": "Read the Seed Audio 1.5 overview on EvoLink",
+      "archive_case": "Read the full archived case",
+      "first_clip": "Seed Audio 1.5 node in text-to-audio mode"
     },
     "steps": [
       "Install or update the BytePlus ModelArk node pack in ComfyUI. Follow the node guide to configure your ModelArk account for Singapore.",
@@ -35,12 +44,18 @@
     "fields": "Each case names its source and creator, a practical takeaway, the evidence type, and the relevant date.",
     "note": "Sources distinguish runnable integrations from prerecorded showcases. The latter demonstrate an output and its creative direction.",
     "corrections": "Report broken links, incorrect attribution, or rights concerns through",
-    "cases": {}
+    "cases": {},
+    "reader_use": "Use the guide to set up a first clip, compare listening examples, and choose a workflow for your source material.",
+    "navigation_purposes": {
+      "quick": "Set up a first generation and try the starter prompt.",
+      "related": "Open the maintained BytePlus nodes and their documentation.",
+      "ack": "Review credits and report corrections."
+    }
   },
   "zh-CN": {
     "headings": {
       "title": "使用指南与案例",
-      "quick": "到底如何使用",
+      "quick": "快速开始",
       "docs": "打开 BytePlus 节点说明",
       "history": "查看 Seed Audio 1.0 的全部 21 个案例",
       "intro": "简介",
@@ -48,7 +63,7 @@
       "count": "个 Seed Audio 1.5 精选案例",
       "menu": "目录",
       "case": "案例",
-      "goal": "可以尝试什么",
+      "goal": "展示重点",
       "workflows": "场景音频工作流",
       "by": "作者",
       "observed": "此日期为查阅日期，来源未标发布日期。",
@@ -58,7 +73,16 @@
       "related": "相关仓库",
       "ack": "致谢",
       "coast": "播放海岸场景",
-      "sample": "可以先复制这条提示词"
+      "sample": "可以先复制这条提示词",
+      "start_here": "到底如何使用",
+      "category": "分类",
+      "type": "类型",
+      "date": "日期",
+      "section": "章节",
+      "purpose": "用途",
+      "landing": "查看 EvoLink 的 Seed Audio 1.5 介绍",
+      "archive_case": "查看完整历史案例",
+      "first_clip": "文本生成音频模式下的 Seed Audio 1.5 节点"
     },
     "steps": [
       "在 ComfyUI 安装或更新 BytePlus ModelArk 节点包，按节点说明配置新加坡区域的 ModelArk 账户。",
@@ -89,12 +113,18 @@
         "分别试听配音片段和广告，关注人声、音效和音乐各在什么时间进入。",
         "Popcraft 展示了两段成品。配音视频在画面上标明各声音层，广告则展示多个声音如何按时间推进。"
       ]
+    },
+    "reader_use": "用这份指南生成第一段音频、试听案例，并为现有素材挑选合适的工作流。",
+    "navigation_purposes": {
+      "quick": "完成第一次生成并试用起步提示词。",
+      "related": "打开 BytePlus 节点仓库和说明。",
+      "ack": "查看署名并报告需要纠正的问题。"
     }
   },
   "zh-TW": {
     "headings": {
       "title": "使用指南與案例",
-      "quick": "如何實際使用",
+      "quick": "快速開始",
       "docs": "開啟 BytePlus 節點說明",
       "history": "查看 Seed Audio 1.0 的全部 21 個案例",
       "intro": "簡介",
@@ -102,7 +132,7 @@
       "count": "個 Seed Audio 1.5 精選案例",
       "menu": "目錄",
       "case": "案例",
-      "goal": "可以嘗試什麼",
+      "goal": "展示重點",
       "workflows": "場景音訊工作流程",
       "by": "作者",
       "observed": "此日期為查閱日期，來源未標註發布日期。",
@@ -112,7 +142,16 @@
       "related": "相關儲存庫",
       "ack": "致謝",
       "coast": "播放海岸場景",
-      "sample": "可以先複製這段提示詞"
+      "sample": "可以先複製這段提示詞",
+      "start_here": "如何實際使用",
+      "category": "分類",
+      "type": "類型",
+      "date": "日期",
+      "section": "章節",
+      "purpose": "用途",
+      "landing": "查看 EvoLink 的 Seed Audio 1.5 介紹",
+      "archive_case": "查看完整歷史案例",
+      "first_clip": "文字生成音訊模式下的 Seed Audio 1.5 節點"
     },
     "steps": [
       "在 ComfyUI 安裝或更新 BytePlus ModelArk 節點套件，依節點說明設定新加坡區域的 ModelArk 帳戶。",
@@ -143,12 +182,18 @@
         "比較配音和廣告，聽清人聲、音效和音樂的進場時機。",
         "Popcraft 展示兩段成品。配音影片標註聲音層，廣告呈現多個聲音依時間推進的效果。"
       ]
+    },
+    "reader_use": "用這份指南生成第一段音訊、試聽案例，並為手邊素材挑選合適的工作流程。",
+    "navigation_purposes": {
+      "quick": "完成第一次生成並試用起始提示詞。",
+      "related": "開啟 BytePlus 節點儲存庫與說明。",
+      "ack": "查看署名並回報需要更正的問題。"
     }
   },
   "es": {
     "headings": {
       "title": "Guía y casos de uso",
-      "quick": "Cómo usar Seed Audio 1.5",
+      "quick": "Inicio rápido",
       "docs": "Abrir la guía del nodo BytePlus",
       "history": "Ver los 21 casos de Seed Audio 1.0",
       "intro": "Introducción",
@@ -156,7 +201,7 @@
       "count": "casos seleccionados de Seed Audio 1.5",
       "menu": "Índice",
       "case": "Caso",
-      "goal": "Qué probar",
+      "goal": "Qué muestra",
       "workflows": "Flujos de audio para escenas",
       "by": "por",
       "observed": "Fecha de consulta. La fuente no indica cuándo se publicó.",
@@ -166,7 +211,16 @@
       "related": "Repositorios relacionados",
       "ack": "Agradecimientos",
       "coast": "Reproducir la escena costera",
-      "sample": "Copia este prompt para empezar"
+      "sample": "Copia este prompt para empezar",
+      "start_here": "Cómo usar Seed Audio 1.5",
+      "category": "Categoría",
+      "type": "Tipo",
+      "date": "Fecha",
+      "section": "Sección",
+      "purpose": "Finalidad",
+      "landing": "Ver la descripción de Seed Audio 1.5 en EvoLink",
+      "archive_case": "Leer el caso archivado completo",
+      "first_clip": "Nodo Seed Audio 1.5 en modo de texto a audio"
     },
     "steps": [
       "Instala o actualiza el paquete BytePlus ModelArk en ComfyUI. Configura tu cuenta ModelArk para Singapur según la guía del nodo.",
@@ -197,12 +251,18 @@
         "Compara cuándo entran las voces, los efectos y la música en ambos clips.",
         "Popcraft publica un vídeo con las capas sonoras rotuladas y un anuncio con varias voces y efectos organizados en el tiempo."
       ]
+    },
+    "reader_use": "Usa la guía para generar un primer clip, comparar muestras y elegir un flujo para tus materiales.",
+    "navigation_purposes": {
+      "quick": "Configurar la primera generación y probar el prompt inicial.",
+      "related": "Abrir el repositorio de nodos BytePlus y su documentación.",
+      "ack": "Consultar los créditos y proponer correcciones."
     }
   },
   "pt": {
     "headings": {
       "title": "Guia e casos de uso",
-      "quick": "Como usar o Seed Audio 1.5",
+      "quick": "Início rápido",
       "docs": "Abrir o guia do nó da BytePlus",
       "history": "Ver os 21 casos do Seed Audio 1.0",
       "intro": "Introdução",
@@ -210,7 +270,7 @@
       "count": "casos selecionados do Seed Audio 1.5",
       "menu": "Índice",
       "case": "Caso",
-      "goal": "O que experimentar",
+      "goal": "O que mostra",
       "workflows": "Fluxos de áudio para cenas",
       "by": "por",
       "observed": "Data de consulta. A fonte não indica a data de publicação.",
@@ -220,7 +280,16 @@
       "related": "Repositórios relacionados",
       "ack": "Agradecimentos",
       "coast": "Reproduzir a cena costeira",
-      "sample": "Copie este prompt para começar"
+      "sample": "Copie este prompt para começar",
+      "start_here": "Como usar o Seed Audio 1.5",
+      "category": "Categoria",
+      "type": "Tipo",
+      "date": "Data",
+      "section": "Seção",
+      "purpose": "Finalidade",
+      "landing": "Ver a apresentação do Seed Audio 1.5 no EvoLink",
+      "archive_case": "Ler o caso arquivado completo",
+      "first_clip": "Nó Seed Audio 1.5 no modo de texto para áudio"
     },
     "steps": [
       "Instale ou atualize o pacote BytePlus ModelArk no ComfyUI e siga o guia do nó para configurar sua conta ModelArk para Singapura.",
@@ -251,12 +320,18 @@
         "Compare os momentos em que entram as vozes, os efeitos e a música.",
         "A Popcraft mostra um vídeo com as camadas identificadas e um anúncio com vozes e efeitos distribuídos em uma linha do tempo."
       ]
+    },
+    "reader_use": "Use o guia para gerar um primeiro clipe, comparar amostras e escolher um fluxo para seus materiais.",
+    "navigation_purposes": {
+      "quick": "Configurar a primeira geração e testar o prompt inicial.",
+      "related": "Abrir o repositório de nós da BytePlus e a documentação.",
+      "ack": "Consultar os créditos e enviar correções."
     }
   },
   "ja": {
     "headings": {
       "title": "使い方と事例",
-      "quick": "Seed Audio 1.5 の使い方",
+      "quick": "クイックスタート",
       "docs": "BytePlus のノードガイドを開く",
       "history": "Seed Audio 1.0 の全21事例を見る",
       "intro": "はじめに",
@@ -264,9 +339,9 @@
       "count": "件の Seed Audio 1.5 事例",
       "menu": "目次",
       "case": "ケース",
-      "goal": "試すこと",
+      "goal": "確認できること",
       "workflows": "シーン音声のワークフロー",
-      "by": "作者",
+      "by": "投稿者",
       "observed": "確認日。参照元に公開日の記載はありません。",
       "video": "吹き替えの例を再生",
       "audio": "タイムコード付き広告の例を再生",
@@ -274,7 +349,16 @@
       "related": "関連リポジトリ",
       "ack": "謝辞",
       "coast": "海岸の音を再生",
-      "sample": "最初に試すプロンプト"
+      "sample": "最初に試すプロンプト",
+      "start_here": "Seed Audio 1.5 の使い方",
+      "category": "カテゴリ",
+      "type": "タイプ",
+      "date": "日付",
+      "section": "セクション",
+      "purpose": "目的",
+      "landing": "EvoLink の Seed Audio 1.5 概要を見る",
+      "archive_case": "保存済みの事例全文を読む",
+      "first_clip": "テキスト音声生成モードの Seed Audio 1.5 ノード"
     },
     "steps": [
       "ComfyUI に BytePlus ModelArk ノードパックをインストールまたは更新し、ガイドに従って ModelArk アカウントのリージョンをシンガポールに設定します。",
@@ -305,12 +389,18 @@
         "セリフ、効果音、音楽がどのタイミングで入るかを聞き比べます。",
         "Popcraft は、音の層を画面に示す吹き替えと、複数の声や効果音を時間順に配した広告を紹介しています。"
       ]
+    },
+    "reader_use": "最初の音声生成や作例の試聴に使い、素材に合うワークフローを選びます。",
+    "navigation_purposes": {
+      "quick": "初回生成を設定し、開始用のプロンプトを試します。",
+      "related": "BytePlus のノードリポジトリと説明を開きます。",
+      "ack": "クレジットを確認し、訂正を依頼します。"
     }
   },
   "ko": {
     "headings": {
       "title": "사용 가이드와 사례",
-      "quick": "Seed Audio 1.5 사용 방법",
+      "quick": "빠른 시작",
       "docs": "BytePlus 노드 가이드 열기",
       "history": "Seed Audio 1.0 사례 21개 모두 보기",
       "intro": "소개",
@@ -318,7 +408,7 @@
       "count": "개의 Seed Audio 1.5 사례",
       "menu": "목차",
       "case": "사례",
-      "goal": "시도해 볼 작업",
+      "goal": "보여주는 점",
       "workflows": "장면 오디오 워크플로",
       "by": "작성자",
       "observed": "확인 날짜입니다. 출처에 게시일이 표시되지 않습니다.",
@@ -328,7 +418,16 @@
       "related": "관련 저장소",
       "ack": "감사의 말",
       "coast": "해안 장면 재생",
-      "sample": "이 프롬프트로 시작하기"
+      "sample": "이 프롬프트로 시작하기",
+      "start_here": "Seed Audio 1.5 사용 방법",
+      "category": "분류",
+      "type": "유형",
+      "date": "날짜",
+      "section": "섹션",
+      "purpose": "목적",
+      "landing": "EvoLink의 Seed Audio 1.5 소개 보기",
+      "archive_case": "보관된 사례 전문 읽기",
+      "first_clip": "텍스트 오디오 모드의 Seed Audio 1.5 노드"
     },
     "steps": [
       "ComfyUI에서 BytePlus ModelArk 노드 팩을 설치하거나 업데이트합니다. 노드 가이드에 따라 ModelArk 계정을 싱가포르 리전으로 설정합니다.",
@@ -359,12 +458,18 @@
         "두 예시에서 대사, 효과음과 음악이 각각 언제 들어오는지 비교합니다.",
         "Popcraft의 더빙 영상에는 음원 구성 표시가 있고, 광고는 여러 목소리와 효과가 시간에 맞춰 배치되는 예를 보여 줍니다."
       ]
+    },
+    "reader_use": "첫 오디오를 생성하고 예시를 비교해 가지고 있는 소재에 맞는 워크플로를 선택합니다.",
+    "navigation_purposes": {
+      "quick": "첫 생성을 설정하고 시작 프롬프트를 시도합니다.",
+      "related": "BytePlus 노드 저장소와 설명서를 엽니다.",
+      "ack": "출처를 확인하고 정정 사항을 알려 줍니다."
     }
   },
   "de": {
     "headings": {
       "title": "Anleitung und Anwendungsfälle",
-      "quick": "So verwenden Sie Seed Audio 1.5",
+      "quick": "Schnellstart",
       "docs": "BytePlus-Anleitung zum Knoten öffnen",
       "history": "Alle 21 Fälle von Seed Audio 1.0 ansehen",
       "intro": "Einführung",
@@ -372,7 +477,7 @@
       "count": "ausgewählte Fälle zu Seed Audio 1.5",
       "menu": "Inhalt",
       "case": "Fall",
-      "goal": "Was Sie ausprobieren können",
+      "goal": "Was der Fall zeigt",
       "workflows": "Arbeitsabläufe für Szenenton",
       "by": "von",
       "observed": "Abrufdatum. Die Quelle nennt kein Veröffentlichungsdatum.",
@@ -382,7 +487,16 @@
       "related": "Verwandte Repositories",
       "ack": "Danksagung",
       "coast": "Küstenszene abspielen",
-      "sample": "Diesen Startprompt kopieren"
+      "sample": "Diesen Startprompt kopieren",
+      "start_here": "So verwenden Sie Seed Audio 1.5",
+      "category": "Kategorie",
+      "type": "Typ",
+      "date": "Datum",
+      "section": "Abschnitt",
+      "purpose": "Zweck",
+      "landing": "Seed Audio 1.5 bei EvoLink ansehen",
+      "archive_case": "Den vollständigen archivierten Fall lesen",
+      "first_clip": "Seed Audio 1.5-Knoten im Text-zu-Audio-Modus"
     },
     "steps": [
       "Installieren oder aktualisieren Sie das BytePlus-ModelArk-Paket in ComfyUI. Richten Sie Ihr ModelArk-Konto nach der Anleitung für Singapur ein.",
@@ -413,12 +527,18 @@
         "Vergleichen Sie die Einsätze von Stimmen, Effekten und Musik in beiden Beispielen.",
         "Popcraft zeigt ein Video mit beschrifteten Tonebenen und einen Werbeclip mit zeitlich angeordneten Stimmen und Effekten."
       ]
+    },
+    "reader_use": "Erzeugen Sie den ersten Clip, vergleichen Sie Hörbeispiele und wählen Sie einen Ablauf für Ihr Ausgangsmaterial.",
+    "navigation_purposes": {
+      "quick": "Die erste Generierung einrichten und den Startprompt ausprobieren.",
+      "related": "Das BytePlus-Repository mit Knoten und Anleitung öffnen.",
+      "ack": "Quellenangaben prüfen und Korrekturen melden."
     }
   },
   "fr": {
     "headings": {
       "title": "Guide et cas d’usage",
-      "quick": "Comment utiliser Seed Audio 1.5",
+      "quick": "Démarrage rapide",
       "docs": "Ouvrir le guide du nœud BytePlus",
       "history": "Consulter les 21 cas de Seed Audio 1.0",
       "intro": "Introduction",
@@ -426,7 +546,7 @@
       "count": "cas sélectionnés de Seed Audio 1.5",
       "menu": "Sommaire",
       "case": "Cas",
-      "goal": "Quoi essayer",
+      "goal": "Ce que montre le cas",
       "workflows": "Flux de création sonore",
       "by": "par",
       "observed": "Date de consultation. La source ne précise pas la date de publication.",
@@ -436,7 +556,16 @@
       "related": "Dépôts associés",
       "ack": "Remerciements",
       "coast": "Lire la scène de bord de mer",
-      "sample": "Copier ce prompt de départ"
+      "sample": "Copier ce prompt de départ",
+      "start_here": "Comment utiliser Seed Audio 1.5",
+      "category": "Catégorie",
+      "type": "Type",
+      "date": "Date",
+      "section": "Section",
+      "purpose": "Objectif",
+      "landing": "Consulter la présentation de Seed Audio 1.5 sur EvoLink",
+      "archive_case": "Lire le cas archivé en entier",
+      "first_clip": "Nœud Seed Audio 1.5 en mode texte vers audio"
     },
     "steps": [
       "Installez ou mettez à jour le pack BytePlus ModelArk dans ComfyUI. Suivez le guide du nœud pour configurer votre compte ModelArk pour Singapour.",
@@ -467,22 +596,28 @@
         "Comparez les moments où entrent les voix, les effets et la musique.",
         "Popcraft montre un doublage dont les couches sont annotées à l’écran et un exemple publicitaire qui répartit les voix et les effets dans le temps."
       ]
+    },
+    "reader_use": "Générez un premier extrait, comparez les exemples à écouter et choisissez un flux pour vos sources.",
+    "navigation_purposes": {
+      "quick": "Configurer la première génération et tester le prompt de départ.",
+      "related": "Ouvrir le dépôt des nœuds BytePlus et sa documentation.",
+      "ack": "Consulter les crédits et signaler une correction."
     }
   },
   "tr": {
     "headings": {
       "title": "Kılavuz ve kullanım örnekleri",
-      "quick": "Seed Audio 1.5 nasıl kullanılır",
+      "quick": "Hızlı başlangıç",
       "docs": "BytePlus düğüm kılavuzunu aç",
       "history": "Seed Audio 1.0 için 21 vakanın tümünü gör",
       "intro": "Giriş",
       "overview": "Genel bakış",
       "count": "seçilmiş Seed Audio 1.5 vakası",
       "menu": "İçindekiler",
-      "case": "Vaka",
-      "goal": "Neyi denemeli",
+      "case": "Örnek",
+      "goal": "Neyi gösterir",
       "workflows": "Sahne sesi iş akışları",
-      "by": "yazar",
+      "by": "yazan",
       "observed": "İnceleme tarihi. Kaynak, yayın tarihini belirtmiyor.",
       "video": "Dublaj örneğini oynat",
       "audio": "Zamanlanmış reklamı dinle",
@@ -490,7 +625,16 @@
       "related": "İlgili depolar",
       "ack": "Teşekkür",
       "coast": "Kıyı sahnesini oynat",
-      "sample": "Başlangıç için bu istemi kopyalayın"
+      "sample": "Başlangıç için bu istemi kopyalayın",
+      "start_here": "Seed Audio 1.5 nasıl kullanılır",
+      "category": "Kategori",
+      "type": "Tür",
+      "date": "Tarih",
+      "section": "Bölüm",
+      "purpose": "Amaç",
+      "landing": "EvoLink'te Seed Audio 1.5 tanıtımını aç",
+      "archive_case": "Arşivdeki örneği bütünüyle oku",
+      "first_clip": "Metinden ses üretme modundaki Seed Audio 1.5 düğümü"
     },
     "steps": [
       "ComfyUI içinde BytePlus ModelArk düğüm paketini kurun veya güncelleyin. Kılavuzu izleyerek ModelArk hesabınızı Singapur bölgesi için yapılandırın.",
@@ -521,20 +665,26 @@
         "Seslerin, efektlerin ve müziğin hangi anlarda girdiğini karşılaştırın.",
         "Popcraft, ses katmanlarının işaretlendiği bir dublaj videosu ve efektleri zaman çizelgesine yerleştiren bir reklam yayımlıyor."
       ]
+    },
+    "reader_use": "İlk klibi üretmek, örnekleri dinlemek ve malzemenize uygun bir iş akışı seçmek için kılavuzu kullanın.",
+    "navigation_purposes": {
+      "quick": "İlk üretimi hazırlayıp başlangıç istemini deneyin.",
+      "related": "BytePlus düğüm deposunu ve belgelerini açın.",
+      "ack": "Kaynakları inceleyin ve düzeltmeleri bildirin."
     }
   },
   "ru": {
     "headings": {
       "title": "Руководство и примеры",
-      "quick": "Как пользоваться Seed Audio 1.5",
+      "quick": "Быстрый старт",
       "docs": "Открыть руководство по узлу BytePlus",
       "history": "Посмотреть все 21 пример Seed Audio 1.0",
       "intro": "Введение",
       "overview": "Обзор",
       "count": "отобранных примера Seed Audio 1.5",
       "menu": "Содержание",
-      "case": "Кейс",
-      "goal": "Что попробовать",
+      "case": "Пример",
+      "goal": "Что показывает пример",
       "workflows": "Создание звука для сцен",
       "by": "автор",
       "observed": "Дата просмотра. Дата публикации в источнике не указана.",
@@ -544,7 +694,16 @@
       "related": "Связанные репозитории",
       "ack": "Благодарности",
       "coast": "Воспроизвести сцену на побережье",
-      "sample": "Скопировать стартовый запрос"
+      "sample": "Скопировать стартовый запрос",
+      "start_here": "Как пользоваться Seed Audio 1.5",
+      "category": "Категория",
+      "type": "Тип",
+      "date": "Дата",
+      "section": "Раздел",
+      "purpose": "Назначение",
+      "landing": "Открыть обзор Seed Audio 1.5 на EvoLink",
+      "archive_case": "Читать архивный пример полностью",
+      "first_clip": "Узел Seed Audio 1.5 в режиме синтеза звука из текста"
     },
     "steps": [
       "Установите или обновите пакет узлов BytePlus ModelArk в ComfyUI. По инструкции настройте учётную запись ModelArk для региона Сингапур.",
@@ -575,6 +734,12 @@
         "Послушайте, в какой момент вступают голоса, эффекты и музыка.",
         "Popcraft показывает ролик с подписями звуковых слоёв и рекламу, где голоса и эффекты распределены по времени."
       ]
+    },
+    "reader_use": "Создайте первый клип, сравните примеры и выберите способ работы с исходным материалом.",
+    "navigation_purposes": {
+      "quick": "Настроить первую генерацию и попробовать стартовый запрос.",
+      "related": "Открыть репозиторий узлов BytePlus и документацию.",
+      "ack": "Проверить авторство и сообщить об ошибках."
     }
   }
 }

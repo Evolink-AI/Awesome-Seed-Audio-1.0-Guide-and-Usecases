@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://evolink.ai/seed-audio-1-0?utm_source=github&utm_medium=banner&utm_campaign=awesome-seed-audio-1.0-usecases&utm_content=readme_banner"><img src="../../images/en.png" alt="Seed-Audio 1.0 usecase repository banner" width="760"></a>
+<a href="https://evolink.ai/seed-audio-1-0?utm_source=github&utm_medium=banner&utm_campaign=awesome-seed-audio-1.0-usecases&utm_content=readme_banner"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/cover.png" alt="Seed-Audio 1.0 usecase repository banner" width="760"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](../../LICENSE)
 [![Try it on Evolink](https://img.shields.io/badge/Try_it_on-Evolink-black)](https://evolink.ai/seed-audio-1-0?utm_source=github&utm_medium=badge&utm_campaign=awesome-seed-audio-1.0-usecases&utm_content=model_try)
@@ -12,7 +12,7 @@
 
 # Seed-Audio 1.0 ユースケース：ナレーション、音声ドラマ、参照音声、音声先行の動画制作
 
-[Seed Audio 1.5 の使い方](../../README_ja.md)
+[クイックスタート](../../README_ja.md)
 
 ## 🍌 紹介
 
@@ -78,7 +78,7 @@ Seed-Audio 1.0 の高シグナルなユースケース集です。
 - 実用ワークフロー: まず複数話者の音声ベッドを生成し、次に人物シルエットと雰囲気が合うキービジュアルを作り、最後に音声と視覚コンテキストを Seedance に渡します。
 - 注意点: この証拠は workflow 設計と prompt 構造を支えますが、長い場面で話者分離が常に完璧とは証明しません。本番会話に使う前に、人物識別とタイミングを検証してください。
 
-[![ケース 1 video preview](../../media/cases/case-01.jpg)](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-01.html)
+[![ケース 1 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-01-frame.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-01.mp4)
 
 [動画再生ページを開く](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-01.html)
 
@@ -96,7 +96,7 @@ Seed-Audio 1.0 の高シグナルなユースケース集です。
 - 実用ワークフロー: 動画の文脈を agent に渡し、場面ごとの音声計画を作らせ、サウンドトラックや効果音を生成し、全体1分ではなく各クリップ単位で比較します。
 - 注意点: 同じソースは、一部の効果音が画面上の動作とまだ正確に合わないとも述べています。そのためこれは Tutorial ではなく Evaluation であり、有用なテスト方法と mismatch リスクを残しています。
 
-[![ケース 2 video preview](../../media/cases/case-02.jpg)](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-02.html)
+[![ケース 2 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-02-frame.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-02.mp4)
 
 [動画再生ページを開く](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-02.html)
 
@@ -114,7 +114,7 @@ Seed-Audio 1.0 の高シグナルなユースケース集です。
 - 実用ワークフロー: まず音声 prompt で感情のリズムを決め、場面に合う画像を作成または選択し、時間方向と視覚方向を同時に動画モデルへ与えます。
 - 注意点: これは公式 workflow パターンであり、独立 benchmark ではありません。出発点として有用ですが、lip-sync、カットのタイミング、音声手掛かりへの追従は別途テストが必要です。
 
-[![ケース 3 video preview](../../media/cases/case-03.jpg)](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-03.html)
+[![ケース 3 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-03-frame.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-03.mp4)
 
 [動画再生ページを開く](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-03.html)
 
@@ -132,7 +132,7 @@ Seed-Audio 1.0 の高シグナルなユースケース集です。
 - 実用ワークフロー: 場面を短い script として書き、各台詞の演技指示を数語に抑え、持続する背景音を入れ、モデルが感情とテンポの両方を追うか聞きます。
 - 注意点: 公開ソースは結果が prompt によく従ったと述べていますが、長尺の一貫性はまだ確認が必要です。本番では、感情や音楽がずれる場合に備えて長い場面を短い beat に分けてください。
 
-[![ケース 4 video preview](../../media/cases/case-04.jpg)](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-04.html)
+[![ケース 4 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-04-frame.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-04.mp4)
 
 [動画再生ページを開く](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-04.html)
 
@@ -150,7 +150,7 @@ Seed-Audio 1.0 の高シグナルなユースケース集です。
 - 実用ワークフロー: 役割、説明すべき概念、会話関係をモデルに渡し、生成された発話が自然か、説明が正しいかを評価します。
 - 注意点: これは Demo です。場面レベルの言語推論と自然な delivery を示しますが、再現可能な benchmark ではありません。教育用途では事実確認が必要です。
 
-[![ケース 5 video preview](../../media/cases/case-05.jpg)](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-05.html)
+[![ケース 5 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-05-frame.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-05.mp4)
 
 [動画再生ページを開く](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-05.html)
 
@@ -168,7 +168,7 @@ Seed-Audio 1.0 の高シグナルなユースケース集です。
 - 実用ワークフロー: 長めでクリーンな音声サンプルを作り、短いセグメントに切り、動画参照として使い、動画生成後に生じた drift を編集で直します。
 - 注意点: 作者は Seedance で動画化すると声が少し変わると明言しています。これは中心的な caveat であり、workflow 構築の Tutorial であって、安定した声の同一性の保証ではありません。
 
-[![ケース 6 video preview](../../media/cases/case-06.jpg)](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-06.html)
+[![ケース 6 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-06-frame.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-06.mp4)
 
 [動画再生ページを開く](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-06.html)
 
@@ -186,7 +186,7 @@ Seed-Audio 1.0 の高シグナルなユースケース集です。
 - 実用ワークフロー: Claude 内で短い voiceover や多言語音声の依頼を始め、MCP 経路で生成し、出力が対象言語、声の identity、メディア workflow に合うか確認します。
 - 注意点: これは Integration であり品質評価ではありません。投稿は利用可能性と workflow surface を示しますが、50以上の言語すべての品質を独立検証していません。
 
-[![ケース 7 video preview](../../media/cases/case-07.jpg)](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-07.html)
+[![ケース 7 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-07-frame.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-07.mp4)
 
 [動画再生ページを開く](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-07.html)
 
@@ -204,7 +204,7 @@ Seed-Audio 1.0 の高シグナルなユースケース集です。
 - 実用ワークフロー: 通常声と高い声で短いクリップを作り、参照音声と比較し、画像誘導 workflow は別に試します。ソースは音声参照と画像参照を結合できないと述べています。
 - 注意点: これは Evaluation です。主な価値は制限マップであり、「Seed-Audio は常に優れる」ではなく、どこが強く、どこに追加テストが必要かを示します。
 
-[![ケース 8 video preview](../../media/cases/case-08.jpg)](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-08.html)
+[![ケース 8 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-08-frame.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-08.mp4)
 
 [動画再生ページを開く](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-08.html)
 
@@ -222,7 +222,7 @@ Seed-Audio 1.0 の高シグナルなユースケース集です。
 - 実用ワークフロー: 公開テキストストーリーを選び、ナレーション用セグメントへ調整し、音声を生成し、簡単なビジュアルや字幕と組み合わせ、反復可能な pipeline になるか測ります。
 - 注意点: これは Demo であり、権利や成長の保証ではありません。ストーリー内容には許可または適切な source handling が必要で、scalable channel と呼ぶ前に audience test が必要です。
 
-[![ケース 9 video preview](../../media/cases/case-09.jpg)](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-09.html)
+[![ケース 9 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-09-frame.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-09.mp4)
 
 [動画再生ページを開く](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-09.html)
 
@@ -240,7 +240,7 @@ Seed-Audio 1.0 の高シグナルなユースケース集です。
 - 実用ワークフロー: 同じキャラクター画像で複数の短い台詞を試し、pitch、tone、人格方向を比べ、複数行で安定する候補だけを残します。
 - 注意点: 公開ソース自身が、pitch と tone の安定性は固定映画キャラクター声にはまだ不十分だと警告しています。これは casting の有用性と production risk を定義する Evaluation です。
 
-![ケース 10 media](../../media/cases/case-10.jpg)
+![ケース 10 media](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-10.jpg)
 
 タイプ: Evaluation | 日付: 2026-06-26
 
@@ -256,7 +256,7 @@ Seed-Audio 1.0 の高シグナルなユースケース集です。
 - 実用ワークフロー: まず10〜15秒の短い音声テストを生成し、動画モデルの native audio と比較し、音の方向性が十分強い場合だけ後続の動画生成へ進みます。
 - 注意点: コメントには reference voice conversion と、生成音声を Seedance lip-sync に使う際の未解決問題が残っています。これは低コストテストの役割を検証する Evaluation であり、完全な final workflow ではありません。
 
-[![ケース 11 video preview](../../media/cases/case-11.jpg)](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-11.html)
+[![ケース 11 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-11-frame.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-11.mp4)
 
 [動画再生ページを開く](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-11.html)
 
@@ -274,7 +274,7 @@ Seed-Audio 1.0 の高シグナルなユースケース集です。
 - 実用ワークフロー: Claude に脚本を渡し、Seed Audio の音楽素材と効果音素材を個別に生成し、Premiere に自動配置させた後、設定、タイミング、フェードを手動で調整します。
 - 注意点: ソースが示すのは分離生成の方が高品質だという作者の実務上の好みであり、統制された benchmark ではありません。自分の素材で一括生成と比較してください。
 
-![ケース 12 media](../../media/cases/case-12.jpg)
+![ケース 12 media](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-12.jpg)
 
 タイプ: Tutorial | 日付: 2026-07-12
 
@@ -290,7 +290,7 @@ Seed-Audio 1.0 の高シグナルなユースケース集です。
 - 実用ワークフロー: Midjourney でキャラクターとリング素材を作り、複数の Seedance 格闘パスを生成して強い部分を編集でつなぎ、完成音声を抽出し、GPT-5.6 に映像から実況を書かせたうえで、尺、声質、環境、タイムライン cue、negative 制約を含む Seed Audio prompt を作成します。
 - 注意点: 作者はおよそ 10 回試してもタイミングが完全には合わなかったと述べています。したがってこれは Tutorial ではなく Evaluation として扱い、prompt の再調整や手動同期を前提にしてください。
 
-[![ケース 13 video preview](../../media/cases/case-13.jpg)](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-13.html)
+[![ケース 13 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-13-frame.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-13-timing-fixed.mp4)
 
 [動画再生ページを開く](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-13.html)
 
@@ -308,7 +308,7 @@ Seed-Audio 1.0 の高シグナルなユースケース集です。
 - 実用ワークフロー: 元になる声を用意し、Seed Audio で narration を生成し、目標の長さを固定し、その長さに合わせて storyboard を設計し、補助テキストと graphic motion を作り、映像をレンダリングしてから narration、music、effects、subtitles を最終出力に混ぜます。
 - 注意点: この投稿は workflow の形と tool chain を証明していますが、正確な prompt や node 設定は公開していません。prompt 再現例ではなく、移植可能な production pattern として扱ってください。
 
-[![ケース 14 video preview](../../media/cases/case-14.jpg)](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-14.html)
+[![ケース 14 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-14-frame.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-14.mp4)
 
 [動画再生ページを開く](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-14.html)
 
@@ -326,7 +326,7 @@ Seed-Audio 1.0 の高シグナルなユースケース集です。
 - 実用ワークフロー: 元動画を agent に渡し、トーン変更を依頼し、clip を解析して新しい script を書かせ、Seed Audio で置き換え voiceover を生成し、visuals を再構築または拡張して、最後に pacing と music を個別に見直します。
 - 注意点: 作者は pacing と tempo にまだ改善余地があり、画像の texture 品質は model 選択に依存し、ElevenLabs での music 生成は失敗したと明言しています。manual review が前提の Evaluation workflow として扱ってください。
 
-[![ケース 15 video preview](../../media/cases/case-15.jpg)](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-15.html)
+[![ケース 15 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-15-frame.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-15.mp4)
 
 [動画再生ページを開く](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-15.html)
 
@@ -344,7 +344,7 @@ Seed-Audio 1.0 の高シグナルなユースケース集です。
 - 実用ワークフロー: Codex または GPT 5.6 で Scenario MCP を読み込み、人物写真をアップロードし、公開された指示文を実行して、少なくとも 10 個の Seedance 場面で顔の一貫性を保ちながら、Seed Audio のナレーションと音楽、レトロ調タイトルカードをまとめて仕上げます。
 - 注意点: この公開情報は編成パターンと指示文の境界を示しますが、途中の再試行や手作業の調整は公開していません。ワンクリック完成の保証ではなく、統合型ワークフローの実例として扱ってください。
 
-![ケース 16 media](../../media/cases/case-16.jpg)
+![ケース 16 media](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-16.jpg)
 
 タイプ: Integration | 日付: 2026-07-17
 
@@ -360,7 +360,7 @@ Seed-Audio 1.0 の高シグナルなユースケース集です。
 - 実用ワークフロー: 4K のキャラクター設定画を作り、各ショットをいったん静止画として固めてから Seedance で動かし、映像指示をカメラ・動作・光の拍構成で書き、最終カットを音楽の時間位置に合わせてから、Seed Audio でナレーションの空白と強調効果音を補います。
 - 注意点: この連続投稿は指示の組み立て方と工程順を公開していますが、再利用できる Seed Audio の本文指示や他の音声基盤との厳密比較は公開していません。
 
-[![ケース 17 video preview](../../media/cases/case-17.jpg)](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-17.html)
+[![ケース 17 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-17-frame.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-17.mp4)
 
 [動画再生ページを開く](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-17.html)
 
@@ -378,7 +378,7 @@ Seed-Audio 1.0 の高シグナルなユースケース集です。
 - 実用ワークフロー: Krea 2 で基準画像を作り、それを Seedance の見た目アンカーとして短いアニメ映像を生成し、文字指示は軽く保ち、Seed Audio に音楽を任せたうえで CapCut でタイミングを整えます。
 - 注意点: この投稿は 2 枚の画像でも完成短編を作れることを示しますが、正確な指示文やショット間で追加の後処理が必要だったかどうかは公開していません。
 
-[![ケース 18 video preview](../../media/cases/case-18.jpg)](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-18.html)
+[![ケース 18 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-18-frame.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-18.mp4)
 
 [動画再生ページを開く](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-18.html)
 
@@ -396,7 +396,7 @@ Seed-Audio 1.0 の高シグナルなユースケース集です。
 - 実用ワークフロー: まず完成した映像を 1 本書き出し、基準となる音声版を残し、2 本目で音声だけ Seed Audio に置き換え、感情、訛り、声の似すぎ具合を見比べます。
 - 注意点: これは 1 人の作者による定性的な評価で、公開 prompt、参照音声、数値ベンチマークはありません。最終順位表ではなく、比較方法として扱ってください。
 
-[![ケース 19 video preview](../../media/cases/case-19.jpg)](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-19.html)
+[![ケース 19 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-19-frame.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-19.mp4)
 
 [動画再生ページを開く](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-19.html)
 
@@ -414,7 +414,7 @@ Seed-Audio 1.0 の高シグナルなユースケース集です。
 - 実用ワークフロー: 部屋の音、環境音、キャラクターの動き、台詞をまとめた短いシーン記述を書き、まず完成版の音声パフォーマンスを生成し、その音声をキャラクター画像やスチルと組み合わせてから動画モデルにアニメーションを任せます。
 - 注意点: 後続の公開スレッドでは、作者が自作スタジオ内で private voice library を接続したと述べています。したがって公開情報として残すべきなのは音声先行ワークフローだけであり、同じ私有音声スタックや lip-sync 品質が一般に使えるとは見なさないでください。
 
-[![ケース 20 video preview](../../media/cases/case-20.jpg)](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-20.html)
+[![ケース 20 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-20-frame.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-20.mp4)
 
 [動画再生ページを開く](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-20.html)
 
@@ -432,7 +432,7 @@ Seed-Audio 1.0 の高シグナルなユースケース集です。
 - 実用ワークフロー: 長いアラビア語パイプラインを作る前に、まず短い台詞か voiceover を一度だけ生成し、出力された音声が本当に聞き取れるか確認し、崩れているなら動画や編集の下流工程に時間を使う前に止めます。
 - 注意点: 公開スレッドで追加されたのは一つの正確な prompt 例と一つの結果動画だけです。したがって見えている制限と prompt 境界だけを保存し、より広いアラビア語ベンチマークや非公開設定を推測しないでください。
 
-[![ケース 21 video preview](../../media/cases/case-21.jpg)](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-21.html)
+[![ケース 21 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-21-frame.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-21.mp4)
 
 [動画再生ページを開く](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-21.html)
 
