@@ -12,40 +12,91 @@
 
 > **Cómo usar Seed Audio 1.5**
 >
-> 1. Instala o actualiza el paquete BytePlus ModelArk en ComfyUI. Configura tu cuenta ModelArk para Singapur según la guía del nodo.
-> 2. Añade **BytePlus Seed Audio 1.5**, selecciona **text to audio** y escribe una frase breve. Describe la voz, su interpretación y, si hace falta, el ambiente, los efectos o la música.
-> 3. Conecta **audio** a **Preview Audio** o **Save Audio**. Ejecuta el flujo y escucha el resultado antes de añadir más entradas.
+> 1. Consulta la documentación de EvoLink y elige el flujo según el material de partida.
+> 2. Conecta EvoLink MCP a tu agente y pídele que busque Seed Audio 1.5 y compruebe el acceso, los datos requeridos y el coste estimado.
+> 3. Empieza con una frase o un clip corto. Marca cuándo debe entrar cada sonido si tiene que coincidir con la imagen.
+>
+> [Abrir la documentación de EvoLink](https://evolink.ai/docs/en/api-manual/audio-series/seed-audio-1.5/seed-audio-1.5?utm_source=github&utm_medium=readme&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=first_use_docs) · [Conectar EvoLink MCP](https://evolink.ai/mcp?utm_source=github&utm_medium=readme&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=first_use_mcp)
 
 ## 🍌 Introducción
 
-Seed Audio 1.5 permite dirigir el diálogo, el ambiente, los efectos y la música de una escena. La guía reúne los primeros pasos, el uso de referencias y ejemplos públicos.
+Prepara tu primera tarea con la documentación y el MCP de EvoLink. Los ejemplos muestran cómo convertir una frase en un guion sonoro y cuándo pasar al doblaje o a la separación de pistas.
 
 ## 📊 Resumen
 
-- **3 casos seleccionados de Seed Audio 1.5**
-- Incluye la primera generación, la dirección del sonido, el doblaje y las entradas marcadas en el tiempo.
-- Cada caso identifica la fuente, la autoría, una acción útil, el tipo de prueba y su fecha.
-- Usa la guía para generar un primer clip, comparar muestras y elegir un flujo para tus materiales.
+Seed Audio 1.5 reúne diálogos, ambiente, efectos y música en una escena. Elige el modo según lo que tengas y quieras obtener.
+
+| Flujo | Entrada | Resultado |
+|---|---|---|
+| [Audio de escena desde texto](https://evolink.ai/docs/en/api-manual/audio-series/seed-audio-1.5/seed-audio-1.5?utm_source=github&utm_medium=readme&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=overview_scene) | Un guion con las frases exactas y, en su caso, una imagen o voces autorizadas | Una mezcla de escena |
+| [Vídeo a audio](https://evolink.ai/docs/en/api-manual/audio-series/seed-audio-1.5/seed-audio-1.5-video-to-audio?utm_source=github&utm_medium=readme&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=overview_video_to_audio) | Un vídeo y un guion para los diálogos y sonidos nuevos | Una pista sincronizada, con vídeo y subtítulos opcionales |
+| [Doblaje de vídeo](https://evolink.ai/docs/en/api-manual/audio-series/seed-audio-1.5/seed-audio-1.5-video-dubbing?utm_source=github&utm_medium=readme&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=overview_video_dubbing) | Un vídeo con diálogo en chino o inglés y el idioma de destino. Usa un glosario o un SRT de destino aprobado para fijar el texto | Vídeo doblado y subtítulos opcionales |
+| [Separación de pistas](https://evolink.ai/docs/en/api-manual/audio-series/seed-audio-1.5/seed-audio-1.5-audio-separation?utm_source=github&utm_medium=readme&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=overview_separation) | Una mezcla y una descripción de las pistas necesarias | Pistas separadas de diálogo, efectos y música |
+
+**3 casos seleccionados de Seed Audio 1.5.** Cada caso identifica la fuente, la autoría, una acción útil, el tipo de prueba y su fecha.
 
 > [!NOTE]
 > La selección distingue las integraciones reproducibles de los ejemplos ya grabados.
 
-[Ver la descripción de Seed Audio 1.5 en EvoLink](https://evolink.ai/seed-audio-1-5?utm_source=github&utm_medium=readme&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=landing_overview)
+[Cómo escribir prompts](#how-to-write-prompts) · [Ver la descripción de Seed Audio 1.5 en EvoLink](https://evolink.ai/seed-audio-1-5?utm_source=github&utm_medium=readme&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=landing_overview)
 
 <a id="quick-start"></a>
 ## ⚡ Inicio rápido
 
-[Abrir la guía del nodo BytePlus](https://byteplus-sa.github.io/ComfyUI-BytePlus-ModelArk/nodes/seed-audio-1-5/) · [Ver los 21 casos de Seed Audio 1.0](docs/seed-audio-1.0/README_es.md)
+Empieza con el ejemplo. Pide al agente conectado mediante EvoLink MCP que compruebe el acceso y el coste antes de autorizar la tarea. Después puede seguirla y devolverte el resultado.
+
+[Leer el tutorial inicial de EvoLink](https://evolink.ai/blog/how-to-use-seed-audio-1-5?utm_source=github&utm_medium=quickstart&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=first_task_guide) · [Ver los 21 casos de Seed Audio 1.0](docs/seed-audio-1.0/README_es.md)
 
 **Copia este prompt para empezar:**
 
 ```
-A warm English voice says: "Welcome to creative sound." Speak naturally and clearly, with no background music.
+A warm English-speaking narrator says: "The rain has finally stopped." Read only that line, slowly and clearly, with no music.
 ```
 
-- Adjunta audios de referencia autorizados e indica `@audio1`, `@audio2`, etc. Para usar una imagen, adjunta un retrato y describe cómo debe hablar el personaje.
-- Con un vídeo existente, usa **video to audio** para crear una banda sonora o **video translation** para doblarlo. Usa **stem separation** para separar pistas de una mezcla.
-- Para doblar, elige el idioma de destino y los subtítulos si hacen falta. Para separar pistas, aporta una mezcla e indica cuáles quieres extraer.
+<a id="how-to-write-prompts"></a>
+## ✍️ Cómo escribir prompts
+
+Elige el nivel de control. Los tres ejemplos se sitúan en el mismo estudio de grabación.
+
+**1. Descripción breve**
+
+Para una voz, indica quién habla, qué dice y cuáles son los sonidos imprescindibles.
+
+```
+A calm English-speaking host says: "The studio is ready." Speak at a relaxed pace over quiet room tone. No music.
+```
+
+**2. Guion sonoro**
+
+Fija los turnos, el timbre, el ritmo y los sonidos de fondo.
+
+```
+Setting: a quiet recording studio.
+Host, low and steady: "The studio is ready."
+Guest, brighter and slightly quicker: "Let’s do one more take."
+A chair scrapes between the lines. Keep the dialogue clear over the room tone.
+```
+
+**3. Guion con tiempos**
+
+Marca los intervalos [inicio:fin] de las entradas y fundidos. Comprueba la sincronía con la imagen.
+
+```
+[0.0:5.0] Quiet indoor room tone.
+[0.3:0.7] A short latch click near the listener.
+[1.0:2.8] A calm host says in English: "The studio is ready."
+[2.0:5.0] Soft piano enters below the voice and fades out at the end. Read only the quoted dialogue.
+```
+
+**Qué especificar**
+
+- Voces. Indica idioma, edad aparente, tono, emoción y velocidad. Asigna cada referencia a un personaje.
+- Diálogo y gestos vocales. Cita solo lo que deba pronunciarse. Escribe risas, respiraciones y pausas por separado.
+- Ambiente y efectos. Identifica el lugar, la fuente, su distancia, intensidad y evolución.
+- Música. Elige el ambiente y un instrumento, marca los fundidos y mezcla por debajo de la voz.
+- Separación. Indica cuántas pistas necesitas y qué contiene cada una.
+
+[Leer la guía de prompts para separar pistas](https://evolink.ai/blog/seed-audio-1-5-audio-separation-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=prompt_separation_guide)
 
 ## 📑 Índice
 
@@ -54,32 +105,32 @@ A warm English voice says: "Welcome to creative sound." Speak naturally and clea
 | [Generar un primer clip en ComfyUI](#case-22) | Flujos de audio para escenas | Conecta el nodo a una vista previa y genera una frase de diálogo. | Integration |
 | [Diseñar un paisaje sonoro costero en Pippit](#case-23) | Flujos de audio para escenas | Da distintas prioridades a las olas, el viento y la música dentro de una sola instrucción. | Demo |
 | [Escuchar un doblaje y un anuncio con marcas de tiempo](#case-24) | Flujos de audio para escenas | Compara cuándo entran las voces, los efectos y la música en ambos clips. | Demo |
-| [Audio de seis hablantes para guiar video en Seedance](#case-1) | Archivo de Seed Audio 1.0 | Cree un flujo de trabajo de vídeo centrado en el audio en el que el diálogo entre varios oradores y los efectos de fondo guíen la generación posterior del vídeo. | Tutorial |
-| [Planificación de audio para historias multiclips](#case-2) | Archivo de Seed Audio 1.0 | Pruebe si Seed-Audio 1.0 puede reducir los problemas de sincronización y coherencia en historias de vídeo de varios clips. | Evaluation |
-| [Flujo Seedance con audio primero](#case-3) | Archivo de Seed Audio 1.0 | Estructure un flujo de trabajo de tres pasos: genere audio, cree una imagen clave y luego use ambos como referencias Seedance. | Tutorial |
-| [Diálogo de dos minutos con ambiente](#case-4) | Archivo de Seed Audio 1.0 | Evalúe Seed-Audio 1.0 para escenas dramáticas de audio compactas con múltiples voces, ambiente y música de fondo. | Tutorial |
-| [Diálogo de escena con guía de museo](#case-5) | Archivo de Seed Audio 1.0 | Pruebe el razonamiento del lenguaje a nivel de escena donde Seed-Audio genera diálogo, entrega y voces distintas de los personajes. | Demo |
-| [Flujo de MC con voz de referencia](#case-6) | Archivo de Seed Audio 1.0 | Evalúe los flujos de trabajo de voz de referencia para MC recurrentes o narraciones de series antes de la generación de video posterior. | Tutorial |
-| [Integración de locución y doblaje en Claude MCP](#case-7) | Archivo de Seed Audio 1.0 | Evalúe Seed-Audio 1.0 como parte de un espacio de trabajo creativo nativo para asistentes para locución, clonación de voz y doblaje. | Integration |
-| [Calidad de audio de referencia y límite en voces agudas](#case-8) | Archivo de Seed Audio 1.0 | Evaluar el habla japonesa, el seguimiento de emociones, la precisión del audio de referencia y el riesgo de sonido sintético de tono alto. | Evaluation |
-| [Motor de narración para historias sociales](#case-9) | Archivo de Seed Audio 1.0 | Pruebe formatos de narración de historias sociales donde las publicaciones de texto se conviertan en entretenimiento con audio. | Demo |
-| [Casting de voz de personaje guiado por imagen](#case-10) | Archivo de Seed Audio 1.0 | Evalúe el audio de la imagen de referencia como un casting inicial de voces de personajes, no como una producción final de bloqueo de voz. | Evaluation |
-| [Prueba de bajo coste para actuación de voz y foley](#case-11) | Archivo de Seed Audio 1.0 | Evalúe Seed-Audio 1.0 como una capa de iteración de bajo costo para actuación de voz y foley antes de comprometerse con la generación de video. | Evaluation |
-| [Montaje de música y efectos con Claude en Premiere](#case-12) | Archivo de Seed Audio 1.0 | Separe música, efectos y voz en pases distintos, y deje que Claude monte el audio en Premiere sin perder el control manual del tiempo y los fundidos. | Tutorial |
-| [Prueba de sincronía para comentario de combate con audio de referencia](#case-13) | Archivo de Seed Audio 1.0 | Use una edición final de Seedance como referencia de Seed Audio, redacte un comentario cronometrado a partir de la acción y trate la alineación temporal como el riesgo principal de evaluación. | Evaluation |
-| [Flujo de motion graphics con narración clonada](#case-14) | Archivo de Seed Audio 1.0 | Clona tu propia voz con Seed Audio y usa esa narración como eje temporal para videos de motion graphics con texto, animación de formas, BGM y subtítulos. | Tutorial |
-| [Prueba de voiceover para versión positiva reescrita por agente](#case-15) | Archivo de Seed Audio 1.0 | Entrega a un agente un video existente, deja que reescriba el guion para un tono nuevo y usa Seed Audio para sintetizar un nuevo voiceover acorde antes de reconstruir las imágenes. | Evaluation |
-| [Tráiler de aventura con Scenario MCP y una foto](#case-16) | Archivo de Seed Audio 1.0 | usa un solo retrato y un único prompt de orquestación para que un workflow MCP en Codex/GPT genere varias escenas en Seedance, narración con Seed Audio, música y empaquetado final en una sola ejecución. | Integration |
-| [Diseño sonoro de tráiler sincronizado al beat](#case-17) | Archivo de Seed Audio 1.0 | bloquea primero personajes y stills, luego alinea los cortes del tráiler con los timestamps de la música y usa Seed Audio solo donde la narración o los acentos sonoros deban caer con precisión. | Tutorial |
-| [Corto animado con dos imágenes y Seed Audio](#case-18) | Archivo de Seed Audio 1.0 | trata una o dos imágenes de referencia como bloqueo visual, deja que Seed Audio aporte la música y usa Seedance para expandir el corto hasta un clip animado terminado. | Demo |
-| [Comparativa TTS con el mismo clip](#case-19) | Archivo de Seed Audio 1.0 | antes de fijar la pila TTS de producción, mantén el clip final sin cambios visuales y sustituye solo el audio para comparar emoción, acento y fuga de identidad entre Seed Audio y otros TTS. | Evaluation |
-| [Referencia de interpretación audio-first en soundstage](#case-20) | Archivo de Seed Audio 1.0 | describe ambiente, sonido de sala, comportamiento y diálogo como una sola escena en Seed Audio, y reutiliza el audio final junto con imágenes de personajes como referencia de interpretación para el modelo de video. | Tutorial |
-| [Prueba del límite de soporte para diálogo en árabe](#case-21) | Archivo de Seed Audio 1.0 | haz una prueba corta de diálogo o voiceover en árabe antes de comprometerte con Seed Audio en un pipeline de idioma no soportado, porque la versión actual puede fallar incluso si el resto del flujo funciona bien en idiomas compatibles. | Limit |
+| [Audio de seis hablantes para guiar video en Seedance](#case-1) | Casos de Seed Audio 1.0 | Cree un flujo de trabajo de vídeo centrado en el audio en el que el diálogo entre varios oradores y los efectos de fondo guíen la generación posterior del vídeo. | Tutorial |
+| [Planificación de audio para historias multiclips](#case-2) | Casos de Seed Audio 1.0 | Pruebe si Seed-Audio 1.0 puede reducir los problemas de sincronización y coherencia en historias de vídeo de varios clips. | Evaluation |
+| [Flujo Seedance con audio primero](#case-3) | Casos de Seed Audio 1.0 | Estructure un flujo de trabajo de tres pasos: genere audio, cree una imagen clave y luego use ambos como referencias Seedance. | Tutorial |
+| [Diálogo de dos minutos con ambiente](#case-4) | Casos de Seed Audio 1.0 | Evalúe Seed-Audio 1.0 para escenas dramáticas de audio compactas con múltiples voces, ambiente y música de fondo. | Tutorial |
+| [Diálogo de escena con guía de museo](#case-5) | Casos de Seed Audio 1.0 | Pruebe el razonamiento del lenguaje a nivel de escena donde Seed-Audio genera diálogo, entrega y voces distintas de los personajes. | Demo |
+| [Flujo de MC con voz de referencia](#case-6) | Casos de Seed Audio 1.0 | Evalúe los flujos de trabajo de voz de referencia para MC recurrentes o narraciones de series antes de la generación de video posterior. | Tutorial |
+| [Integración de locución y doblaje en Claude MCP](#case-7) | Casos de Seed Audio 1.0 | Evalúe Seed-Audio 1.0 como parte de un espacio de trabajo creativo nativo para asistentes para locución, clonación de voz y doblaje. | Integration |
+| [Calidad de audio de referencia y límite en voces agudas](#case-8) | Casos de Seed Audio 1.0 | Evaluar el habla japonesa, el seguimiento de emociones, la precisión del audio de referencia y el riesgo de sonido sintético de tono alto. | Evaluation |
+| [Motor de narración para historias sociales](#case-9) | Casos de Seed Audio 1.0 | Pruebe formatos de narración de historias sociales donde las publicaciones de texto se conviertan en entretenimiento con audio. | Demo |
+| [Casting de voz de personaje guiado por imagen](#case-10) | Casos de Seed Audio 1.0 | Evalúe el audio de la imagen de referencia como un casting inicial de voces de personajes, no como una producción final de bloqueo de voz. | Evaluation |
+| [Prueba de bajo coste para actuación de voz y foley](#case-11) | Casos de Seed Audio 1.0 | Evalúe Seed-Audio 1.0 como una capa de iteración de bajo costo para actuación de voz y foley antes de comprometerse con la generación de video. | Evaluation |
+| [Montaje de música y efectos con Claude en Premiere](#case-12) | Casos de Seed Audio 1.0 | Separe música, efectos y voz en pases distintos, y deje que Claude monte el audio en Premiere sin perder el control manual del tiempo y los fundidos. | Tutorial |
+| [Prueba de sincronía para comentario de combate con audio de referencia](#case-13) | Casos de Seed Audio 1.0 | Use una edición final de Seedance como referencia de Seed Audio, redacte un comentario cronometrado a partir de la acción y trate la alineación temporal como el riesgo principal de evaluación. | Evaluation |
+| [Flujo de motion graphics con narración clonada](#case-14) | Casos de Seed Audio 1.0 | Clona tu propia voz con Seed Audio y usa esa narración como eje temporal para videos de motion graphics con texto, animación de formas, BGM y subtítulos. | Tutorial |
+| [Prueba de voiceover para versión positiva reescrita por agente](#case-15) | Casos de Seed Audio 1.0 | Entrega a un agente un video existente, deja que reescriba el guion para un tono nuevo y usa Seed Audio para sintetizar un nuevo voiceover acorde antes de reconstruir las imágenes. | Evaluation |
+| [Tráiler de aventura con Scenario MCP y una foto](#case-16) | Casos de Seed Audio 1.0 | usa un solo retrato y un único prompt de orquestación para que un workflow MCP en Codex/GPT genere varias escenas en Seedance, narración con Seed Audio, música y empaquetado final en una sola ejecución. | Integration |
+| [Diseño sonoro de tráiler sincronizado al beat](#case-17) | Casos de Seed Audio 1.0 | bloquea primero personajes y stills, luego alinea los cortes del tráiler con los timestamps de la música y usa Seed Audio solo donde la narración o los acentos sonoros deban caer con precisión. | Tutorial |
+| [Corto animado con dos imágenes y Seed Audio](#case-18) | Casos de Seed Audio 1.0 | trata una o dos imágenes de referencia como bloqueo visual, deja que Seed Audio aporte la música y usa Seedance para expandir el corto hasta un clip animado terminado. | Demo |
+| [Comparativa TTS con el mismo clip](#case-19) | Casos de Seed Audio 1.0 | antes de fijar la pila TTS de producción, mantén el clip final sin cambios visuales y sustituye solo el audio para comparar emoción, acento y fuga de identidad entre Seed Audio y otros TTS. | Evaluation |
+| [Referencia de interpretación audio-first en soundstage](#case-20) | Casos de Seed Audio 1.0 | describe ambiente, sonido de sala, comportamiento y diálogo como una sola escena en Seed Audio, y reutiliza el audio final junto con imágenes de personajes como referencia de interpretación para el modelo de video. | Tutorial |
+| [Prueba del límite de soporte para diálogo en árabe](#case-21) | Casos de Seed Audio 1.0 | haz una prueba corta de diálogo o voiceover en árabe antes de comprometerte con Seed Audio en un pipeline de idioma no soportado, porque la versión actual puede fallar incluso si el resto del flujo funciona bien en idiomas compatibles. | Limit |
 
 | Sección | Finalidad |
 |---|---|
-| [Inicio rápido](#quick-start) | Configurar la primera generación y probar el prompt inicial. |
-| [Repositorios relacionados](#related-repositories) | Abrir el repositorio de nodos BytePlus y su documentación. |
+| [Inicio rápido](#quick-start) | Prueba un prompt corto con el tutorial de EvoLink. |
+| [Repositorios relacionados](#related-repositories) | Consulta el repositorio de EvoLink MCP. |
 | [Agradecimientos](#acknowledge) | Consultar los créditos y proponer correcciones. |
 
 ## 🔊 Flujos de audio para escenas
@@ -134,7 +185,7 @@ Tipo: Demo | Fecha: 2026-11-28
 ---
 
 
-## 🗂 Archivo de Seed Audio 1.0
+## 🗂 Casos de Seed Audio 1.0
 <a id="seed-audio-1-0"></a>
 
 [Ver los 21 casos de Seed Audio 1.0](docs/seed-audio-1.0/README_es.md)
@@ -373,7 +424,7 @@ Tipo: Limit | Fecha: 2026-07-21
 <a id="related-repositories"></a>
 ## Repositorios relacionados
 
-[ComfyUI BytePlus ModelArk](https://github.com/byteplus-sa/ComfyUI-BytePlus-ModelArk)
+[EvoLink MCP Plugin](https://github.com/Evolink-AI/mcp-plugin)
 
 <a id="acknowledge"></a>
 ## 🙏 Agradecimientos

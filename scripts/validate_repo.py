@@ -126,8 +126,9 @@ def main() -> int:
             errors,
         )
         headings = re.findall(r"^## (.+)$", root, re.MULTILINE)
-        expected = [f"{icon} {copy['headings'][key]}" for icon, key in (("🍌", "intro"), ("📊", "overview"), ("⚡", "quick"), ("📑", "menu"))]
-        if headings[:4] != expected or f"> **{copy['headings']['start_here']}**" not in root.split("## ", 1)[0]:
+        section_order = (("🍌", "intro"), ("📊", "overview"), ("⚡", "quick"), ("✍️", "prompts"), ("📑", "menu"))
+        expected = [f"{icon} {copy['headings'][key]}" for icon, key in section_order]
+        if headings[:len(expected)] != expected or f"> **{copy['headings']['start_here']}**" not in root.split("## ", 1)[0]:
             errors.append(f"{filename} must lead with usage steps and preserve the standard section order")
         if f'src="{banner}"' not in root:
             errors.append(f"{filename} does not use the configured cover")

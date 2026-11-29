@@ -3,7 +3,7 @@
     "headings": {
       "title": "Guide and Use Cases",
       "quick": "Quick Start",
-      "docs": "Open the BytePlus node guide",
+      "docs": "Open the EvoLink docs",
       "history": "Browse all 21 Seed Audio 1.0 cases",
       "intro": "Introduction",
       "overview": "Overview",
@@ -16,7 +16,7 @@
       "observed": "Date observed. The source gives no publication date.",
       "video": "Play the dubbing example",
       "audio": "Play the timed ad",
-      "history_section": "Seed Audio 1.0 archive",
+      "history_section": "Seed Audio 1.0 Cases",
       "related": "Related Repositories",
       "ack": "Acknowledge",
       "coast": "Play the coastal scene",
@@ -29,34 +29,83 @@
       "purpose": "Purpose",
       "landing": "Read the Seed Audio 1.5 overview on EvoLink",
       "archive_case": "Seed Audio 1.0 case",
-      "first_clip": "Seed Audio 1.5 node in text-to-audio mode"
+      "first_clip": "Seed Audio 1.5 node in text-to-audio mode",
+      "mcp": "Connect EvoLink MCP",
+      "prompts": "How to Write Prompts",
+      "tutorial": "Read the EvoLink first-task tutorial",
+      "separation_guide": "Read the stem-separation prompt guide",
+      "prompt_tips": "What to specify",
+      "workflow": "Workflow",
+      "material": "What to provide",
+      "result": "What you get"
     },
     "steps": [
-      "Install or update the BytePlus ModelArk node pack in ComfyUI. Follow the node guide to configure your ModelArk account for Singapore.",
-      "Add **BytePlus Seed Audio 1.5**, select **text to audio**, and enter a short line of dialogue. Describe the voice and delivery, then add ambience, effects, or music if the scene needs them.",
-      "Connect **audio** to **Preview Audio** or **Save Audio** and run the workflow. Listen to the result before adding more inputs.",
-      "Attach authorized reference audio and call the slots `@audio1`, `@audio2`, and so on. For an image reference, attach one character image and describe how the character should speak.",
-      "For an existing edit, use **video to audio** to create a new soundtrack or **video translation** to dub speech into another language. Use **stem separation** when you need individual tracks from an existing mix.",
-      "For dubbing, choose the target language and request subtitles if needed. For stem separation, supply a mix and name the tracks to extract."
+      "Use EvoLink’s docs to pick the workflow for your source material.",
+      "Connect EvoLink MCP to your agent and ask it to find Seed Audio 1.5 and check model access, required inputs, and the cost estimate.",
+      "Start with a short spoken line or a source clip. For edits that must match a shot, mark when each sound should enter."
     ],
-    "intro": "Use Seed Audio 1.5 to direct dialogue, atmosphere, effects, and music together. The guide covers first runs, reference inputs, dubbing, and listening to public examples.",
-    "overview": "The selection covers first-clip setup, scene direction, dubbing, and timed cues.",
-    "fields": "Each case names its source and creator, a practical takeaway, the evidence type, and the relevant date.",
-    "note": "Sources distinguish runnable integrations from prerecorded showcases. The latter demonstrate an output and its creative direction.",
+    "intro": "Use the EvoLink docs and MCP instructions to prepare your first task. The examples below show how to turn a spoken line into a sound script, and when to switch to video dubbing or stem separation.",
+    "overview": "Seed Audio 1.5 brings spoken lines, ambience, effects, and music together. Choose a workflow based on whether you have a script, a video, or an existing mix.",
     "corrections": "Report broken links, incorrect attribution, or rights concerns through",
     "cases": {},
-    "reader_use": "Use the guide to set up a first clip, compare listening examples, and choose a workflow for your source material.",
     "navigation_purposes": {
-      "quick": "Set up a first generation and try the starter prompt.",
-      "related": "Open the maintained BytePlus nodes and their documentation.",
+      "quick": "Follow the EvoLink first-task tutorial and test a short prompt.",
+      "related": "Find the EvoLink MCP integration and its source.",
       "ack": "Review credits and report corrections."
-    }
+    },
+    "workflows": [
+      [
+        "Text to scene audio",
+        "A script with the exact spoken lines, optionally one image or authorized voice clips",
+        "A scene audio mix"
+      ],
+      [
+        "Video to audio",
+        "One video and a script for its new dialogue and sounds",
+        "A soundtrack timed to the footage, with optional video and subtitle files"
+      ],
+      [
+        "Video dubbing",
+        "A video with Chinese or English dialogue and a target language. Use a glossary or approved target SRT to control wording",
+        "A dubbed video with optional subtitles"
+      ],
+      [
+        "Stem separation",
+        "An audio mix and a description of the tracks you need",
+        "Separate dialogue, effects, and music tracks"
+      ]
+    ],
+    "quick_start": "Start with the prompt below. In your MCP client, ask your agent to check access and show you the expected cost before you approve the task. After submission, have the agent track the task and return the output.",
+    "prompt_intro": "Choose how much control the scene needs. The three examples use the same recording-studio setting.",
+    "prompt_levels": [
+      [
+        "1. Short description",
+        "For a single voice, name the speaker, what they say, and the one or two sounds that matter."
+      ],
+      [
+        "2. Sound script",
+        "For dialogue, specify turn order, voice qualities, pace, and which sounds stay in the background."
+      ],
+      [
+        "3. Timestamped sound script",
+        "For a video edit, use [start:end] ranges for synced events and fades. Check the timing against the picture."
+      ]
+    ],
+    "prompt_tips": [
+      "Voice and delivery. Set each speaker’s language, tone, age impression, emotion, and pace. If using voice references, identify which clip belongs to which speaker.",
+      "Dialogue and vocal sounds. Quote only what should be spoken. Write breaths, laughs, or pauses as separate directions.",
+      "Ambience and effects. Name the setting, sound source, distance, intensity, and what makes the sound change.",
+      "Background music. Choose a mood and instrument. Keep music below speech and describe when it fades.",
+      "Stem separation. Give the number of tracks and describe the material that belongs in each one."
+    ],
+    "fields": "Each case names its source and creator, a practical takeaway, the evidence type, and the relevant date.",
+    "note": "Sources distinguish runnable integrations from prerecorded showcases. The latter demonstrate an output and its creative direction."
   },
   "zh-CN": {
     "headings": {
       "title": "使用指南与案例",
       "quick": "快速开始",
-      "docs": "打开 BytePlus 节点说明",
+      "docs": "打开 EvoLink 文档",
       "history": "查看 Seed Audio 1.0 的全部 21 个案例",
       "intro": "简介",
       "overview": "概览",
@@ -69,7 +118,7 @@
       "observed": "此日期为查阅日期，来源未标发布日期。",
       "video": "播放配音示例",
       "audio": "播放带时间轴的广告",
-      "history_section": "Seed Audio 1.0 历史案例",
+      "history_section": "Seed Audio 1.0 案例",
       "related": "相关仓库",
       "ack": "致谢",
       "coast": "播放海岸场景",
@@ -82,20 +131,23 @@
       "purpose": "用途",
       "landing": "查看 EvoLink 的 Seed Audio 1.5 介绍",
       "archive_case": "Seed Audio 1.0 案例",
-      "first_clip": "文本生成音频模式下的 Seed Audio 1.5 节点"
+      "first_clip": "文本生成音频模式下的 Seed Audio 1.5 节点",
+      "mcp": "连接 EvoLink MCP",
+      "prompts": "如何写 Prompts",
+      "tutorial": "阅读 EvoLink 首次使用教程",
+      "separation_guide": "查看分轨提示词指南",
+      "prompt_tips": "写清哪些声音信息",
+      "workflow": "模式",
+      "material": "输入",
+      "result": "输出"
     },
     "steps": [
-      "在 ComfyUI 安装或更新 BytePlus ModelArk 节点包，按节点说明配置新加坡区域的 ModelArk 账户。",
-      "添加 **BytePlus Seed Audio 1.5** 节点，选择 **text to audio**。先输入一句台词，写明谁在说、说话的语气和速度，再按需补环境声、音效和音乐。",
-      "把 **audio** 输出连到 **Preview Audio** 或 **Save Audio**，运行后先听这一段，再加更多输入。",
-      "要指定音色时，上传有使用授权的参考音频，在提示词里用 `@audio1`、`@audio2` 对应角色。用图定角色时，上传一张角色图，再描述角色怎么说话。",
-      "已有视频的话，用 **video to audio** 配一条新声轨，或用 **video translation** 翻配到目标语言。已有混音需要拆开时，用 **stem separation**。",
-      "翻配时选目标语言，按需导出字幕。分轨时上传已有混音，写明要拆出人声、音乐还是音效。"
+      "先打开 EvoLink 文档，根据手头的剧本、视频或混音选择工作流。",
+      "把 EvoLink MCP 接入 Agent，请它查找 Seed Audio 1.5，核对账号权限、必填参数和预估费用。",
+      "从一句台词或一段短片开始。需要贴画面时，标出每个声音的起止时间。"
     ],
-    "intro": "Seed Audio 1.5 可以在一个场景里一起控制对白、环境声、音效和音乐。这里整理了上手步骤、参考输入、视频配音和可试听的公开案例。",
-    "overview": "覆盖首次生成、场景声音设计、配音和时间轴控制。",
-    "fields": "各案例附原始来源、作者、可操作的要点、证据类型及日期。",
-    "note": "案例分别呈现可以搭建的工作流和供试听的公开成品。",
+    "intro": "从 EvoLink 文档和 MCP 准备第一条任务。下面会把一句台词逐步写成声音脚本，再说明什么时候该用视频翻配或音频分轨。",
+    "overview": "Seed Audio 1.5 可以把对白、环境声、音效和配乐编排在一个场景里。按手头素材和想要的结果选模式。",
     "corrections": "若发现断链、署名错误或素材权利问题，请提交至",
     "cases": {
       "1": [
@@ -114,18 +166,64 @@
         "Popcraft 展示了两段成品。配音视频在画面上标明各声音层，广告则展示多个声音如何按时间推进。"
       ]
     },
-    "reader_use": "用这份指南生成第一段音频、试听案例，并为现有素材挑选合适的工作流。",
     "navigation_purposes": {
-      "quick": "完成第一次生成并试用起步提示词。",
-      "related": "打开 BytePlus 节点仓库和说明。",
+      "quick": "按 EvoLink 教程跑一条短提示词。",
+      "related": "查看 EvoLink MCP 的项目仓库。",
       "ack": "查看署名并报告需要纠正的问题。"
-    }
+    },
+    "workflows": [
+      [
+        "文生音频",
+        "含完整台词的剧本，可选单张参考图或有授权的声音参考",
+        "一条场景混音"
+      ],
+      [
+        "视频配声",
+        "一段视频，加上要新配的台词与音效说明",
+        "与画面匹配的声轨，可选带新声轨的视频和字幕"
+      ],
+      [
+        "视频翻配",
+        "含中文或英文对白的视频与目标语言。用术语表或核准的目标语 SRT 控制措辞",
+        "翻配视频，可选字幕"
+      ],
+      [
+        "音频分轨",
+        "一条混音与所需音轨的描述",
+        "独立的对白、音效和音乐轨"
+      ]
+    ],
+    "quick_start": "可以从下面这句开始。让通过 EvoLink MCP 连接的 Agent 先查权限和费用，确认后提交。提交后请它跟踪任务并返回结果。",
+    "prompt_intro": "按想要的控制精度选写法。下面三个例子用了同一个录音棚场景。",
+    "prompt_levels": [
+      [
+        "1. 简单描述",
+        "只有一个说话人时，说清谁在说、说什么，以及最重要的声音限制。"
+      ],
+      [
+        "2. 声音脚本",
+        "多人对白要写清出场顺序、音色、语速和每层声音的主次。"
+      ],
+      [
+        "3. 时间轴声音脚本",
+        "要贴画面时，用 [开始:结束] 写明动作声、对白和淡入淡出的时间，成片再逐段听。"
+      ]
+    ],
+    "prompt_tips": [
+      "角色声音。写明每个人的语言、声线、年龄感、情绪和语速。有参考音频时，明确第几段属于谁。",
+      "台词和非语言人声。只把要读的句子放进引号。把呼吸、轻笑和停顿单独写成表演指令。",
+      "环境和音效。写场景、声源、远近和强弱，交代声音因什么动作出现或变化。",
+      "配乐。交代乐器、情绪、何时进入或淡出。人声在前，配乐在后。",
+      "分轨。说明需要几轨，并让每一轨只保留指定的声音。"
+    ],
+    "fields": "各案例附原始来源、作者、可操作的要点、证据类型及日期。",
+    "note": "案例分别呈现可以搭建的工作流和供试听的公开成品。"
   },
   "zh-TW": {
     "headings": {
       "title": "使用指南與案例",
       "quick": "快速開始",
-      "docs": "開啟 BytePlus 節點說明",
+      "docs": "開啟 EvoLink 文件",
       "history": "查看 Seed Audio 1.0 的全部 21 個案例",
       "intro": "簡介",
       "overview": "概覽",
@@ -138,7 +236,7 @@
       "observed": "此日期為查閱日期，來源未標註發布日期。",
       "video": "播放配音範例",
       "audio": "播放時間軸廣告",
-      "history_section": "Seed Audio 1.0 歷史案例",
+      "history_section": "Seed Audio 1.0 案例",
       "related": "相關儲存庫",
       "ack": "致謝",
       "coast": "播放海岸場景",
@@ -151,20 +249,23 @@
       "purpose": "用途",
       "landing": "查看 EvoLink 的 Seed Audio 1.5 介紹",
       "archive_case": "Seed Audio 1.0 案例",
-      "first_clip": "文字生成音訊模式下的 Seed Audio 1.5 節點"
+      "first_clip": "文字生成音訊模式下的 Seed Audio 1.5 節點",
+      "mcp": "連接 EvoLink MCP",
+      "prompts": "如何撰寫提示詞",
+      "tutorial": "閱讀 EvoLink 第一次操作教學",
+      "separation_guide": "查看分軌提示詞指南",
+      "prompt_tips": "寫清楚哪些聲音資訊",
+      "workflow": "模式",
+      "material": "輸入",
+      "result": "輸出"
     },
     "steps": [
-      "在 ComfyUI 安裝或更新 BytePlus ModelArk 節點套件，依節點說明設定新加坡區域的 ModelArk 帳戶。",
-      "加入 **BytePlus Seed Audio 1.5** 節點，選擇 **text to audio**。先寫一句台詞，描述說話者的聲音和語氣，再依需要加入環境音、音效或音樂。",
-      "把 **audio** 輸出連到 **Preview Audio** 或 **Save Audio**，執行後先試聽，再加入其他輸入。",
-      "指定音色時，附上有使用授權的參考音訊，在提示詞裡以 `@audio1`、`@audio2` 對應角色。以圖作為參考時，附上一張角色圖並描述說話方式。",
-      "已有影片時，可用 **video to audio** 製作新音軌，或用 **video translation** 配成目標語言。要拆解現成混音，請使用 **stem separation**。",
-      "翻配時選目標語言，按需輸出字幕。分軌時附上混音並寫明要擷取的音軌。"
+      "先看 EvoLink 文件，依手邊的劇本、影片或混音選擇工作流程。",
+      "將 EvoLink MCP 接到 Agent，請它搜尋 Seed Audio 1.5 並核對帳戶權限、必要欄位和預估費用。",
+      "從一句台詞或一支短片開始。需要配合畫面時，為每個聲音標示起訖時間。"
     ],
-    "intro": "用 Seed Audio 1.5 在同個場景安排對白、環境音、音效與音樂。這裡整理了上手方式、參考輸入、影片配音和公開範例。",
-    "overview": "涵蓋首次生成、場景聲音設計、配音和時間軸控制。",
-    "fields": "每個案例附原始來源、作者、操作重點、證據類型及日期。",
-    "note": "案例涵蓋可搭建的工作流程和可試聽的公開成品。",
+    "intro": "用 EvoLink 文件和 MCP 準備第一個任務。下方示範如何把一句台詞寫成聲音腳本，以及何時改用翻譯配音或音訊分軌。",
+    "overview": "Seed Audio 1.5 能在同一場景中安排對白、環境聲、音效和配樂。按照素材與所需成品選擇模式。",
     "corrections": "若發現連結失效、署名有誤或權利問題，請回報至",
     "cases": {
       "1": [
@@ -183,18 +284,64 @@
         "Popcraft 展示兩段成品。配音影片標註聲音層，廣告呈現多個聲音依時間推進的效果。"
       ]
     },
-    "reader_use": "用這份指南生成第一段音訊、試聽案例，並為手邊素材挑選合適的工作流程。",
     "navigation_purposes": {
-      "quick": "完成第一次生成並試用起始提示詞。",
-      "related": "開啟 BytePlus 節點儲存庫與說明。",
+      "quick": "用 EvoLink 教學測試一條短提示詞。",
+      "related": "查看 EvoLink MCP 專案。",
       "ack": "查看署名並回報需要更正的問題。"
-    }
+    },
+    "workflows": [
+      [
+        "文字轉音訊",
+        "附完整台詞的劇本，可選一張參考圖或經授權的聲音參考",
+        "一條場景混音"
+      ],
+      [
+        "影片配聲",
+        "一支影片及新對白與音效的指示",
+        "對齊畫面的聲軌，可選含新聲軌的影片和字幕"
+      ],
+      [
+        "翻譯配音",
+        "含中文或英文對白的影片與目標語言，可用詞彙表或核准的目標語 SRT 控制用詞",
+        "配音影片，可選字幕"
+      ],
+      [
+        "音訊分軌",
+        "一條混音及所需聲軌的描述",
+        "獨立的對白、音效和音樂軌"
+      ]
+    ],
+    "quick_start": "先從下方例句開始。請透過 EvoLink MCP 連線的 Agent 確認權限和費用，核准後提交，再請它追蹤任務並傳回結果。",
+    "prompt_intro": "依場景需要選擇控制精度。三個例句使用同一個錄音室場景。",
+    "prompt_levels": [
+      [
+        "1. 簡短描述",
+        "單人說話時，交代說話人、台詞和最重要的聲音限制。"
+      ],
+      [
+        "2. 聲音腳本",
+        "多人時，指定對話順序、音色、語速和各層聲音的主次。"
+      ],
+      [
+        "3. 時間軸聲音腳本",
+        "需要對齊畫面時，以 [開始:結束] 標註聲音與淡入淡出，再對照影片檢查。"
+      ]
+    ],
+    "prompt_tips": [
+      "角色聲音。寫清語言、聲線、年齡感、情緒與語速，並將每段參考聲音對應到角色。",
+      "台詞與非語言人聲。只把需要說出的話放進引號，將呼吸、輕笑和停頓寫成獨立指示。",
+      "環境和音效。描述場景、聲源、距離、強弱與變化的觸發點。",
+      "配樂。選擇樂器和氛圍，寫明進出時間，混音時維持對白清晰。",
+      "分軌。寫清需要幾軌，並描述各軌應包含的聲音。"
+    ],
+    "fields": "每個案例附原始來源、作者、操作重點、證據類型及日期。",
+    "note": "案例涵蓋可搭建的工作流程和可試聽的公開成品。"
   },
   "es": {
     "headings": {
       "title": "Guía y casos de uso",
       "quick": "Inicio rápido",
-      "docs": "Abrir la guía del nodo BytePlus",
+      "docs": "Abrir la documentación de EvoLink",
       "history": "Ver los 21 casos de Seed Audio 1.0",
       "intro": "Introducción",
       "overview": "Resumen",
@@ -207,7 +354,7 @@
       "observed": "Fecha de consulta. La fuente no indica cuándo se publicó.",
       "video": "Reproducir el doblaje",
       "audio": "Escuchar el anuncio con marcas de tiempo",
-      "history_section": "Archivo de Seed Audio 1.0",
+      "history_section": "Casos de Seed Audio 1.0",
       "related": "Repositorios relacionados",
       "ack": "Agradecimientos",
       "coast": "Reproducir la escena costera",
@@ -220,20 +367,23 @@
       "purpose": "Finalidad",
       "landing": "Ver la descripción de Seed Audio 1.5 en EvoLink",
       "archive_case": "Caso de Seed Audio 1.0",
-      "first_clip": "Nodo Seed Audio 1.5 en modo de texto a audio"
+      "first_clip": "Nodo Seed Audio 1.5 en modo de texto a audio",
+      "mcp": "Conectar EvoLink MCP",
+      "prompts": "Cómo escribir prompts",
+      "tutorial": "Leer el tutorial inicial de EvoLink",
+      "separation_guide": "Leer la guía de prompts para separar pistas",
+      "prompt_tips": "Qué especificar",
+      "workflow": "Flujo",
+      "material": "Entrada",
+      "result": "Resultado"
     },
     "steps": [
-      "Instala o actualiza el paquete BytePlus ModelArk en ComfyUI. Configura tu cuenta ModelArk para Singapur según la guía del nodo.",
-      "Añade **BytePlus Seed Audio 1.5**, selecciona **text to audio** y escribe una frase breve. Describe la voz, su interpretación y, si hace falta, el ambiente, los efectos o la música.",
-      "Conecta **audio** a **Preview Audio** o **Save Audio**. Ejecuta el flujo y escucha el resultado antes de añadir más entradas.",
-      "Adjunta audios de referencia autorizados e indica `@audio1`, `@audio2`, etc. Para usar una imagen, adjunta un retrato y describe cómo debe hablar el personaje.",
-      "Con un vídeo existente, usa **video to audio** para crear una banda sonora o **video translation** para doblarlo. Usa **stem separation** para separar pistas de una mezcla.",
-      "Para doblar, elige el idioma de destino y los subtítulos si hacen falta. Para separar pistas, aporta una mezcla e indica cuáles quieres extraer."
+      "Consulta la documentación de EvoLink y elige el flujo según el material de partida.",
+      "Conecta EvoLink MCP a tu agente y pídele que busque Seed Audio 1.5 y compruebe el acceso, los datos requeridos y el coste estimado.",
+      "Empieza con una frase o un clip corto. Marca cuándo debe entrar cada sonido si tiene que coincidir con la imagen."
     ],
-    "intro": "Seed Audio 1.5 permite dirigir el diálogo, el ambiente, los efectos y la música de una escena. La guía reúne los primeros pasos, el uso de referencias y ejemplos públicos.",
-    "overview": "Incluye la primera generación, la dirección del sonido, el doblaje y las entradas marcadas en el tiempo.",
-    "fields": "Cada caso identifica la fuente, la autoría, una acción útil, el tipo de prueba y su fecha.",
-    "note": "La selección distingue las integraciones reproducibles de los ejemplos ya grabados.",
+    "intro": "Prepara tu primera tarea con la documentación y el MCP de EvoLink. Los ejemplos muestran cómo convertir una frase en un guion sonoro y cuándo pasar al doblaje o a la separación de pistas.",
+    "overview": "Seed Audio 1.5 reúne diálogos, ambiente, efectos y música en una escena. Elige el modo según lo que tengas y quieras obtener.",
     "corrections": "Comunica enlaces rotos, errores de atribución o problemas de derechos en",
     "cases": {
       "1": [
@@ -252,18 +402,64 @@
         "Popcraft publica un vídeo con las capas sonoras rotuladas y un anuncio con varias voces y efectos organizados en el tiempo."
       ]
     },
-    "reader_use": "Usa la guía para generar un primer clip, comparar muestras y elegir un flujo para tus materiales.",
     "navigation_purposes": {
-      "quick": "Configurar la primera generación y probar el prompt inicial.",
-      "related": "Abrir el repositorio de nodos BytePlus y su documentación.",
+      "quick": "Prueba un prompt corto con el tutorial de EvoLink.",
+      "related": "Consulta el repositorio de EvoLink MCP.",
       "ack": "Consultar los créditos y proponer correcciones."
-    }
+    },
+    "workflows": [
+      [
+        "Audio de escena desde texto",
+        "Un guion con las frases exactas y, en su caso, una imagen o voces autorizadas",
+        "Una mezcla de escena"
+      ],
+      [
+        "Vídeo a audio",
+        "Un vídeo y un guion para los diálogos y sonidos nuevos",
+        "Una pista sincronizada, con vídeo y subtítulos opcionales"
+      ],
+      [
+        "Doblaje de vídeo",
+        "Un vídeo con diálogo en chino o inglés y el idioma de destino. Usa un glosario o un SRT de destino aprobado para fijar el texto",
+        "Vídeo doblado y subtítulos opcionales"
+      ],
+      [
+        "Separación de pistas",
+        "Una mezcla y una descripción de las pistas necesarias",
+        "Pistas separadas de diálogo, efectos y música"
+      ]
+    ],
+    "quick_start": "Empieza con el ejemplo. Pide al agente conectado mediante EvoLink MCP que compruebe el acceso y el coste antes de autorizar la tarea. Después puede seguirla y devolverte el resultado.",
+    "prompt_intro": "Elige el nivel de control. Los tres ejemplos se sitúan en el mismo estudio de grabación.",
+    "prompt_levels": [
+      [
+        "1. Descripción breve",
+        "Para una voz, indica quién habla, qué dice y cuáles son los sonidos imprescindibles."
+      ],
+      [
+        "2. Guion sonoro",
+        "Fija los turnos, el timbre, el ritmo y los sonidos de fondo."
+      ],
+      [
+        "3. Guion con tiempos",
+        "Marca los intervalos [inicio:fin] de las entradas y fundidos. Comprueba la sincronía con la imagen."
+      ]
+    ],
+    "prompt_tips": [
+      "Voces. Indica idioma, edad aparente, tono, emoción y velocidad. Asigna cada referencia a un personaje.",
+      "Diálogo y gestos vocales. Cita solo lo que deba pronunciarse. Escribe risas, respiraciones y pausas por separado.",
+      "Ambiente y efectos. Identifica el lugar, la fuente, su distancia, intensidad y evolución.",
+      "Música. Elige el ambiente y un instrumento, marca los fundidos y mezcla por debajo de la voz.",
+      "Separación. Indica cuántas pistas necesitas y qué contiene cada una."
+    ],
+    "fields": "Cada caso identifica la fuente, la autoría, una acción útil, el tipo de prueba y su fecha.",
+    "note": "La selección distingue las integraciones reproducibles de los ejemplos ya grabados."
   },
   "pt": {
     "headings": {
       "title": "Guia e casos de uso",
       "quick": "Início rápido",
-      "docs": "Abrir o guia do nó da BytePlus",
+      "docs": "Abrir a documentação da EvoLink",
       "history": "Ver os 21 casos do Seed Audio 1.0",
       "intro": "Introdução",
       "overview": "Visão geral",
@@ -276,7 +472,7 @@
       "observed": "Data de consulta. A fonte não indica a data de publicação.",
       "video": "Reproduzir a dublagem",
       "audio": "Ouvir o anúncio com marcações de tempo",
-      "history_section": "Arquivo do Seed Audio 1.0",
+      "history_section": "Casos do Seed Audio 1.0",
       "related": "Repositórios relacionados",
       "ack": "Agradecimentos",
       "coast": "Reproduzir a cena costeira",
@@ -289,20 +485,23 @@
       "purpose": "Finalidade",
       "landing": "Ver a apresentação do Seed Audio 1.5 no EvoLink",
       "archive_case": "Caso do Seed Audio 1.0",
-      "first_clip": "Nó Seed Audio 1.5 no modo de texto para áudio"
+      "first_clip": "Nó Seed Audio 1.5 no modo de texto para áudio",
+      "mcp": "Conectar o EvoLink MCP",
+      "prompts": "Como escrever prompts",
+      "tutorial": "Ler o tutorial inicial da EvoLink",
+      "separation_guide": "Ler o guia de prompts de separação",
+      "prompt_tips": "O que especificar",
+      "workflow": "Fluxo",
+      "material": "Entrada",
+      "result": "Resultado"
     },
     "steps": [
-      "Instale ou atualize o pacote BytePlus ModelArk no ComfyUI e siga o guia do nó para configurar sua conta ModelArk para Singapura.",
-      "Adicione **BytePlus Seed Audio 1.5**, selecione **text to audio** e escreva uma fala curta. Descreva a voz e a interpretação. Inclua ambiência, efeitos ou música conforme a cena.",
-      "Conecte **audio** a **Preview Audio** ou **Save Audio**, execute e ouça o resultado antes de adicionar mais entradas.",
-      "Anexe áudios autorizados e indique `@audio1`, `@audio2` e assim por diante. Para usar uma imagem, anexe o retrato do personagem e descreva a fala.",
-      "Para um vídeo existente, use **video to audio** para criar uma trilha ou **video translation** para dublar. Use **stem separation** para separar as faixas de uma mixagem.",
-      "Na dublagem, escolha o idioma de destino e solicite legendas se necessário. Para separar faixas, forneça uma mixagem e nomeie as faixas a extrair."
+      "Consulte a documentação da EvoLink e escolha o fluxo de acordo com o material disponível.",
+      "Conecte o EvoLink MCP ao agente e peça a ele que busque Seed Audio 1.5 e confira acesso, campos obrigatórios e custo estimado.",
+      "Comece com uma fala curta ou um clipe. Marque o momento de cada som quando precisar sincronizar com a imagem."
     ],
-    "intro": "Use o Seed Audio 1.5 para dirigir falas, ambiência, efeitos e música em uma cena. O guia reúne os primeiros passos, entradas de referência e exemplos públicos.",
-    "overview": "Inclui a primeira geração, direção sonora, dublagem e entradas marcadas no tempo.",
-    "fields": "Cada caso informa fonte, autoria, ação prática, tipo de evidência e data.",
-    "note": "Os casos incluem integrações reproduzíveis e demonstrações gravadas para escuta.",
+    "intro": "Prepare sua primeira tarefa com a documentação e o MCP da EvoLink. Os exemplos mostram como transformar uma fala em roteiro sonoro e quando escolher dublagem ou separação de faixas.",
+    "overview": "O Seed Audio 1.5 reúne diálogo, som ambiente, efeitos e música em uma cena. Escolha o modo de acordo com o material de entrada e a entrega desejada.",
     "corrections": "Relate links quebrados, créditos incorretos ou questões de direitos em",
     "cases": {
       "1": [
@@ -321,18 +520,64 @@
         "A Popcraft mostra um vídeo com as camadas identificadas e um anúncio com vozes e efeitos distribuídos em uma linha do tempo."
       ]
     },
-    "reader_use": "Use o guia para gerar um primeiro clipe, comparar amostras e escolher um fluxo para seus materiais.",
     "navigation_purposes": {
-      "quick": "Configurar a primeira geração e testar o prompt inicial.",
-      "related": "Abrir o repositório de nós da BytePlus e a documentação.",
+      "quick": "Teste um prompt curto com o tutorial da EvoLink.",
+      "related": "Confira o repositório do EvoLink MCP.",
       "ack": "Consultar os créditos e enviar correções."
-    }
+    },
+    "workflows": [
+      [
+        "Áudio de cena a partir de texto",
+        "Roteiro com falas exatas e, se necessário, uma imagem ou amostras de voz autorizadas",
+        "Uma mixagem da cena"
+      ],
+      [
+        "Vídeo para áudio",
+        "Um vídeo e um roteiro para novas falas e sons",
+        "Trilha sincronizada, com vídeo e legendas opcionais"
+      ],
+      [
+        "Dublagem de vídeo",
+        "Vídeo com diálogo em chinês ou inglês e o idioma de destino. Use um glossário ou um SRT de destino aprovado para controlar o texto",
+        "Vídeo dublado e legendas opcionais"
+      ],
+      [
+        "Separação de faixas",
+        "Uma mixagem e a descrição das faixas desejadas",
+        "Faixas separadas para diálogo, efeitos e música"
+      ]
+    ],
+    "quick_start": "Comece com o exemplo abaixo. Peça ao agente conectado pelo EvoLink MCP que confira o acesso e o custo antes de autorizar a tarefa. Depois, peça que acompanhe o processamento e retorne o resultado.",
+    "prompt_intro": "Escolha o nível de controle. Os três exemplos usam o mesmo estúdio de gravação.",
+    "prompt_levels": [
+      [
+        "1. Descrição breve",
+        "Para uma voz, indique a pessoa, a fala exata e os sons indispensáveis."
+      ],
+      [
+        "2. Roteiro sonoro",
+        "Defina a ordem das falas, o timbre, o ritmo e os sons de fundo."
+      ],
+      [
+        "3. Roteiro com marcação de tempo",
+        "Marque entradas e transições com [início:fim]. Confira a sincronia com a imagem."
+      ]
+    ],
+    "prompt_tips": [
+      "Vozes. Indique idioma, idade aparente, timbre, emoção e ritmo. Atribua cada referência a um personagem.",
+      "Falas e vocalizações. Ponha entre aspas só o que deve ser falado. Descreva pausas, risos e respiração à parte.",
+      "Ambiente e efeitos. Informe local, fonte, distância, intensidade e como o som muda.",
+      "Música. Escolha instrumento e clima, marque os fades e deixe a música abaixo da voz.",
+      "Separação. Informe o número de faixas e descreva o que deve ficar em cada uma."
+    ],
+    "fields": "Cada caso informa fonte, autoria, ação prática, tipo de evidência e data.",
+    "note": "Os casos incluem integrações reproduzíveis e demonstrações gravadas para escuta."
   },
   "ja": {
     "headings": {
       "title": "使い方と事例",
       "quick": "クイックスタート",
-      "docs": "BytePlus のノードガイドを開く",
+      "docs": "EvoLink のドキュメントを開く",
       "history": "Seed Audio 1.0 の全21事例を見る",
       "intro": "はじめに",
       "overview": "概要",
@@ -345,7 +590,7 @@
       "observed": "確認日。参照元に公開日の記載はありません。",
       "video": "吹き替えの例を再生",
       "audio": "タイムコード付き広告の例を再生",
-      "history_section": "Seed Audio 1.0 のアーカイブ",
+      "history_section": "Seed Audio 1.0 の事例",
       "related": "関連リポジトリ",
       "ack": "謝辞",
       "coast": "海岸の音を再生",
@@ -358,20 +603,23 @@
       "purpose": "目的",
       "landing": "EvoLink の Seed Audio 1.5 概要を見る",
       "archive_case": "Seed Audio 1.0 の事例",
-      "first_clip": "テキスト音声生成モードの Seed Audio 1.5 ノード"
+      "first_clip": "テキスト音声生成モードの Seed Audio 1.5 ノード",
+      "mcp": "EvoLink MCP を接続する",
+      "prompts": "プロンプトの書き方",
+      "tutorial": "EvoLink の初回チュートリアルを読む",
+      "separation_guide": "音声分離のプロンプトガイドを読む",
+      "prompt_tips": "指定する要素",
+      "workflow": "ワークフロー",
+      "material": "入力",
+      "result": "出力"
     },
     "steps": [
-      "ComfyUI に BytePlus ModelArk ノードパックをインストールまたは更新し、ガイドに従って ModelArk アカウントのリージョンをシンガポールに設定します。",
-      "**BytePlus Seed Audio 1.5** を追加し、**text to audio** を選んで短いセリフを入力します。声と話し方を指定し、必要なら環境音、効果音、音楽を加えます。",
-      "**audio** を **Preview Audio** または **Save Audio** に接続して実行し、入力を増やす前に出力を試聴します。",
-      "使用許可のある参照音声を添付して `@audio1`、`@audio2` のように指定します。画像を参照する場合は、人物画像を1枚添付して話し方を指定します。",
-      "既存の映像に音を付けるには **video to audio**、別の言語へ吹き替えるには **video translation** を使います。ミックス済みの音声を分けるには **stem separation** を選びます。",
-      "吹き替えでは対象言語を選び、必要に応じて字幕を指定します。ステム分離ではミックス済み音声を入力し、抽出するトラックを指定します。"
+      "EvoLink のドキュメントを読み、手元の素材に合うワークフローを選びます。",
+      "EvoLink MCP をエージェントに接続します。Seed Audio 1.5 を検索し、利用権限、必須の入力、見積もりを確認するよう依頼します。",
+      "短いセリフやクリップから始めます。映像に合わせるときは、音が鳴る時刻を指定します。"
     ],
-    "intro": "Seed Audio 1.5 では、セリフ、環境音、効果音、音楽をシーン単位で指定できます。初回の生成、参照素材、吹き替え、公開事例をまとめています。",
-    "overview": "初回の生成、音響演出、吹き替え、タイムコード指定を扱います。",
-    "fields": "各ケースに出典、作者、試し方、根拠の種類と日付を記載しています。",
-    "note": "実行手順が公開された連携事例と、音を確認できる作例を掲載しています。",
+    "intro": "EvoLink のドキュメントと MCP から最初のタスクを準備します。一言のセリフから音声台本を書く方法と、吹き替えや音声分離に切り替える目安を紹介します。",
+    "overview": "Seed Audio 1.5 ではセリフ、環境音、効果音、音楽を一つのシーンにまとめられます。手元の素材と必要な出力に合わせてモードを選びます。",
     "corrections": "リンク切れ、誤ったクレジット、権利に関する連絡先は",
     "cases": {
       "1": [
@@ -390,18 +638,64 @@
         "Popcraft は、音の層を画面に示す吹き替えと、複数の声や効果音を時間順に配した広告を紹介しています。"
       ]
     },
-    "reader_use": "最初の音声生成や作例の試聴に使い、素材に合うワークフローを選びます。",
     "navigation_purposes": {
-      "quick": "初回生成を設定し、開始用のプロンプトを試します。",
-      "related": "BytePlus のノードリポジトリと説明を開きます。",
+      "quick": "EvoLink のチュートリアルで短いプロンプトを試します。",
+      "related": "EvoLink MCP のリポジトリを確認します。",
       "ack": "クレジットを確認し、訂正を依頼します。"
-    }
+    },
+    "workflows": [
+      [
+        "テキストからシーン音声を生成",
+        "正確なセリフを含む台本。必要に応じて画像 1 枚か、使用許諾のある声の参照素材",
+        "シーンの音声ミックス"
+      ],
+      [
+        "動画から音声を生成",
+        "動画と新しいセリフや効果音の台本",
+        "映像に同期した音声。動画と字幕の出力は任意"
+      ],
+      [
+        "動画の吹き替え",
+        "中国語または英語のセリフがある動画と翻訳先言語。用語集または承認済みの翻訳先 SRT で文言を指定",
+        "吹き替え動画。字幕は任意"
+      ],
+      [
+        "音声の分離",
+        "ミックス音声と抽出したいトラックの説明",
+        "セリフ、効果音、音楽の個別トラック"
+      ]
+    ],
+    "quick_start": "下の例文から始められます。EvoLink MCP で接続したエージェントに利用権限と見積もりを確認させ、承認してから実行します。送信後は処理を追跡して結果を返すよう依頼できます。",
+    "prompt_intro": "必要な制御の細かさで書き方を選びます。三つの例は同じ録音スタジオを題材にしています。",
+    "prompt_levels": [
+      [
+        "1. 短い描写",
+        "一人の声なら、話者、発話内容、必要な音を指定します。"
+      ],
+      [
+        "2. 音声台本",
+        "会話の順序、声質、話す速さ、背後に残す音を決めます。"
+      ],
+      [
+        "3. タイムコード付き台本",
+        "音やフェードを [開始:終了] で指定し、映像と合わせて確認します。"
+      ]
+    ],
+    "prompt_tips": [
+      "声と話し方。言語、年齢感、声質、感情、話す速さを指定し、参照音声を役に割り当てます。",
+      "セリフと発声。読み上げる言葉だけを引用符で囲み、呼吸、笑い、間は別に指示します。",
+      "環境音と効果音。場所、音源、距離、強弱、変化のきっかけを書きます。",
+      "音楽。楽器と雰囲気、入りと終わりを指定し、音量はセリフより下げます。",
+      "音声分離。必要なトラック数と、各トラックに含める音を指定します。"
+    ],
+    "fields": "各ケースに出典、作者、試し方、根拠の種類と日付を記載しています。",
+    "note": "実行手順が公開された連携事例と、音を確認できる作例を掲載しています。"
   },
   "ko": {
     "headings": {
       "title": "사용 가이드와 사례",
       "quick": "빠른 시작",
-      "docs": "BytePlus 노드 가이드 열기",
+      "docs": "EvoLink 문서 열기",
       "history": "Seed Audio 1.0 사례 21개 모두 보기",
       "intro": "소개",
       "overview": "개요",
@@ -414,7 +708,7 @@
       "observed": "확인 날짜입니다. 출처에 게시일이 표시되지 않습니다.",
       "video": "더빙 예시 재생",
       "audio": "타임코드 광고 재생",
-      "history_section": "Seed Audio 1.0 보관함",
+      "history_section": "Seed Audio 1.0 사례",
       "related": "관련 저장소",
       "ack": "감사의 말",
       "coast": "해안 장면 재생",
@@ -427,20 +721,23 @@
       "purpose": "목적",
       "landing": "EvoLink의 Seed Audio 1.5 소개 보기",
       "archive_case": "Seed Audio 1.0 사례",
-      "first_clip": "텍스트 오디오 모드의 Seed Audio 1.5 노드"
+      "first_clip": "텍스트 오디오 모드의 Seed Audio 1.5 노드",
+      "mcp": "EvoLink MCP 연결하기",
+      "prompts": "프롬프트 작성법",
+      "tutorial": "EvoLink 첫 작업 튜토리얼 읽기",
+      "separation_guide": "트랙 분리 프롬프트 가이드 읽기",
+      "prompt_tips": "지정할 소리 요소",
+      "workflow": "워크플로",
+      "material": "입력",
+      "result": "출력"
     },
     "steps": [
-      "ComfyUI에서 BytePlus ModelArk 노드 팩을 설치하거나 업데이트합니다. 노드 가이드에 따라 ModelArk 계정을 싱가포르 리전으로 설정합니다.",
-      "**BytePlus Seed Audio 1.5**를 추가하고 **text to audio**를 선택한 뒤 짧은 대사를 입력합니다. 말투와 전달 방식을 정하고 필요한 경우 배경음, 효과음, 음악을 설명합니다.",
-      "**audio**를 **Preview Audio** 또는 **Save Audio**에 연결하고 실행합니다. 입력을 더하기 전에 결과를 들어 봅니다.",
-      "사용 권한이 있는 참조 오디오를 첨부하고 `@audio1`, `@audio2`처럼 지정합니다. 이미지를 참고하려면 인물 이미지 한 장을 첨부하고 말하는 방식을 설명합니다.",
-      "기존 영상에 새 사운드트랙을 만들려면 **video to audio**, 다른 언어로 더빙하려면 **video translation**을 선택합니다. 믹스에서 개별 트랙을 얻으려면 **stem separation**을 사용합니다.",
-      "더빙할 때는 대상 언어를 선택하고 필요하면 자막을 요청합니다. 스템 분리에는 믹스와 추출할 트랙을 지정합니다."
+      "EvoLink 문서에서 준비한 소재에 맞는 작업 방식을 고릅니다.",
+      "EvoLink MCP를 에이전트에 연결합니다. Seed Audio 1.5를 찾아 모델 접근 권한, 필수 입력, 예상 비용을 확인하도록 요청합니다.",
+      "짧은 대사나 클립으로 시작합니다. 화면에 맞춰야 할 소리에는 시간을 지정합니다."
     ],
-    "intro": "Seed Audio 1.5를 사용하면 대사, 배경음, 효과음, 음악을 한 장면 안에서 연출할 수 있습니다. 첫 실행, 참조 입력, 더빙과 공개 사례를 정리했습니다.",
-    "overview": "첫 생성, 장면의 사운드 연출, 더빙, 타임코드 제어를 다룹니다.",
-    "fields": "각 사례에는 출처, 제작자, 적용 방법, 근거 유형과 날짜가 있습니다.",
-    "note": "실행 가능한 연동 워크플로와 이미 녹음된 공개 예시의 근거를 구분했습니다.",
+    "intro": "EvoLink 문서와 MCP를 이용해 첫 작업을 준비합니다. 한 줄의 대사를 오디오 대본으로 발전시키는 방법과 더빙 또는 트랙 분리를 선택할 때를 소개합니다.",
+    "overview": "Seed Audio 1.5는 대사, 환경음, 효과음, 음악을 한 장면에 담습니다. 보유한 소재와 필요한 결과에 맞춰 작업 방식을 고릅니다.",
     "corrections": "깨진 링크, 잘못된 출처 표기 또는 권리 문제는 다음에 알려 주세요",
     "cases": {
       "1": [
@@ -459,18 +756,64 @@
         "Popcraft의 더빙 영상에는 음원 구성 표시가 있고, 광고는 여러 목소리와 효과가 시간에 맞춰 배치되는 예를 보여 줍니다."
       ]
     },
-    "reader_use": "첫 오디오를 생성하고 예시를 비교해 가지고 있는 소재에 맞는 워크플로를 선택합니다.",
     "navigation_purposes": {
-      "quick": "첫 생성을 설정하고 시작 프롬프트를 시도합니다.",
-      "related": "BytePlus 노드 저장소와 설명서를 엽니다.",
+      "quick": "EvoLink 튜토리얼로 짧은 프롬프트를 시험합니다.",
+      "related": "EvoLink MCP 저장소를 확인합니다.",
       "ack": "출처를 확인하고 정정 사항을 알려 줍니다."
-    }
+    },
+    "workflows": [
+      [
+        "텍스트로 장면 오디오 생성",
+        "정확한 대사를 담은 대본. 선택적으로 이미지 한 장 또는 사용 권한이 있는 참조 음성",
+        "장면 오디오 믹스"
+      ],
+      [
+        "영상에 오디오 추가",
+        "영상과 새 대사 및 효과음 대본",
+        "영상에 맞춘 음원과 선택적 영상 및 자막"
+      ],
+      [
+        "영상 더빙",
+        "중국어 또는 영어 대사가 있는 영상과 대상 언어. 용어집이나 승인된 번역 SRT로 표현을 지정",
+        "더빙된 영상과 선택적 자막"
+      ],
+      [
+        "오디오 트랙 분리",
+        "믹스 파일과 필요한 트랙 설명",
+        "대사, 효과음, 음악이 분리된 트랙"
+      ]
+    ],
+    "quick_start": "아래 예시로 시작해 보세요. EvoLink MCP로 연결된 에이전트에 권한과 비용을 먼저 확인하게 하고, 승인한 뒤 작업을 제출합니다. 에이전트에 작업을 추적해 결과를 돌려달라고 요청하세요.",
+    "prompt_intro": "필요한 제어 수준을 고르세요. 세 예시는 같은 녹음실 장면을 사용합니다.",
+    "prompt_levels": [
+      [
+        "1. 짧은 묘사",
+        "한 명이 말할 때는 화자와 대사, 중요한 소리 조건을 적습니다."
+      ],
+      [
+        "2. 오디오 대본",
+        "대화 순서, 음색, 말의 속도, 배경으로 남길 소리를 정합니다."
+      ],
+      [
+        "3. 시간표가 있는 대본",
+        "[시작:끝]으로 소리와 페이드 시점을 표시하고 화면과 대조합니다."
+      ]
+    ],
+    "prompt_tips": [
+      "목소리와 말투. 언어, 나이 느낌, 음색, 감정, 속도를 쓰고 참조 음성을 인물에 연결합니다.",
+      "대사와 비언어적 소리. 실제로 말할 부분만 따옴표에 넣고 호흡, 웃음, 멈춤은 별도로 지시합니다.",
+      "환경음과 효과음. 장소, 음원, 거리, 크기, 변화 조건을 적습니다.",
+      "배경 음악. 악기와 분위기, 등장과 종료 시점을 적고 대사보다 작게 섞습니다.",
+      "트랙 분리. 트랙 수와 각 트랙에 남겨야 할 소리를 적습니다."
+    ],
+    "fields": "각 사례에는 출처, 제작자, 적용 방법, 근거 유형과 날짜가 있습니다.",
+    "note": "실행 가능한 연동 워크플로와 이미 녹음된 공개 예시의 근거를 구분했습니다."
   },
   "de": {
     "headings": {
       "title": "Anleitung und Anwendungsfälle",
       "quick": "Schnellstart",
-      "docs": "BytePlus-Anleitung zum Knoten öffnen",
+      "docs": "EvoLink-Dokumentation öffnen",
       "history": "Alle 21 Fälle von Seed Audio 1.0 ansehen",
       "intro": "Einführung",
       "overview": "Überblick",
@@ -483,7 +826,7 @@
       "observed": "Abrufdatum. Die Quelle nennt kein Veröffentlichungsdatum.",
       "video": "Synchronbeispiel abspielen",
       "audio": "Zeitgesteuerten Werbeclip abspielen",
-      "history_section": "Archiv für Seed Audio 1.0",
+      "history_section": "Seed Audio 1.0 – Anwendungsfälle",
       "related": "Verwandte Repositories",
       "ack": "Danksagung",
       "coast": "Küstenszene abspielen",
@@ -496,20 +839,23 @@
       "purpose": "Zweck",
       "landing": "Seed Audio 1.5 bei EvoLink ansehen",
       "archive_case": "Seed Audio 1.0 – Anwendungsfall",
-      "first_clip": "Seed Audio 1.5-Knoten im Text-zu-Audio-Modus"
+      "first_clip": "Seed Audio 1.5-Knoten im Text-zu-Audio-Modus",
+      "mcp": "EvoLink MCP verbinden",
+      "prompts": "Prompts schreiben",
+      "tutorial": "EvoLinks Anleitung für die erste Aufgabe lesen",
+      "separation_guide": "Prompt-Anleitung zur Spurtrennung lesen",
+      "prompt_tips": "Was der Prompt festlegt",
+      "workflow": "Workflow",
+      "material": "Eingabe",
+      "result": "Ergebnis"
     },
     "steps": [
-      "Installieren oder aktualisieren Sie das BytePlus-ModelArk-Paket in ComfyUI. Richten Sie Ihr ModelArk-Konto nach der Anleitung für Singapur ein.",
-      "Fügen Sie **BytePlus Seed Audio 1.5** hinzu und wählen Sie **text to audio**. Geben Sie eine kurze Dialogzeile ein und beschreiben Sie Stimme, Vortrag und bei Bedarf Umgebung, Effekte oder Musik.",
-      "Verbinden Sie **audio** mit **Preview Audio** oder **Save Audio** und führen Sie den Ablauf aus. Hören Sie das Ergebnis an, bevor Sie weitere Eingaben hinzufügen.",
-      "Hängen Sie freigegebene Referenzaufnahmen an und geben Sie `@audio1`, `@audio2` usw. an. Für eine Bildreferenz fügen Sie ein Charakterbild hinzu und beschreiben die Sprechweise.",
-      "Verwenden Sie **video to audio** für eine neue Tonspur zu einem vorhandenen Video oder **video translation** zum Synchronisieren. Nutzen Sie **stem separation**, um die Spuren eines Mixes zu trennen.",
-      "Wählen Sie beim Synchronisieren die Zielsprache und bei Bedarf Untertitel. Geben Sie zur Spurtrennung einen Mix und die gewünschten Spuren an."
+      "Wähle in der EvoLink-Dokumentation den Workflow für dein Ausgangsmaterial.",
+      "Verbinde EvoLink MCP mit deinem Agenten. Lass ihn Seed Audio 1.5 suchen und Zugriff, Pflichtangaben und Kostenschätzung prüfen.",
+      "Beginne mit einem kurzen Satz oder Clip. Lege bei bildgenauem Ton fest, wann jedes Geräusch einsetzt."
     ],
-    "intro": "Mit Seed Audio 1.5 lassen sich Dialog, Umgebung, Effekte und Musik in einer Szene gemeinsam gestalten. Der Leitfaden zeigt erste Schritte, Referenzen und öffentliche Beispiele.",
-    "overview": "Die Auswahl reicht vom ersten Clip über die Tongestaltung bis zu Synchronisation und zeitgesteuerten Einsätzen.",
-    "fields": "Zu jedem Fall finden Sie Quelle, Urheber, Handlungshinweis, Belegart und Datum.",
-    "note": "Die Sammlung unterscheidet nachvollziehbare Integrationen und vorproduzierte Hörbeispiele.",
+    "intro": "Bereite deine erste Aufgabe mit der EvoLink-Dokumentation und MCP vor. Die Beispiele zeigen, wie aus einer Zeile ein Tonskript wird und wann Synchronisation oder Spurtrennung passt.",
+    "overview": "Seed Audio 1.5 verbindet Dialog, Atmosphäre, Effekte und Musik in einer Szene. Die Wahl des Workflows hängt von deinem Material und dem gewünschten Ergebnis ab.",
     "corrections": "Melden Sie defekte Links, falsche Zuordnungen oder Rechtefragen unter",
     "cases": {
       "1": [
@@ -528,18 +874,64 @@
         "Popcraft zeigt ein Video mit beschrifteten Tonebenen und einen Werbeclip mit zeitlich angeordneten Stimmen und Effekten."
       ]
     },
-    "reader_use": "Erzeugen Sie den ersten Clip, vergleichen Sie Hörbeispiele und wählen Sie einen Ablauf für Ihr Ausgangsmaterial.",
     "navigation_purposes": {
-      "quick": "Die erste Generierung einrichten und den Startprompt ausprobieren.",
-      "related": "Das BytePlus-Repository mit Knoten und Anleitung öffnen.",
+      "quick": "Teste einen kurzen Prompt mit EvoLinks Anleitung.",
+      "related": "Sieh dir das Repository zu EvoLink MCP an.",
       "ack": "Quellenangaben prüfen und Korrekturen melden."
-    }
+    },
+    "workflows": [
+      [
+        "Text zu Szenenton",
+        "Ein Skript mit exaktem Dialog, optional ein Referenzbild oder freigegebene Stimmen",
+        "Eine abgemischte Tonspur"
+      ],
+      [
+        "Video zu Audio",
+        "Ein Video und ein Skript für neuen Dialog und Geräusche",
+        "Bildsynchrone Tonspur, optional Video und Untertitel"
+      ],
+      [
+        "Videosynchronisation",
+        "Ein Video mit chinesischem oder englischem Dialog und die Zielsprache. Ein Glossar oder freigegebene Ziel-SRT legt Formulierungen fest",
+        "Synchronisiertes Video, optional mit Untertiteln"
+      ],
+      [
+        "Spurtrennung",
+        "Eine Tonmischung und die Beschreibung der gewünschten Spuren",
+        "Separate Spuren für Dialog, Effekte und Musik"
+      ]
+    ],
+    "quick_start": "Beginne mit dem Beispiel unten. Lass den über EvoLink MCP verbundenen Agenten zuerst Zugriff und Kosten prüfen. Genehmige danach den Auftrag und lass dir das Ergebnis nach der Verarbeitung zurückgeben.",
+    "prompt_intro": "Wähle die Detailtiefe nach deinem Bedarf. Alle drei Beispiele spielen im selben Aufnahmestudio.",
+    "prompt_levels": [
+      [
+        "1. Kurze Beschreibung",
+        "Nenne Sprecher, Wortlaut und die wichtigsten Geräuschvorgaben."
+      ],
+      [
+        "2. Tonskript",
+        "Lege Reihenfolge, Stimmklang, Sprechtempo und Hintergrundgeräusche fest."
+      ],
+      [
+        "3. Tonskript mit Zeitmarken",
+        "Verwende [Start:Ende] für Toneinsätze und Blenden. Prüfe die Synchronität am Bild."
+      ]
+    ],
+    "prompt_tips": [
+      "Stimme und Vortrag. Beschreibe Sprache, Alterseindruck, Stimmklang, Gefühl und Tempo. Ordne Referenzstimmen ihren Rollen zu.",
+      "Dialog und Stimmlaute. Setze nur den gesprochenen Wortlaut in Anführungszeichen. Notiere Atem, Lachen und Pausen getrennt.",
+      "Atmosphäre und Effekte. Nenne Ort, Schallquelle, Entfernung, Lautstärke und Änderungen.",
+      "Hintergrundmusik. Lege Instrument, Stimmung und Blenden fest. Musik bleibt leiser als der Dialog.",
+      "Spurtrennung. Nenne die Spuranzahl und beschreibe den Inhalt jeder Spur."
+    ],
+    "fields": "Zu jedem Fall finden Sie Quelle, Urheber, Handlungshinweis, Belegart und Datum.",
+    "note": "Die Sammlung unterscheidet nachvollziehbare Integrationen und vorproduzierte Hörbeispiele."
   },
   "fr": {
     "headings": {
       "title": "Guide et cas d’usage",
       "quick": "Démarrage rapide",
-      "docs": "Ouvrir le guide du nœud BytePlus",
+      "docs": "Ouvrir la documentation EvoLink",
       "history": "Consulter les 21 cas de Seed Audio 1.0",
       "intro": "Introduction",
       "overview": "Vue d’ensemble",
@@ -552,7 +944,7 @@
       "observed": "Date de consultation. La source ne précise pas la date de publication.",
       "video": "Lire l’exemple de doublage",
       "audio": "Écouter la publicité minutée",
-      "history_section": "Archives de Seed Audio 1.0",
+      "history_section": "Cas d’usage de Seed Audio 1.0",
       "related": "Dépôts associés",
       "ack": "Remerciements",
       "coast": "Lire la scène de bord de mer",
@@ -565,20 +957,23 @@
       "purpose": "Objectif",
       "landing": "Consulter la présentation de Seed Audio 1.5 sur EvoLink",
       "archive_case": "Cas d’usage de Seed Audio 1.0",
-      "first_clip": "Nœud Seed Audio 1.5 en mode texte vers audio"
+      "first_clip": "Nœud Seed Audio 1.5 en mode texte vers audio",
+      "mcp": "Connecter EvoLink MCP",
+      "prompts": "Comment écrire un prompt",
+      "tutorial": "Lire le tutoriel de prise en main EvoLink",
+      "separation_guide": "Lire le guide de séparation des pistes",
+      "prompt_tips": "Les éléments à préciser",
+      "workflow": "Flux",
+      "material": "Entrée",
+      "result": "Résultat"
     },
     "steps": [
-      "Installez ou mettez à jour le pack BytePlus ModelArk dans ComfyUI. Suivez le guide du nœud pour configurer votre compte ModelArk pour Singapour.",
-      "Ajoutez **BytePlus Seed Audio 1.5**, choisissez **text to audio** et saisissez une réplique courte. Indiquez la voix, son interprétation et, selon la scène, l’ambiance, les effets ou la musique.",
-      "Reliez **audio** à **Preview Audio** ou **Save Audio**, lancez le flux et écoutez le résultat avant d’ajouter d’autres entrées.",
-      "Joignez des extraits autorisés et désignez les emplacements par `@audio1`, `@audio2`, etc. Pour une image de référence, joignez un portrait et décrivez la façon de parler du personnage.",
-      "Pour une vidéo existante, choisissez **video to audio** pour une nouvelle bande-son ou **video translation** pour le doublage. Utilisez **stem separation** pour isoler les pistes d’un mixage.",
-      "Pour le doublage, choisissez la langue cible et les sous-titres au besoin. Pour la séparation, indiquez le mixage et les pistes à extraire."
+      "Choisissez le flux adapté à votre contenu dans la documentation EvoLink.",
+      "Connectez EvoLink MCP à votre agent. Demandez-lui de rechercher Seed Audio 1.5 et de vérifier l’accès, les champs requis et le coût estimé.",
+      "Commencez par une réplique ou un extrait court. Si le son doit suivre l’image, indiquez les moments où il doit intervenir."
     ],
-    "intro": "Seed Audio 1.5 permet de diriger ensemble les dialogues, l’ambiance, les effets et la musique. Ce guide réunit une première prise en main, des références et des exemples publics.",
-    "overview": "La sélection couvre la première génération, la mise en scène sonore, le doublage et le placement des sons dans le temps.",
-    "fields": "Chaque cas indique la source, l’auteur, une action à reproduire, le type de preuve et la date.",
-    "note": "La collection distingue les intégrations documentées des extraits déjà produits à écouter.",
+    "intro": "Préparez votre première tâche avec la documentation et le MCP d’EvoLink. Les exemples montrent comment développer une réplique en scénario sonore et quand choisir le doublage ou la séparation de pistes.",
+    "overview": "Seed Audio 1.5 assemble dialogues, ambiance, bruitages et musique dans une même scène. Le choix du mode dépend de votre point de départ et du livrable attendu.",
     "corrections": "Signalez les liens cassés, les erreurs de crédit ou les questions de droits via",
     "cases": {
       "1": [
@@ -597,18 +992,64 @@
         "Popcraft montre un doublage dont les couches sont annotées à l’écran et un exemple publicitaire qui répartit les voix et les effets dans le temps."
       ]
     },
-    "reader_use": "Générez un premier extrait, comparez les exemples à écouter et choisissez un flux pour vos sources.",
     "navigation_purposes": {
-      "quick": "Configurer la première génération et tester le prompt de départ.",
-      "related": "Ouvrir le dépôt des nœuds BytePlus et sa documentation.",
+      "quick": "Essayez un prompt court avec le tutoriel EvoLink.",
+      "related": "Consultez le dépôt EvoLink MCP.",
       "ack": "Consulter les crédits et signaler une correction."
-    }
+    },
+    "workflows": [
+      [
+        "Texte vers audio de scène",
+        "Un scénario avec les répliques exactes, éventuellement une image ou des voix autorisées",
+        "Un mixage de la scène"
+      ],
+      [
+        "Vidéo vers audio",
+        "Une vidéo et un scénario pour les nouveaux dialogues et bruitages",
+        "Une piste calée sur l’image, avec vidéo et sous-titres facultatifs"
+      ],
+      [
+        "Doublage vidéo",
+        "Une vidéo parlée en chinois ou en anglais et la langue cible. Un glossaire ou un SRT cible approuvé permet de fixer le texte",
+        "Une vidéo doublée avec sous-titres facultatifs"
+      ],
+      [
+        "Séparation de pistes",
+        "Un mixage audio et la description des pistes à isoler",
+        "Des pistes distinctes pour les dialogues, les bruitages et la musique"
+      ]
+    ],
+    "quick_start": "Partez de l’exemple ci-dessous. Demandez à votre agent connecté via EvoLink MCP de vérifier l’accès et le coût avant de valider la tâche. Il peut suivre le traitement et vous remettre le résultat.",
+    "prompt_intro": "Choisissez le niveau de contrôle souhaité. Les trois exemples mettent en scène le même studio d’enregistrement.",
+    "prompt_levels": [
+      [
+        "1. Description courte",
+        "Pour une voix, donnez le locuteur, le texte exact et les contraintes sonores utiles."
+      ],
+      [
+        "2. Scénario sonore",
+        "Fixez les tours de parole, le timbre, le débit et les sons d’arrière-plan."
+      ],
+      [
+        "3. Scénario horodaté",
+        "Utilisez [début:fin] pour placer les sons et les fondus. Vérifiez la synchronisation à l’image."
+      ]
+    ],
+    "prompt_tips": [
+      "Voix et interprétation. Précisez la langue, l’âge apparent, le timbre, l’émotion et le débit. Associez chaque voix de référence à un rôle.",
+      "Paroles et sons vocaux. Placez uniquement les répliques entre guillemets. Indiquez les rires, respirations et silences à part.",
+      "Ambiance et bruitages. Décrivez le lieu, la source, la distance, l’intensité et les changements.",
+      "Musique de fond. Précisez le climat, l’instrument et les fondus. Gardez la musique sous le dialogue.",
+      "Séparation. Donnez le nombre de pistes et le contenu à isoler sur chacune."
+    ],
+    "fields": "Chaque cas indique la source, l’auteur, une action à reproduire, le type de preuve et la date.",
+    "note": "La collection distingue les intégrations documentées des extraits déjà produits à écouter."
   },
   "tr": {
     "headings": {
       "title": "Kılavuz ve kullanım örnekleri",
       "quick": "Hızlı başlangıç",
-      "docs": "BytePlus düğüm kılavuzunu aç",
+      "docs": "EvoLink belgelerini aç",
       "history": "Seed Audio 1.0 için 21 vakanın tümünü gör",
       "intro": "Giriş",
       "overview": "Genel bakış",
@@ -621,7 +1062,7 @@
       "observed": "İnceleme tarihi. Kaynak, yayın tarihini belirtmiyor.",
       "video": "Dublaj örneğini oynat",
       "audio": "Zamanlanmış reklamı dinle",
-      "history_section": "Seed Audio 1.0 arşivi",
+      "history_section": "Seed Audio 1.0 Örnekleri",
       "related": "İlgili depolar",
       "ack": "Teşekkür",
       "coast": "Kıyı sahnesini oynat",
@@ -634,20 +1075,23 @@
       "purpose": "Amaç",
       "landing": "EvoLink'te Seed Audio 1.5 tanıtımını aç",
       "archive_case": "Seed Audio 1.0 örneği",
-      "first_clip": "Metinden ses üretme modundaki Seed Audio 1.5 düğümü"
+      "first_clip": "Metinden ses üretme modundaki Seed Audio 1.5 düğümü",
+      "mcp": "EvoLink MCP’yi bağla",
+      "prompts": "İstem yazma rehberi",
+      "tutorial": "EvoLink ilk görev kılavuzunu oku",
+      "separation_guide": "Kanal ayırma istemi kılavuzunu oku",
+      "prompt_tips": "Belirtilecek ses özellikleri",
+      "workflow": "İş akışı",
+      "material": "Girdi",
+      "result": "Çıktı"
     },
     "steps": [
-      "ComfyUI içinde BytePlus ModelArk düğüm paketini kurun veya güncelleyin. Kılavuzu izleyerek ModelArk hesabınızı Singapur bölgesi için yapılandırın.",
-      "**BytePlus Seed Audio 1.5** düğümünü ekleyin, **text to audio** seçin ve kısa bir replik yazın. Sesi ve söyleyişi tarif edin. Gerektiğinde ortam sesi, efekt veya müzik ekleyin.",
-      "**audio** çıkışını **Preview Audio** ya da **Save Audio** düğümüne bağlayıp çalıştırın. Başka girdiler eklemeden önce sonucu dinleyin.",
-      "İzinli ses kayıtlarını ekleyip `@audio1`, `@audio2` gibi yuvaları belirtin. Görsel referans için bir karakter resmi ekleyip nasıl konuşacağını anlatın.",
-      "Mevcut videoya yeni ses üretmek için **video to audio**, başka dile dublaj için **video translation** kullanın. Karışımdaki kanalları ayırmak için **stem separation** seçin.",
-      "Dublajda hedef dili seçin, gerekirse altyazı isteyin. Kanal ayırmada karışımı verip çıkarılacak kanalları yazın."
+      "EvoLink belgelerinden elindeki malzemeye uygun iş akışını seç.",
+      "EvoLink MCP’yi aracına bağla. Seed Audio 1.5’i bulup erişimi, zorunlu girdileri ve tahmini maliyeti kontrol etmesini iste.",
+      "Kısa bir replik veya kliple başla. Görüntüye uyması gereken seslerin zamanını belirt."
     ],
-    "intro": "Seed Audio 1.5 ile diyalog, ortam sesi, efekt ve müzik tek sahnede yönetilebilir. Kılavuz ilk çalıştırmayı, referansları ve açık örnekleri toplar.",
-    "overview": "İlk ses üretimi, sahne tasarımı, dublaj ve zamanlama örneklerini kapsar.",
-    "fields": "Her vaka kaynak, yapımcı, uygulanabilir öneri, kanıt türü ve tarih içerir.",
-    "note": "Belgelenmiş entegrasyonlar ve önceden kaydedilmiş dinleme örnekleri ayrı kanıt türleridir.",
+    "intro": "EvoLink belgeleri ve MCP ile ilk görevini hazırla. Örnekler bir repliğin nasıl ses senaryosuna dönüşeceğini ve dublaj ya da kanal ayırmanın ne zaman seçileceğini gösterir.",
+    "overview": "Seed Audio 1.5 diyalog, ortam sesi, efekt ve müziği tek sahnede birleştirir. Girdine ve istediğin çıktıya göre modeli kullanma biçimini seç.",
     "corrections": "Çalışmayan bağlantıları, yanlış atıfları ve hak sorunlarını şuradan bildirin",
     "cases": {
       "1": [
@@ -666,18 +1110,64 @@
         "Popcraft, ses katmanlarının işaretlendiği bir dublaj videosu ve efektleri zaman çizelgesine yerleştiren bir reklam yayımlıyor."
       ]
     },
-    "reader_use": "İlk klibi üretmek, örnekleri dinlemek ve malzemenize uygun bir iş akışı seçmek için kılavuzu kullanın.",
     "navigation_purposes": {
-      "quick": "İlk üretimi hazırlayıp başlangıç istemini deneyin.",
-      "related": "BytePlus düğüm deposunu ve belgelerini açın.",
+      "quick": "EvoLink kılavuzuyla kısa bir istemi dene.",
+      "related": "EvoLink MCP deposunu incele.",
       "ack": "Kaynakları inceleyin ve düzeltmeleri bildirin."
-    }
+    },
+    "workflows": [
+      [
+        "Metinden sahne sesi",
+        "Repliklerin tam metni, isteğe bağlı tek görsel veya izinli ses kayıtları",
+        "Sahnenin ses miksajı"
+      ],
+      [
+        "Videoya ses ekleme",
+        "Video ve yeni repliklerle efektleri belirten senaryo",
+        "Görüntüye uyumlu ses, isteğe bağlı video ve altyazı"
+      ],
+      [
+        "Video dublajı",
+        "Çince veya İngilizce diyaloglu video ve hedef dil. Sözcükleri sözlükle veya onaylı hedef dil SRT dosyasıyla belirle",
+        "Dublajlı video, isteğe bağlı altyazı"
+      ],
+      [
+        "Ses kanallarını ayırma",
+        "Bir miksaj ve istenen kanalların açıklaması",
+        "Ayrı diyalog, efekt ve müzik kanalları"
+      ]
+    ],
+    "quick_start": "Aşağıdaki örnekle başla. EvoLink MCP bağlı aracına, görevi onaylamadan önce erişimi ve maliyeti kontrol ettir. Görev gönderildikten sonra sonucu takip edip getirmesini iste.",
+    "prompt_intro": "Gereken kontrol düzeyini seç. Üç örnek de aynı kayıt stüdyosunda geçiyor.",
+    "prompt_levels": [
+      [
+        "1. Kısa betimleme",
+        "Tek konuşmacı için kimin ne söyleyeceğini ve temel ses koşullarını yaz."
+      ],
+      [
+        "2. Ses senaryosu",
+        "Konuşma sırasını, ses tonunu, hızı ve arka planda kalacak sesleri belirt."
+      ],
+      [
+        "3. Zaman kodlu ses senaryosu",
+        "Ses girişlerini ve geçişleri [başlangıç:bitiş] aralığıyla işaretle. Görüntüyle eşleşmesini kontrol et."
+      ]
+    ],
+    "prompt_tips": [
+      "Ses ve söyleyiş. Dili, algılanan yaşı, tınıyı, duyguyu ve hızı belirt. Referansları rollere ata.",
+      "Replik ve konuşma dışı sesler. Yalnızca okunacak metni tırnak içine al. Nefes, gülüş ve duraklamayı ayrıca yaz.",
+      "Ortam ve efektler. Mekânı, kaynağı, mesafeyi, şiddeti ve değişimi tarif et.",
+      "Arka plan müziği. Çalgıyı, duyguyu ve geçişleri belirt, müziği konuşmadan daha düşük tut.",
+      "Kanal ayırma. Kanal sayısını ve her kanalda kalacak sesleri tarif et."
+    ],
+    "fields": "Her vaka kaynak, yapımcı, uygulanabilir öneri, kanıt türü ve tarih içerir.",
+    "note": "Belgelenmiş entegrasyonlar ve önceden kaydedilmiş dinleme örnekleri ayrı kanıt türleridir."
   },
   "ru": {
     "headings": {
       "title": "Руководство и примеры",
       "quick": "Быстрый старт",
-      "docs": "Открыть руководство по узлу BytePlus",
+      "docs": "Открыть документацию EvoLink",
       "history": "Посмотреть все 21 пример Seed Audio 1.0",
       "intro": "Введение",
       "overview": "Обзор",
@@ -690,7 +1180,7 @@
       "observed": "Дата просмотра. Дата публикации в источнике не указана.",
       "video": "Воспроизвести пример дубляжа",
       "audio": "Послушать рекламу с таймингом",
-      "history_section": "Архив Seed Audio 1.0",
+      "history_section": "Примеры Seed Audio 1.0",
       "related": "Связанные репозитории",
       "ack": "Благодарности",
       "coast": "Воспроизвести сцену на побережье",
@@ -703,20 +1193,23 @@
       "purpose": "Назначение",
       "landing": "Открыть обзор Seed Audio 1.5 на EvoLink",
       "archive_case": "Пример Seed Audio 1.0",
-      "first_clip": "Узел Seed Audio 1.5 в режиме синтеза звука из текста"
+      "first_clip": "Узел Seed Audio 1.5 в режиме синтеза звука из текста",
+      "mcp": "Подключить EvoLink MCP",
+      "prompts": "Как писать промпты",
+      "tutorial": "Прочитать руководство EvoLink по первой задаче",
+      "separation_guide": "Прочитать руководство по промптам для разделения дорожек",
+      "prompt_tips": "Что указать в промпте",
+      "workflow": "Сценарий",
+      "material": "Входные данные",
+      "result": "Результат"
     },
     "steps": [
-      "Установите или обновите пакет узлов BytePlus ModelArk в ComfyUI. По инструкции настройте учётную запись ModelArk для региона Сингапур.",
-      "Добавьте **BytePlus Seed Audio 1.5**, выберите **text to audio** и введите короткую реплику. Опишите голос и манеру речи, при необходимости добавьте фон, эффекты и музыку.",
-      "Подключите **audio** к **Preview Audio** или **Save Audio** и запустите граф. Прослушайте результат, прежде чем добавлять материалы.",
-      "Приложите разрешённые образцы голоса и укажите `@audio1`, `@audio2` и т. д. Для референса по изображению приложите портрет и опишите манеру речи.",
-      "Для новой звуковой дорожки к готовому видео используйте **video to audio**, для перевода с дубляжом — **video translation**. Режим **stem separation** выделяет отдельные дорожки из готового микса.",
-      "Для дубляжа выберите целевой язык и при необходимости запросите субтитры. Для разделения укажите исходный микс и нужные дорожки."
+      "Выберите в документации EvoLink сценарий под ваш исходный материал.",
+      "Подключите EvoLink MCP к агенту. Попросите его найти Seed Audio 1.5 и проверить доступ, обязательные поля и оценку стоимости.",
+      "Начните с короткой реплики или фрагмента. Если звук должен совпасть с кадром, задайте время его появления."
     ],
-    "intro": "В Seed Audio 1.5 можно одновременно задавать диалог, звуковой фон, эффекты и музыку для сцены. Здесь собраны первые шаги, работа с референсами и открытые примеры.",
-    "overview": "В подборке есть первая генерация, режиссура звука, дубляж и привязка событий ко времени.",
-    "fields": "В каждом примере указаны источник, автор, практический приём, тип материала и дата.",
-    "note": "Материалы включают интеграции с описанием запуска и готовые образцы для прослушивания.",
+    "intro": "Подготовьте первую задачу с документацией EvoLink и MCP. Примеры показывают, как превратить реплику в звуковой сценарий и когда выбрать дубляж или разделение дорожек.",
+    "overview": "Seed Audio 1.5 собирает реплики, фон, звуковые эффекты и музыку в одной сцене. Выберите режим по исходным материалам и нужному результату.",
     "corrections": "Сообщить о битых ссылках, ошибках в авторстве или вопросах прав можно через",
     "cases": {
       "1": [
@@ -735,11 +1228,57 @@
         "Popcraft показывает ролик с подписями звуковых слоёв и рекламу, где голоса и эффекты распределены по времени."
       ]
     },
-    "reader_use": "Создайте первый клип, сравните примеры и выберите способ работы с исходным материалом.",
     "navigation_purposes": {
-      "quick": "Настроить первую генерацию и попробовать стартовый запрос.",
-      "related": "Открыть репозиторий узлов BytePlus и документацию.",
+      "quick": "Проверьте короткий промпт по руководству EvoLink.",
+      "related": "Посмотрите репозиторий EvoLink MCP.",
       "ack": "Проверить авторство и сообщить об ошибках."
-    }
+    },
+    "workflows": [
+      [
+        "Из текста в звук сцены",
+        "Точный текст реплик и, при необходимости, одно изображение или разрешённые образцы голоса",
+        "Сведённый звук сцены"
+      ],
+      [
+        "Из видео в звук",
+        "Видео и сценарий для новых реплик и эффектов",
+        "Синхронизированная дорожка, по запросу видео и субтитры"
+      ],
+      [
+        "Дубляж видео",
+        "Видео с китайской или английской речью и язык перевода. Формулировки можно задать глоссарием или утверждённым SRT перевода",
+        "Видео с дубляжом и, по запросу, субтитрами"
+      ],
+      [
+        "Разделение аудио",
+        "Готовый микс и описание нужных дорожек",
+        "Отдельные дорожки диалога, эффектов и музыки"
+      ]
+    ],
+    "quick_start": "Начните с примера ниже. Пусть подключённый через EvoLink MCP агент проверит доступ и оценку затрат до утверждения задачи. После отправки попросите его отследить обработку и вернуть результат.",
+    "prompt_intro": "Выберите нужную степень детализации. Действие всех трёх примеров происходит в одной студии звукозаписи.",
+    "prompt_levels": [
+      [
+        "1. Краткое описание",
+        "Для одного голоса укажите говорящего, точную фразу и главные требования к звуку."
+      ],
+      [
+        "2. Звуковой сценарий",
+        "Определите порядок реплик, тембр, темп и звуки на заднем плане."
+      ],
+      [
+        "3. Сценарий с таймкодами",
+        "Задайте выходы звука и затухания интервалами [начало:конец] и сверьте их с кадрами."
+      ]
+    ],
+    "prompt_tips": [
+      "Голос и подача. Опишите язык, воспринимаемый возраст, тембр, эмоцию и темп. Закрепите образцы голоса за ролями.",
+      "Реплики и голосовые реакции. Берите в кавычки только слова для озвучки. Дыхание, смех и паузы указывайте отдельно.",
+      "Фон и эффекты. Опишите место, источник, расстояние, громкость и изменения звука.",
+      "Музыка. Укажите инструмент, настроение и плавные переходы. Оставьте музыку тише диалога.",
+      "Разделение. Задайте число дорожек и перечислите, что должно остаться в каждой."
+    ],
+    "fields": "В каждом примере указаны источник, автор, практический приём, тип материала и дата.",
+    "note": "Материалы включают интеграции с описанием запуска и готовые образцы для прослушивания."
   }
 }

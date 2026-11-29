@@ -12,40 +12,91 @@
 
 > **Seed Audio 1.5 の使い方**
 >
-> 1. ComfyUI に BytePlus ModelArk ノードパックをインストールまたは更新し、ガイドに従って ModelArk アカウントのリージョンをシンガポールに設定します。
-> 2. **BytePlus Seed Audio 1.5** を追加し、**text to audio** を選んで短いセリフを入力します。声と話し方を指定し、必要なら環境音、効果音、音楽を加えます。
-> 3. **audio** を **Preview Audio** または **Save Audio** に接続して実行し、入力を増やす前に出力を試聴します。
+> 1. EvoLink のドキュメントを読み、手元の素材に合うワークフローを選びます。
+> 2. EvoLink MCP をエージェントに接続します。Seed Audio 1.5 を検索し、利用権限、必須の入力、見積もりを確認するよう依頼します。
+> 3. 短いセリフやクリップから始めます。映像に合わせるときは、音が鳴る時刻を指定します。
+>
+> [EvoLink のドキュメントを開く](https://evolink.ai/docs/en/api-manual/audio-series/seed-audio-1.5/seed-audio-1.5?utm_source=github&utm_medium=readme&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=first_use_docs) · [EvoLink MCP を接続する](https://evolink.ai/mcp?utm_source=github&utm_medium=readme&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=first_use_mcp)
 
 ## 🍌 はじめに
 
-Seed Audio 1.5 では、セリフ、環境音、効果音、音楽をシーン単位で指定できます。初回の生成、参照素材、吹き替え、公開事例をまとめています。
+EvoLink のドキュメントと MCP から最初のタスクを準備します。一言のセリフから音声台本を書く方法と、吹き替えや音声分離に切り替える目安を紹介します。
 
 ## 📊 概要
 
-- **3 件の Seed Audio 1.5 事例**
-- 初回の生成、音響演出、吹き替え、タイムコード指定を扱います。
-- 各ケースに出典、作者、試し方、根拠の種類と日付を記載しています。
-- 最初の音声生成や作例の試聴に使い、素材に合うワークフローを選びます。
+Seed Audio 1.5 ではセリフ、環境音、効果音、音楽を一つのシーンにまとめられます。手元の素材と必要な出力に合わせてモードを選びます。
+
+| ワークフロー | 入力 | 出力 |
+|---|---|---|
+| [テキストからシーン音声を生成](https://evolink.ai/docs/en/api-manual/audio-series/seed-audio-1.5/seed-audio-1.5?utm_source=github&utm_medium=readme&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=overview_scene) | 正確なセリフを含む台本。必要に応じて画像 1 枚か、使用許諾のある声の参照素材 | シーンの音声ミックス |
+| [動画から音声を生成](https://evolink.ai/docs/en/api-manual/audio-series/seed-audio-1.5/seed-audio-1.5-video-to-audio?utm_source=github&utm_medium=readme&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=overview_video_to_audio) | 動画と新しいセリフや効果音の台本 | 映像に同期した音声。動画と字幕の出力は任意 |
+| [動画の吹き替え](https://evolink.ai/docs/en/api-manual/audio-series/seed-audio-1.5/seed-audio-1.5-video-dubbing?utm_source=github&utm_medium=readme&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=overview_video_dubbing) | 中国語または英語のセリフがある動画と翻訳先言語。用語集または承認済みの翻訳先 SRT で文言を指定 | 吹き替え動画。字幕は任意 |
+| [音声の分離](https://evolink.ai/docs/en/api-manual/audio-series/seed-audio-1.5/seed-audio-1.5-audio-separation?utm_source=github&utm_medium=readme&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=overview_separation) | ミックス音声と抽出したいトラックの説明 | セリフ、効果音、音楽の個別トラック |
+
+**3 件の Seed Audio 1.5 事例.** 各ケースに出典、作者、試し方、根拠の種類と日付を記載しています。
 
 > [!NOTE]
 > 実行手順が公開された連携事例と、音を確認できる作例を掲載しています。
 
-[EvoLink の Seed Audio 1.5 概要を見る](https://evolink.ai/seed-audio-1-5?utm_source=github&utm_medium=readme&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=landing_overview)
+[プロンプトの書き方](#how-to-write-prompts) · [EvoLink の Seed Audio 1.5 概要を見る](https://evolink.ai/seed-audio-1-5?utm_source=github&utm_medium=readme&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=landing_overview)
 
 <a id="quick-start"></a>
 ## ⚡ クイックスタート
 
-[BytePlus のノードガイドを開く](https://byteplus-sa.github.io/ComfyUI-BytePlus-ModelArk/nodes/seed-audio-1-5/) · [Seed Audio 1.0 の全21事例を見る](docs/seed-audio-1.0/README_ja.md)
+下の例文から始められます。EvoLink MCP で接続したエージェントに利用権限と見積もりを確認させ、承認してから実行します。送信後は処理を追跡して結果を返すよう依頼できます。
+
+[EvoLink の初回チュートリアルを読む](https://evolink.ai/blog/how-to-use-seed-audio-1-5?utm_source=github&utm_medium=quickstart&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=first_task_guide) · [Seed Audio 1.0 の全21事例を見る](docs/seed-audio-1.0/README_ja.md)
 
 **最初に試すプロンプト:**
 
 ```
-A warm English voice says: "Welcome to creative sound." Speak naturally and clearly, with no background music.
+A warm English-speaking narrator says: "The rain has finally stopped." Read only that line, slowly and clearly, with no music.
 ```
 
-- 使用許可のある参照音声を添付して `@audio1`、`@audio2` のように指定します。画像を参照する場合は、人物画像を1枚添付して話し方を指定します。
-- 既存の映像に音を付けるには **video to audio**、別の言語へ吹き替えるには **video translation** を使います。ミックス済みの音声を分けるには **stem separation** を選びます。
-- 吹き替えでは対象言語を選び、必要に応じて字幕を指定します。ステム分離ではミックス済み音声を入力し、抽出するトラックを指定します。
+<a id="how-to-write-prompts"></a>
+## ✍️ プロンプトの書き方
+
+必要な制御の細かさで書き方を選びます。三つの例は同じ録音スタジオを題材にしています。
+
+**1. 短い描写**
+
+一人の声なら、話者、発話内容、必要な音を指定します。
+
+```
+A calm English-speaking host says: "The studio is ready." Speak at a relaxed pace over quiet room tone. No music.
+```
+
+**2. 音声台本**
+
+会話の順序、声質、話す速さ、背後に残す音を決めます。
+
+```
+Setting: a quiet recording studio.
+Host, low and steady: "The studio is ready."
+Guest, brighter and slightly quicker: "Let’s do one more take."
+A chair scrapes between the lines. Keep the dialogue clear over the room tone.
+```
+
+**3. タイムコード付き台本**
+
+音やフェードを [開始:終了] で指定し、映像と合わせて確認します。
+
+```
+[0.0:5.0] Quiet indoor room tone.
+[0.3:0.7] A short latch click near the listener.
+[1.0:2.8] A calm host says in English: "The studio is ready."
+[2.0:5.0] Soft piano enters below the voice and fades out at the end. Read only the quoted dialogue.
+```
+
+**指定する要素**
+
+- 声と話し方。言語、年齢感、声質、感情、話す速さを指定し、参照音声を役に割り当てます。
+- セリフと発声。読み上げる言葉だけを引用符で囲み、呼吸、笑い、間は別に指示します。
+- 環境音と効果音。場所、音源、距離、強弱、変化のきっかけを書きます。
+- 音楽。楽器と雰囲気、入りと終わりを指定し、音量はセリフより下げます。
+- 音声分離。必要なトラック数と、各トラックに含める音を指定します。
+
+[音声分離のプロンプトガイドを読む](https://evolink.ai/blog/seed-audio-1-5-audio-separation-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=prompt_separation_guide)
 
 ## 📑 目次
 
@@ -54,32 +105,32 @@ A warm English voice says: "Welcome to creative sound." Speak naturally and clea
 | [ComfyUI で最初の音声を生成する](#case-22) | シーン音声のワークフロー | ノードを試聴用の出力に接続し、まず一言のセリフを生成します。 | Integration |
 | [Pippit で海岸の音を演出する](#case-23) | シーン音声のワークフロー | 一つの指示で波、風、音楽の優先順位を決めます。 | Demo |
 | [吹き替えとタイムコード付き広告を試聴する](#case-24) | シーン音声のワークフロー | セリフ、効果音、音楽がどのタイミングで入るかを聞き比べます。 | Demo |
-| [6 人の音声で Seedance 動画を誘導](#case-1) | Seed Audio 1.0 のアーカイブ | マルチスピーカーの対話と背景効果が後のビデオ生成をガイドする、オーディオファーストのビデオワークフローを構築します。 | Tutorial |
-| [マルチクリップ物語動画の音声設計](#case-2) | Seed Audio 1.0 のアーカイブ | Seed-Audio 1.0 がマルチクリップ ビデオ ストーリーのタイミングと一貫性の問題を軽減できるかどうかをテストします。 | Evaluation |
-| [音声先行の Seedance 参照ワークフロー](#case-3) | Seed Audio 1.0 のアーカイブ | 音声の生成、キービジュアルの作成、両方を Seedance リファレンスとして使用するという 3 ステップのワークフローを構築します。 | Tutorial |
-| [環境音付き 2 分間ダイアログ](#case-4) | Seed Audio 1.0 のアーカイブ | 複数の音声、アンビエンス、BGM を備えたコンパクトなオーディオ ドラマ シーン用の Seed-Audio 1.0 を評価します。 | Tutorial |
-| [博物館ガイド風の場面対話](#case-5) | Seed Audio 1.0 のアーカイブ | Seed-Audio が対話、伝達、および明確なキャラクターの声を生成するシーンレベルの言語推論をテストします。 | Demo |
-| [参照音声 MC ワークフロー](#case-6) | Seed Audio 1.0 のアーカイブ | ダウンストリームビデオ生成前に、反復的な MC またはシリーズのナレーションのリファレンス音声ワークフローを評価します。 | Tutorial |
-| [Claude MCP のボイスオーバーと多言語吹き替え統合](#case-7) | Seed Audio 1.0 のアーカイブ | ナレーション、音声クローン、およびダビングのためのアシスタントネイティブのクリエイティブワークスペースの一部として Seed-Audio 1.0 を評価します。 | Integration |
-| [参照音声品質と高音ボイスの制約](#case-8) | Seed Audio 1.0 のアーカイブ | 日本語の音声、感情の追従性、基準音声の精度、高音の合成音のリスクを評価します。 | Evaluation |
-| [SNS ストーリー朗読エンジン](#case-9) | Seed Audio 1.0 のアーカイブ | テキスト投稿がオーディオファーストのエンターテイメントになるソーシャルストーリーのナレーション形式をテストします。 | Demo |
-| [画像参照によるキャラクター音声探索](#case-10) | Seed Audio 1.0 のアーカイブ | 最終的なボイスロック制作ではなく、初期のキャラクターボイスキャストとして参照イメージオーディオを評価します。 | Evaluation |
-| [声の演技とフォーリーの低コスト検証](#case-11) | Seed Audio 1.0 のアーカイブ | ビデオ生成に取り組む前に、音声演技とフォーリー用の低コストの反復レイヤーとして Seed-Audio 1.0 を評価します。 | Evaluation |
-| [Claude で音楽と効果音を Premiere に組み込む](#case-12) | Seed Audio 1.0 のアーカイブ | 音楽、効果音、音声を別々に生成し、Claude に Premiere 上で組み立てさせながら、タイミングとフェードを手動で調整できる状態を保ちます。 | Tutorial |
-| [参照音声による格闘実況タイミング検証](#case-13) | Seed Audio 1.0 のアーカイブ | 完成した Seedance 編集を Seed Audio の参照入力にし、映像アクションから時間指定の実況文を作り、タイミング一致を主な評価リスクとして扱います。 | Evaluation |
-| [クローン音声で動かすモーショングラフィックス技能フロー](#case-14) | Seed Audio 1.0 のアーカイブ | Seed Audio で自分の声をクローン化し、そのナレーションを時間軸の骨格として、テキスト、図形アニメーション、BGM、字幕を含むモーショングラフィックス動画を組み立てます。 | Tutorial |
-| [エージェントが前向き版へ書き換える音声テスト](#case-15) | Seed Audio 1.0 のアーカイブ | 既存の動画を agent に渡し、新しいトーン向けに script を書き換えさせてから、Seed Audio で合う voiceover を生成し、映像を組み直します。 | Evaluation |
-| [1枚写真の Scenario MCP 冒険トレーラー](#case-16) | Seed Audio 1.0 のアーカイブ | 1枚の人物写真と1本の総合指示だけで、Codex/GPT の MCP 連携に複数の Seedance 映像、Seed Audio のナレーション、音楽、仕上げ処理まで一括で進めさせます。 | Integration |
-| [ビート同期の予告編サウンド設計](#case-17) | Seed Audio 1.0 のアーカイブ | 先に登場人物と静止画を固め、その後で予告編のカットを音楽の時間軸に合わせ、正確な入りが必要なナレーションや強調効果音だけに Seed Audio を使います。 | Tutorial |
-| [Seed Audio を使う2枚画像アニメ短編](#case-18) | Seed Audio 1.0 のアーカイブ | 1〜2 枚の参照画像を見た目の固定軸にし、Seed Audio に音楽を任せ、Seedance で短編を完成したアニメ映像へ広げます。 | Demo |
-| [同一映像で音声だけ差し替える TTS 品質比較](#case-19) | Seed Audio 1.0 のアーカイブ | 本番の TTS スタックを決める前に、完成クリップの映像を固定したまま音声だけ差し替え、Seed Audio と他の TTS の感情表現、訛り、元音声の残り方を比べます。 | Evaluation |
-| [サウンドステージ音声先行の演技リファレンス](#case-20) | Seed Audio 1.0 のアーカイブ | 部屋の音、環境音、キャラクターの振る舞い、台詞を Seed Audio 上で一つのシーンとしてまとめて作り、その完成音声をキャラクター画像と一緒に動画モデルの演技リファレンスとして再利用します。 | Tutorial |
-| [アラビア語対話サポートの制限テスト](#case-21) | Seed Audio 1.0 のアーカイブ | 非対応言語パイプラインで Seed Audio を前提にする前に、短いアラビア語の台詞や voiceover テストを走らせてください。現行版は対応言語では使えても、非対応言語では破綻する可能性があります。 | Limit |
+| [6 人の音声で Seedance 動画を誘導](#case-1) | Seed Audio 1.0 の事例 | マルチスピーカーの対話と背景効果が後のビデオ生成をガイドする、オーディオファーストのビデオワークフローを構築します。 | Tutorial |
+| [マルチクリップ物語動画の音声設計](#case-2) | Seed Audio 1.0 の事例 | Seed-Audio 1.0 がマルチクリップ ビデオ ストーリーのタイミングと一貫性の問題を軽減できるかどうかをテストします。 | Evaluation |
+| [音声先行の Seedance 参照ワークフロー](#case-3) | Seed Audio 1.0 の事例 | 音声の生成、キービジュアルの作成、両方を Seedance リファレンスとして使用するという 3 ステップのワークフローを構築します。 | Tutorial |
+| [環境音付き 2 分間ダイアログ](#case-4) | Seed Audio 1.0 の事例 | 複数の音声、アンビエンス、BGM を備えたコンパクトなオーディオ ドラマ シーン用の Seed-Audio 1.0 を評価します。 | Tutorial |
+| [博物館ガイド風の場面対話](#case-5) | Seed Audio 1.0 の事例 | Seed-Audio が対話、伝達、および明確なキャラクターの声を生成するシーンレベルの言語推論をテストします。 | Demo |
+| [参照音声 MC ワークフロー](#case-6) | Seed Audio 1.0 の事例 | ダウンストリームビデオ生成前に、反復的な MC またはシリーズのナレーションのリファレンス音声ワークフローを評価します。 | Tutorial |
+| [Claude MCP のボイスオーバーと多言語吹き替え統合](#case-7) | Seed Audio 1.0 の事例 | ナレーション、音声クローン、およびダビングのためのアシスタントネイティブのクリエイティブワークスペースの一部として Seed-Audio 1.0 を評価します。 | Integration |
+| [参照音声品質と高音ボイスの制約](#case-8) | Seed Audio 1.0 の事例 | 日本語の音声、感情の追従性、基準音声の精度、高音の合成音のリスクを評価します。 | Evaluation |
+| [SNS ストーリー朗読エンジン](#case-9) | Seed Audio 1.0 の事例 | テキスト投稿がオーディオファーストのエンターテイメントになるソーシャルストーリーのナレーション形式をテストします。 | Demo |
+| [画像参照によるキャラクター音声探索](#case-10) | Seed Audio 1.0 の事例 | 最終的なボイスロック制作ではなく、初期のキャラクターボイスキャストとして参照イメージオーディオを評価します。 | Evaluation |
+| [声の演技とフォーリーの低コスト検証](#case-11) | Seed Audio 1.0 の事例 | ビデオ生成に取り組む前に、音声演技とフォーリー用の低コストの反復レイヤーとして Seed-Audio 1.0 を評価します。 | Evaluation |
+| [Claude で音楽と効果音を Premiere に組み込む](#case-12) | Seed Audio 1.0 の事例 | 音楽、効果音、音声を別々に生成し、Claude に Premiere 上で組み立てさせながら、タイミングとフェードを手動で調整できる状態を保ちます。 | Tutorial |
+| [参照音声による格闘実況タイミング検証](#case-13) | Seed Audio 1.0 の事例 | 完成した Seedance 編集を Seed Audio の参照入力にし、映像アクションから時間指定の実況文を作り、タイミング一致を主な評価リスクとして扱います。 | Evaluation |
+| [クローン音声で動かすモーショングラフィックス技能フロー](#case-14) | Seed Audio 1.0 の事例 | Seed Audio で自分の声をクローン化し、そのナレーションを時間軸の骨格として、テキスト、図形アニメーション、BGM、字幕を含むモーショングラフィックス動画を組み立てます。 | Tutorial |
+| [エージェントが前向き版へ書き換える音声テスト](#case-15) | Seed Audio 1.0 の事例 | 既存の動画を agent に渡し、新しいトーン向けに script を書き換えさせてから、Seed Audio で合う voiceover を生成し、映像を組み直します。 | Evaluation |
+| [1枚写真の Scenario MCP 冒険トレーラー](#case-16) | Seed Audio 1.0 の事例 | 1枚の人物写真と1本の総合指示だけで、Codex/GPT の MCP 連携に複数の Seedance 映像、Seed Audio のナレーション、音楽、仕上げ処理まで一括で進めさせます。 | Integration |
+| [ビート同期の予告編サウンド設計](#case-17) | Seed Audio 1.0 の事例 | 先に登場人物と静止画を固め、その後で予告編のカットを音楽の時間軸に合わせ、正確な入りが必要なナレーションや強調効果音だけに Seed Audio を使います。 | Tutorial |
+| [Seed Audio を使う2枚画像アニメ短編](#case-18) | Seed Audio 1.0 の事例 | 1〜2 枚の参照画像を見た目の固定軸にし、Seed Audio に音楽を任せ、Seedance で短編を完成したアニメ映像へ広げます。 | Demo |
+| [同一映像で音声だけ差し替える TTS 品質比較](#case-19) | Seed Audio 1.0 の事例 | 本番の TTS スタックを決める前に、完成クリップの映像を固定したまま音声だけ差し替え、Seed Audio と他の TTS の感情表現、訛り、元音声の残り方を比べます。 | Evaluation |
+| [サウンドステージ音声先行の演技リファレンス](#case-20) | Seed Audio 1.0 の事例 | 部屋の音、環境音、キャラクターの振る舞い、台詞を Seed Audio 上で一つのシーンとしてまとめて作り、その完成音声をキャラクター画像と一緒に動画モデルの演技リファレンスとして再利用します。 | Tutorial |
+| [アラビア語対話サポートの制限テスト](#case-21) | Seed Audio 1.0 の事例 | 非対応言語パイプラインで Seed Audio を前提にする前に、短いアラビア語の台詞や voiceover テストを走らせてください。現行版は対応言語では使えても、非対応言語では破綻する可能性があります。 | Limit |
 
 | セクション | 目的 |
 |---|---|
-| [クイックスタート](#quick-start) | 初回生成を設定し、開始用のプロンプトを試します。 |
-| [関連リポジトリ](#related-repositories) | BytePlus のノードリポジトリと説明を開きます。 |
+| [クイックスタート](#quick-start) | EvoLink のチュートリアルで短いプロンプトを試します。 |
+| [関連リポジトリ](#related-repositories) | EvoLink MCP のリポジトリを確認します。 |
 | [謝辞](#acknowledge) | クレジットを確認し、訂正を依頼します。 |
 
 ## 🔊 シーン音声のワークフロー
@@ -134,7 +185,7 @@ Popcraft は、音の層を画面に示す吹き替えと、複数の声や効�
 ---
 
 
-## 🗂 Seed Audio 1.0 のアーカイブ
+## 🗂 Seed Audio 1.0 の事例
 <a id="seed-audio-1-0"></a>
 
 [Seed Audio 1.0 の全21事例を見る](docs/seed-audio-1.0/README_ja.md)
@@ -373,7 +424,7 @@ Popcraft は、音の層を画面に示す吹き替えと、複数の声や効�
 <a id="related-repositories"></a>
 ## 関連リポジトリ
 
-[ComfyUI BytePlus ModelArk](https://github.com/byteplus-sa/ComfyUI-BytePlus-ModelArk)
+[EvoLink MCP Plugin](https://github.com/Evolink-AI/mcp-plugin)
 
 <a id="acknowledge"></a>
 ## 🙏 謝辞

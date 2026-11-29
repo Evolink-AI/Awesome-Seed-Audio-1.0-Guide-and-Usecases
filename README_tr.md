@@ -12,40 +12,91 @@
 
 > **Seed Audio 1.5 nasıl kullanılır**
 >
-> 1. ComfyUI içinde BytePlus ModelArk düğüm paketini kurun veya güncelleyin. Kılavuzu izleyerek ModelArk hesabınızı Singapur bölgesi için yapılandırın.
-> 2. **BytePlus Seed Audio 1.5** düğümünü ekleyin, **text to audio** seçin ve kısa bir replik yazın. Sesi ve söyleyişi tarif edin. Gerektiğinde ortam sesi, efekt veya müzik ekleyin.
-> 3. **audio** çıkışını **Preview Audio** ya da **Save Audio** düğümüne bağlayıp çalıştırın. Başka girdiler eklemeden önce sonucu dinleyin.
+> 1. EvoLink belgelerinden elindeki malzemeye uygun iş akışını seç.
+> 2. EvoLink MCP’yi aracına bağla. Seed Audio 1.5’i bulup erişimi, zorunlu girdileri ve tahmini maliyeti kontrol etmesini iste.
+> 3. Kısa bir replik veya kliple başla. Görüntüye uyması gereken seslerin zamanını belirt.
+>
+> [EvoLink belgelerini aç](https://evolink.ai/docs/en/api-manual/audio-series/seed-audio-1.5/seed-audio-1.5?utm_source=github&utm_medium=readme&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=first_use_docs) · [EvoLink MCP’yi bağla](https://evolink.ai/mcp?utm_source=github&utm_medium=readme&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=first_use_mcp)
 
 ## 🍌 Giriş
 
-Seed Audio 1.5 ile diyalog, ortam sesi, efekt ve müzik tek sahnede yönetilebilir. Kılavuz ilk çalıştırmayı, referansları ve açık örnekleri toplar.
+EvoLink belgeleri ve MCP ile ilk görevini hazırla. Örnekler bir repliğin nasıl ses senaryosuna dönüşeceğini ve dublaj ya da kanal ayırmanın ne zaman seçileceğini gösterir.
 
 ## 📊 Genel bakış
 
-- **3 seçilmiş Seed Audio 1.5 vakası**
-- İlk ses üretimi, sahne tasarımı, dublaj ve zamanlama örneklerini kapsar.
-- Her vaka kaynak, yapımcı, uygulanabilir öneri, kanıt türü ve tarih içerir.
-- İlk klibi üretmek, örnekleri dinlemek ve malzemenize uygun bir iş akışı seçmek için kılavuzu kullanın.
+Seed Audio 1.5 diyalog, ortam sesi, efekt ve müziği tek sahnede birleştirir. Girdine ve istediğin çıktıya göre modeli kullanma biçimini seç.
+
+| İş akışı | Girdi | Çıktı |
+|---|---|---|
+| [Metinden sahne sesi](https://evolink.ai/docs/en/api-manual/audio-series/seed-audio-1.5/seed-audio-1.5?utm_source=github&utm_medium=readme&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=overview_scene) | Repliklerin tam metni, isteğe bağlı tek görsel veya izinli ses kayıtları | Sahnenin ses miksajı |
+| [Videoya ses ekleme](https://evolink.ai/docs/en/api-manual/audio-series/seed-audio-1.5/seed-audio-1.5-video-to-audio?utm_source=github&utm_medium=readme&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=overview_video_to_audio) | Video ve yeni repliklerle efektleri belirten senaryo | Görüntüye uyumlu ses, isteğe bağlı video ve altyazı |
+| [Video dublajı](https://evolink.ai/docs/en/api-manual/audio-series/seed-audio-1.5/seed-audio-1.5-video-dubbing?utm_source=github&utm_medium=readme&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=overview_video_dubbing) | Çince veya İngilizce diyaloglu video ve hedef dil. Sözcükleri sözlükle veya onaylı hedef dil SRT dosyasıyla belirle | Dublajlı video, isteğe bağlı altyazı |
+| [Ses kanallarını ayırma](https://evolink.ai/docs/en/api-manual/audio-series/seed-audio-1.5/seed-audio-1.5-audio-separation?utm_source=github&utm_medium=readme&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=overview_separation) | Bir miksaj ve istenen kanalların açıklaması | Ayrı diyalog, efekt ve müzik kanalları |
+
+**3 seçilmiş Seed Audio 1.5 vakası.** Her vaka kaynak, yapımcı, uygulanabilir öneri, kanıt türü ve tarih içerir.
 
 > [!NOTE]
 > Belgelenmiş entegrasyonlar ve önceden kaydedilmiş dinleme örnekleri ayrı kanıt türleridir.
 
-[EvoLink'te Seed Audio 1.5 tanıtımını aç](https://evolink.ai/seed-audio-1-5?utm_source=github&utm_medium=readme&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=landing_overview)
+[İstem yazma rehberi](#how-to-write-prompts) · [EvoLink'te Seed Audio 1.5 tanıtımını aç](https://evolink.ai/seed-audio-1-5?utm_source=github&utm_medium=readme&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=landing_overview)
 
 <a id="quick-start"></a>
 ## ⚡ Hızlı başlangıç
 
-[BytePlus düğüm kılavuzunu aç](https://byteplus-sa.github.io/ComfyUI-BytePlus-ModelArk/nodes/seed-audio-1-5/) · [Seed Audio 1.0 için 21 vakanın tümünü gör](docs/seed-audio-1.0/README_tr.md)
+Aşağıdaki örnekle başla. EvoLink MCP bağlı aracına, görevi onaylamadan önce erişimi ve maliyeti kontrol ettir. Görev gönderildikten sonra sonucu takip edip getirmesini iste.
+
+[EvoLink ilk görev kılavuzunu oku](https://evolink.ai/blog/how-to-use-seed-audio-1-5?utm_source=github&utm_medium=quickstart&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=first_task_guide) · [Seed Audio 1.0 için 21 vakanın tümünü gör](docs/seed-audio-1.0/README_tr.md)
 
 **Başlangıç için bu istemi kopyalayın:**
 
 ```
-A warm English voice says: "Welcome to creative sound." Speak naturally and clearly, with no background music.
+A warm English-speaking narrator says: "The rain has finally stopped." Read only that line, slowly and clearly, with no music.
 ```
 
-- İzinli ses kayıtlarını ekleyip `@audio1`, `@audio2` gibi yuvaları belirtin. Görsel referans için bir karakter resmi ekleyip nasıl konuşacağını anlatın.
-- Mevcut videoya yeni ses üretmek için **video to audio**, başka dile dublaj için **video translation** kullanın. Karışımdaki kanalları ayırmak için **stem separation** seçin.
-- Dublajda hedef dili seçin, gerekirse altyazı isteyin. Kanal ayırmada karışımı verip çıkarılacak kanalları yazın.
+<a id="how-to-write-prompts"></a>
+## ✍️ İstem yazma rehberi
+
+Gereken kontrol düzeyini seç. Üç örnek de aynı kayıt stüdyosunda geçiyor.
+
+**1. Kısa betimleme**
+
+Tek konuşmacı için kimin ne söyleyeceğini ve temel ses koşullarını yaz.
+
+```
+A calm English-speaking host says: "The studio is ready." Speak at a relaxed pace over quiet room tone. No music.
+```
+
+**2. Ses senaryosu**
+
+Konuşma sırasını, ses tonunu, hızı ve arka planda kalacak sesleri belirt.
+
+```
+Setting: a quiet recording studio.
+Host, low and steady: "The studio is ready."
+Guest, brighter and slightly quicker: "Let’s do one more take."
+A chair scrapes between the lines. Keep the dialogue clear over the room tone.
+```
+
+**3. Zaman kodlu ses senaryosu**
+
+Ses girişlerini ve geçişleri [başlangıç:bitiş] aralığıyla işaretle. Görüntüyle eşleşmesini kontrol et.
+
+```
+[0.0:5.0] Quiet indoor room tone.
+[0.3:0.7] A short latch click near the listener.
+[1.0:2.8] A calm host says in English: "The studio is ready."
+[2.0:5.0] Soft piano enters below the voice and fades out at the end. Read only the quoted dialogue.
+```
+
+**Belirtilecek ses özellikleri**
+
+- Ses ve söyleyiş. Dili, algılanan yaşı, tınıyı, duyguyu ve hızı belirt. Referansları rollere ata.
+- Replik ve konuşma dışı sesler. Yalnızca okunacak metni tırnak içine al. Nefes, gülüş ve duraklamayı ayrıca yaz.
+- Ortam ve efektler. Mekânı, kaynağı, mesafeyi, şiddeti ve değişimi tarif et.
+- Arka plan müziği. Çalgıyı, duyguyu ve geçişleri belirt, müziği konuşmadan daha düşük tut.
+- Kanal ayırma. Kanal sayısını ve her kanalda kalacak sesleri tarif et.
+
+[Kanal ayırma istemi kılavuzunu oku](https://evolink.ai/blog/seed-audio-1-5-audio-separation-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=prompt_separation_guide)
 
 ## 📑 İçindekiler
 
@@ -54,32 +105,32 @@ A warm English voice says: "Welcome to creative sound." Speak naturally and clea
 | [ComfyUI ile ilk ses klibini üretme](#case-22) | Sahne sesi iş akışları | Düğümü ses önizlemesine bağlayıp tek bir replik üretin. | Integration |
 | [Pippit ile kıyı sesi tasarlama](#case-23) | Sahne sesi iş akışları | Dalgalara, rüzgâra ve müziğe aynı talimatta ayrı öncelikler verin. | Demo |
 | [Dublaj ve zamanlanmış reklamı dinleme](#case-24) | Sahne sesi iş akışları | Seslerin, efektlerin ve müziğin hangi anlarda girdiğini karşılaştırın. | Demo |
-| [Seedance videosunu yönlendiren altı konuşmacılı ses](#case-1) | Seed Audio 1.0 arşivi | Çok hoparlörlü diyaloğun ve arka plan efektlerinin daha sonraki video oluşturmaya rehberlik ettiği, öncelikli ses video iş akışı oluşturun. | Tutorial |
-| [Çok klipli hikaye videosu için ses planlama](#case-2) | Seed Audio 1.0 arşivi | Seed-Audio 1.0'un çok klipli video hikayelerinde zamanlama ve tutarlılık sorunlarını azaltıp azaltamayacağını test edin. | Evaluation |
-| [Ses öncelikli Seedance referans iş akışı](#case-3) | Seed Audio 1.0 arşivi | Üç adımlı bir iş akışı yapılandırın: ses oluşturun, önemli bir görsel oluşturun ve ardından her ikisini de Seedance referansları olarak kullanın. | Tutorial |
-| [Ambiyanslı iki dakikalık diyalog](#case-4) | Seed Audio 1.0 arşivi | Çoklu ses, ambiyans ve arka plan müziği içeren kompakt sesli drama sahneleri için Seed-Audio 1.0'u değerlendirin. | Tutorial |
-| [Müze rehberi sahne diyaloğu](#case-5) | Seed Audio 1.0 arşivi | Seed-Audio'nun diyalog, sunum ve farklı karakter sesleri ürettiği sahne düzeyinde dil muhakemesini test edin. | Demo |
-| [Referans sesli MC iş akışı](#case-6) | Seed Audio 1.0 arşivi | Aşağı yönde video oluşturmadan önce yinelenen MC veya seri anlatım için referans ses iş akışlarını değerlendirin. | Tutorial |
-| [Claude MCP seslendirme ve dublaj entegrasyonu](#case-7) | Seed Audio 1.0 arşivi | Seed-Audio 1.0'u seslendirme, ses klonlama ve dublaj için asistan-yerel yaratıcı çalışma alanının parçası olarak değerlendirin. | Integration |
-| [Referans ses kalitesi ve tiz ses sınırı](#case-8) | Seed Audio 1.0 arşivi | Japonca konuşmayı, duygu takibini, referans ses hassasiyetini ve yüksek perdeli sentetik ses riskini değerlendirin. | Evaluation |
-| [Sosyal hikaye anlatım motoru](#case-9) | Seed Audio 1.0 arşivi | Metin gönderilerinin önce ses eğlencesine dönüştüğü sosyal hikaye anlatım formatlarını test edin. | Demo |
-| [Görüntü kılavuzlu karakter sesi seçimi](#case-10) | Seed Audio 1.0 arşivi | Referans görüntü sesini, son ses kilidi üretimi olarak değil, erken karakter seslendirmesi olarak değerlendirin. | Evaluation |
-| [Ses oyunculuğu ve foley için düşük maliyetli test](#case-11) | Seed Audio 1.0 arşivi | Seed-Audio 1.0'u video oluşturmaya başlamadan önce seslendirme ve foley için düşük maliyetli bir yineleme katmanı olarak değerlendirin. | Evaluation |
-| [Claude ile Premiere'de müzik ve efekt montajı](#case-12) | Seed Audio 1.0 arşivi | Müzik, efekt ve sesi ayrı geçişlerde üretin; Claude'un bunları Premiere'de birleştirmesini sağlarken zamanlama ve fade ayarlarını elle kontrol edin. | Tutorial |
-| [Referans sesle dövüş anlatımı zamanlama testi](#case-13) | Seed Audio 1.0 arşivi | Tamamlanmış bir Seedance kurgusunu Seed Audio referansı olarak kullanın, aksiyondan zaman kodlu dövüş anlatımı üretin ve zaman eşleşmesini ana değerlendirme riski olarak görün. | Evaluation |
-| [Klon anlatımlı motion graphics beceri iş akışı](#case-14) | Seed Audio 1.0 arşivi | Seed Audio ile kendi sesinizi klonlayın ve bu anlatımı metin, şekil animasyonu, BGM ve altyazı içeren motion graphics videolar için zamanlama omurgası olarak kullanın. | Tutorial |
-| [Ajanın pozitif sürüme yeniden yazdığı video seslendirme testi](#case-15) | Seed Audio 1.0 arşivi | Mevcut bir videoyu bir ajana verin, yeni tona göre senaryoyu yeniden yazdırın ve görselleri yeniden kurmadan önce Seed Audio ile buna uygun yeni bir seslendirme üretin. | Evaluation |
-| [Tek fotoğraflı Scenario MCP macera fragmanı](#case-16) | Seed Audio 1.0 arşivi | tek bir portre ve tek bir orkestrasyon promptu kullanarak Codex/GPT MCP iş akışının tek çalışmada çok sahneli Seedance görüntüleri, Seed Audio anlatımı, müzik ve final paketlemesini üretmesini sağlayın. | Integration |
-| [Beat senkronlu fragman ses tasarımı](#case-17) | Seed Audio 1.0 arşivi | önce karakterleri ve still görüntüleri kilitleyin, sonra fragman kesmelerini müzik zaman damgalarına hizalayın ve Seed Audio'yu yalnızca anlatımın veya vurgu ses tasarımının tam yere düşmesi gereken anlarda kullanın. | Tutorial |
-| [İki görselli animasyon kısa filmi ve Seed Audio](#case-18) | Seed Audio 1.0 arşivi | bir veya iki referans görseli görsel kilit olarak kullanın, skoru Seed Audio'ya bırakın ve Seedance ile kısa filmi tamamlanmış bir animasyon klibine genişletin. | Demo |
-| [Aynı klipte TTS kalite karşılaştırması](#case-19) | Seed Audio 1.0 arşivi | üretim TTS yığınını seçmeden önce bitmiş klibin görüntüsünü sabit tutup yalnızca sesi değiştirerek Seed Audio ile diğer TTS’ler arasında duygu, aksan ve kaynak ses sızıntısını karşılaştırın. | Evaluation |
-| [Soundstage için audio-first performans referansı](#case-20) | Seed Audio 1.0 arşivi | oda tonu, ambiyans, karakter davranışı ve diyaloğu Seed Audio içinde tek bir sahne olarak tarif edin; ardından tamamlanan sesi karakter görselleriyle birlikte sonraki video modeli için performans referansı olarak yeniden kullanın. | Tutorial |
-| [Arapça diyalog desteği sınır testi](#case-21) | Seed Audio 1.0 arşivi | desteklenmeyen dil akışlarında Seed Audio’ya bağlanmadan önce kısa bir Arapça diyalog ya da voiceover testi çalıştırın; çünkü mevcut sürüm desteklenen dillerde işe yarasa bile burada doğrudan başarısız olabilir. | Limit |
+| [Seedance videosunu yönlendiren altı konuşmacılı ses](#case-1) | Seed Audio 1.0 Örnekleri | Çok hoparlörlü diyaloğun ve arka plan efektlerinin daha sonraki video oluşturmaya rehberlik ettiği, öncelikli ses video iş akışı oluşturun. | Tutorial |
+| [Çok klipli hikaye videosu için ses planlama](#case-2) | Seed Audio 1.0 Örnekleri | Seed-Audio 1.0'un çok klipli video hikayelerinde zamanlama ve tutarlılık sorunlarını azaltıp azaltamayacağını test edin. | Evaluation |
+| [Ses öncelikli Seedance referans iş akışı](#case-3) | Seed Audio 1.0 Örnekleri | Üç adımlı bir iş akışı yapılandırın: ses oluşturun, önemli bir görsel oluşturun ve ardından her ikisini de Seedance referansları olarak kullanın. | Tutorial |
+| [Ambiyanslı iki dakikalık diyalog](#case-4) | Seed Audio 1.0 Örnekleri | Çoklu ses, ambiyans ve arka plan müziği içeren kompakt sesli drama sahneleri için Seed-Audio 1.0'u değerlendirin. | Tutorial |
+| [Müze rehberi sahne diyaloğu](#case-5) | Seed Audio 1.0 Örnekleri | Seed-Audio'nun diyalog, sunum ve farklı karakter sesleri ürettiği sahne düzeyinde dil muhakemesini test edin. | Demo |
+| [Referans sesli MC iş akışı](#case-6) | Seed Audio 1.0 Örnekleri | Aşağı yönde video oluşturmadan önce yinelenen MC veya seri anlatım için referans ses iş akışlarını değerlendirin. | Tutorial |
+| [Claude MCP seslendirme ve dublaj entegrasyonu](#case-7) | Seed Audio 1.0 Örnekleri | Seed-Audio 1.0'u seslendirme, ses klonlama ve dublaj için asistan-yerel yaratıcı çalışma alanının parçası olarak değerlendirin. | Integration |
+| [Referans ses kalitesi ve tiz ses sınırı](#case-8) | Seed Audio 1.0 Örnekleri | Japonca konuşmayı, duygu takibini, referans ses hassasiyetini ve yüksek perdeli sentetik ses riskini değerlendirin. | Evaluation |
+| [Sosyal hikaye anlatım motoru](#case-9) | Seed Audio 1.0 Örnekleri | Metin gönderilerinin önce ses eğlencesine dönüştüğü sosyal hikaye anlatım formatlarını test edin. | Demo |
+| [Görüntü kılavuzlu karakter sesi seçimi](#case-10) | Seed Audio 1.0 Örnekleri | Referans görüntü sesini, son ses kilidi üretimi olarak değil, erken karakter seslendirmesi olarak değerlendirin. | Evaluation |
+| [Ses oyunculuğu ve foley için düşük maliyetli test](#case-11) | Seed Audio 1.0 Örnekleri | Seed-Audio 1.0'u video oluşturmaya başlamadan önce seslendirme ve foley için düşük maliyetli bir yineleme katmanı olarak değerlendirin. | Evaluation |
+| [Claude ile Premiere'de müzik ve efekt montajı](#case-12) | Seed Audio 1.0 Örnekleri | Müzik, efekt ve sesi ayrı geçişlerde üretin; Claude'un bunları Premiere'de birleştirmesini sağlarken zamanlama ve fade ayarlarını elle kontrol edin. | Tutorial |
+| [Referans sesle dövüş anlatımı zamanlama testi](#case-13) | Seed Audio 1.0 Örnekleri | Tamamlanmış bir Seedance kurgusunu Seed Audio referansı olarak kullanın, aksiyondan zaman kodlu dövüş anlatımı üretin ve zaman eşleşmesini ana değerlendirme riski olarak görün. | Evaluation |
+| [Klon anlatımlı motion graphics beceri iş akışı](#case-14) | Seed Audio 1.0 Örnekleri | Seed Audio ile kendi sesinizi klonlayın ve bu anlatımı metin, şekil animasyonu, BGM ve altyazı içeren motion graphics videolar için zamanlama omurgası olarak kullanın. | Tutorial |
+| [Ajanın pozitif sürüme yeniden yazdığı video seslendirme testi](#case-15) | Seed Audio 1.0 Örnekleri | Mevcut bir videoyu bir ajana verin, yeni tona göre senaryoyu yeniden yazdırın ve görselleri yeniden kurmadan önce Seed Audio ile buna uygun yeni bir seslendirme üretin. | Evaluation |
+| [Tek fotoğraflı Scenario MCP macera fragmanı](#case-16) | Seed Audio 1.0 Örnekleri | tek bir portre ve tek bir orkestrasyon promptu kullanarak Codex/GPT MCP iş akışının tek çalışmada çok sahneli Seedance görüntüleri, Seed Audio anlatımı, müzik ve final paketlemesini üretmesini sağlayın. | Integration |
+| [Beat senkronlu fragman ses tasarımı](#case-17) | Seed Audio 1.0 Örnekleri | önce karakterleri ve still görüntüleri kilitleyin, sonra fragman kesmelerini müzik zaman damgalarına hizalayın ve Seed Audio'yu yalnızca anlatımın veya vurgu ses tasarımının tam yere düşmesi gereken anlarda kullanın. | Tutorial |
+| [İki görselli animasyon kısa filmi ve Seed Audio](#case-18) | Seed Audio 1.0 Örnekleri | bir veya iki referans görseli görsel kilit olarak kullanın, skoru Seed Audio'ya bırakın ve Seedance ile kısa filmi tamamlanmış bir animasyon klibine genişletin. | Demo |
+| [Aynı klipte TTS kalite karşılaştırması](#case-19) | Seed Audio 1.0 Örnekleri | üretim TTS yığınını seçmeden önce bitmiş klibin görüntüsünü sabit tutup yalnızca sesi değiştirerek Seed Audio ile diğer TTS’ler arasında duygu, aksan ve kaynak ses sızıntısını karşılaştırın. | Evaluation |
+| [Soundstage için audio-first performans referansı](#case-20) | Seed Audio 1.0 Örnekleri | oda tonu, ambiyans, karakter davranışı ve diyaloğu Seed Audio içinde tek bir sahne olarak tarif edin; ardından tamamlanan sesi karakter görselleriyle birlikte sonraki video modeli için performans referansı olarak yeniden kullanın. | Tutorial |
+| [Arapça diyalog desteği sınır testi](#case-21) | Seed Audio 1.0 Örnekleri | desteklenmeyen dil akışlarında Seed Audio’ya bağlanmadan önce kısa bir Arapça diyalog ya da voiceover testi çalıştırın; çünkü mevcut sürüm desteklenen dillerde işe yarasa bile burada doğrudan başarısız olabilir. | Limit |
 
 | Bölüm | Amaç |
 |---|---|
-| [Hızlı başlangıç](#quick-start) | İlk üretimi hazırlayıp başlangıç istemini deneyin. |
-| [İlgili depolar](#related-repositories) | BytePlus düğüm deposunu ve belgelerini açın. |
+| [Hızlı başlangıç](#quick-start) | EvoLink kılavuzuyla kısa bir istemi dene. |
+| [İlgili depolar](#related-repositories) | EvoLink MCP deposunu incele. |
 | [Teşekkür](#acknowledge) | Kaynakları inceleyin ve düzeltmeleri bildirin. |
 
 ## 🔊 Sahne sesi iş akışları
@@ -134,7 +185,7 @@ Tür: Demo | Tarih: 2026-11-28
 ---
 
 
-## 🗂 Seed Audio 1.0 arşivi
+## 🗂 Seed Audio 1.0 Örnekleri
 <a id="seed-audio-1-0"></a>
 
 [Seed Audio 1.0 için 21 vakanın tümünü gör](docs/seed-audio-1.0/README_tr.md)
@@ -373,7 +424,7 @@ Tür: Limit | Tarih: 2026-07-21
 <a id="related-repositories"></a>
 ## İlgili depolar
 
-[ComfyUI BytePlus ModelArk](https://github.com/byteplus-sa/ComfyUI-BytePlus-ModelArk)
+[EvoLink MCP Plugin](https://github.com/Evolink-AI/mcp-plugin)
 
 <a id="acknowledge"></a>
 ## 🙏 Teşekkür
