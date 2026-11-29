@@ -78,7 +78,7 @@ Seed-Audio 1.0의 신뢰도 높은 사용 사례 저장소입니다.
 - 실제 워크플로: 먼저 다중 화자 오디오 베드를 만들고, 인물 실루엣과 분위기가 맞는 키 비주얼을 만든 뒤, 오디오와 시각 맥락을 함께 Seedance에 넘긴다.
 - 주의점: 이 근거는 workflow 설계와 prompt 구조를 뒷받침하지만 긴 장면에서 완벽한 화자 분리를 증명하지는 않는다. 제작용 대화에 쓰기 전 캐릭터 정체성과 타이밍을 테스트해야 한다.
 
-[![사례 1 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-01.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-01.mp4)
+[![사례 1 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-01-frame.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-01.mp4)
 
 [동영상 재생 페이지 열기](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-01.html)
 
@@ -96,7 +96,7 @@ Seed-Audio 1.0의 신뢰도 높은 사용 사례 저장소입니다.
 - 실제 워크플로: 영상 맥락을 agent에게 주고 장면별 오디오 계획을 만들게 한 뒤, 사운드트랙이나 효과음을 생성하고 전체 1분이 아니라 각 클립별로 결과를 비교한다.
 - 주의점: 같은 출처는 일부 효과음이 화면의 정확한 동작과 아직 맞지 않는다고도 보고한다. 그래서 Tutorial이 아니라 Evaluation이며, 유용한 테스트 방법과 mismatch 위험을 함께 남긴다.
 
-[![사례 2 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-02.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-02.mp4)
+[![사례 2 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-02-frame.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-02.mp4)
 
 [동영상 재생 페이지 열기](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-02.html)
 
@@ -114,7 +114,7 @@ Seed-Audio 1.0의 신뢰도 높은 사용 사례 저장소입니다.
 - 실제 워크플로: 먼저 오디오 prompt에서 감정 리듬을 정하고, 장면에 맞는 이미지를 만들거나 선택한 뒤, 두 참조를 함께 제공해 영상 모델에 시간 방향과 시각 방향을 동시에 준다.
 - 주의점: 이는 공식 workflow 패턴이지 독립 benchmark가 아니다. 시작 레시피로 유용하지만 lip-sync, 컷 타이밍, 영상이 오디오 단서를 실제로 따르는지는 별도로 테스트해야 한다.
 
-[![사례 3 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-03.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-03.mp4)
+[![사례 3 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-03-frame.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-03.mp4)
 
 [동영상 재생 페이지 열기](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-03.html)
 
@@ -132,7 +132,7 @@ Seed-Audio 1.0의 신뢰도 높은 사용 사례 저장소입니다.
 - 실제 워크플로: 장면을 짧은 script로 쓰고, 각 대사의 지시는 몇 단어로 제한하며, 지속적인 배경음을 유지하고, 모델이 감정과 속도를 모두 따르는지 듣는다.
 - 주의점: 공개 출처는 결과가 prompt를 잘 따랐다고 말하지만 장문 일관성은 아직 검토가 필요하다. 제작에서는 감정이나 음악이 흔들리면 긴 장면을 더 작은 beat로 나누는 것이 좋다.
 
-[![사례 4 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-04.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-04.mp4)
+[![사례 4 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-04-frame.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-04.mp4)
 
 [동영상 재생 페이지 열기](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-04.html)
 
@@ -150,7 +150,7 @@ Seed-Audio 1.0의 신뢰도 높은 사용 사례 저장소입니다.
 - 실제 워크플로: 모델에 역할, 설명할 개념, 대화 관계를 주고, 생성된 말이 자연스러운지와 설명이 정확한지 평가한다.
 - 주의점: 이는 Demo다. 장면 수준 언어 추론과 자연스러운 전달을 보여주지만 반복 가능한 benchmark는 아니다. 교육 콘텐츠에 쓸 때는 사실 정확성을 확인해야 한다.
 
-[![사례 5 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-05.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-05.mp4)
+[![사례 5 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-05-frame.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-05.mp4)
 
 [동영상 재생 페이지 열기](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-05.html)
 
@@ -168,7 +168,7 @@ Seed-Audio 1.0의 신뢰도 높은 사용 사례 저장소입니다.
 - 실제 워크플로: 더 길고 깨끗한 음성 샘플을 만들고, 짧은 조각으로 자른 뒤, 이를 영상 참조로 쓰고, 영상 패스 이후 생기는 drift를 편집한다.
 - 주의점: 작성자는 Seedance가 이를 영상으로 바꿀 때 목소리가 약간 변한다고 명시한다. 이 caveat가 핵심이다. 이는 workflow 구성 Tutorial이지 안정적인 음성 정체성 보장이 아니다.
 
-[![사례 6 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-06.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-06.mp4)
+[![사례 6 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-06-frame.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-06.mp4)
 
 [동영상 재생 페이지 열기](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-06.html)
 
@@ -186,7 +186,7 @@ Seed-Audio 1.0의 신뢰도 높은 사용 사례 저장소입니다.
 - 실제 워크플로: Claude 안에서 짧은 voiceover나 다국어 음성 요청으로 시작하고, MCP 경로로 생성한 뒤, 결과가 대상 언어, 음성 정체성, 미디어 workflow에 맞는지 확인한다.
 - 주의점: 이는 Integration이지 품질 평가가 아니다. 게시물은 사용 가능성과 workflow 표면을 증명하지만 50개 이상 언어의 품질을 독립적으로 검증하지는 않는다.
 
-[![사례 7 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-07.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-07.mp4)
+[![사례 7 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-07-frame.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-07.mp4)
 
 [동영상 재생 페이지 열기](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-07.html)
 
@@ -204,7 +204,7 @@ Seed-Audio 1.0의 신뢰도 높은 사용 사례 저장소입니다.
 - 실제 워크플로: 일반 음성과 높은 음성으로 짧은 클립을 만들고 reference audio와 비교한다. 출처가 오디오와 이미지 참조를 결합할 수 없다고 하므로 이미지 유도 workflow는 별도로 테스트한다.
 - 주의점: 이는 Evaluation이다. 핵심 가치는 제한 지도를 제공하는 데 있다. “Seed-Audio가 항상 더 낫다”가 아니라 어디서 잘 작동하고 어디서 추가 테스트가 필요한지를 보여준다.
 
-[![사례 8 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-08.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-08.mp4)
+[![사례 8 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-08-frame.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-08.mp4)
 
 [동영상 재생 페이지 열기](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-08.html)
 
@@ -222,7 +222,7 @@ Seed-Audio 1.0의 신뢰도 높은 사용 사례 저장소입니다.
 - 실제 워크플로: 공개 텍스트 이야기를 고르고, 내레이션 세그먼트로 각색하고, 음성을 생성한 뒤, 간단한 비주얼이나 자막과 결합해 반복 가능한 콘텐츠 pipeline인지 측정한다.
 - 주의점: 이는 Demo이며 권리나 성장 보장이 아니다. 이야기 콘텐츠에는 허가 또는 적절한 출처 처리가 필요하고, scalable channel이라고 부르기 전 audience test도 필요하다.
 
-[![사례 9 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-09.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-09.mp4)
+[![사례 9 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-09-frame.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-09.mp4)
 
 [동영상 재생 페이지 열기](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-09.html)
 
@@ -256,7 +256,7 @@ Seed-Audio 1.0의 신뢰도 높은 사용 사례 저장소입니다.
 - 실제 워크플로: 먼저 10~15초짜리 짧은 오디오 테스트를 만들고, 비디오 모델의 native audio와 비교한 뒤, 소리 방향이 충분히 강할 때만 후속 영상 생성으로 넘어간다.
 - 주의점: 댓글에는 reference voice conversion과 생성 오디오를 Seedance lip-sync에 사용하는 문제들이 남아 있다. 이는 완성 workflow가 아니라 낮은 비용의 테스트 역할을 검증하는 Evaluation이다.
 
-[![사례 11 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-11.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-11.mp4)
+[![사례 11 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-11-frame.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-11.mp4)
 
 [동영상 재생 페이지 열기](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-11.html)
 
@@ -290,7 +290,7 @@ Seed-Audio 1.0의 신뢰도 높은 사용 사례 저장소입니다.
 - 실제 워크플로: Midjourney로 캐릭터와 링 자산을 만들고, 여러 Seedance 격투 패스를 생성해 가장 강한 장면만 편집으로 묶고, 완성 오디오를 추출한 뒤 GPT-5.6이 영상 기반 해설을 쓰게 하며, 길이, 음성 톤, 환경, 타임라인 cue, negative 제약을 포함한 Seed Audio prompt로 해설을 생성합니다.
 - 주의점: 작성자는 약 10번 시도해도 원하는 타이밍에 완전히 맞지 않았다고 말합니다. 따라서 Tutorial이 아니라 Evaluation으로 취급하고, 추가 prompt 조정이나 수동 싱크 작업을 예상해야 합니다.
 
-[![사례 13 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-13.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-13-timing-fixed.mp4)
+[![사례 13 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-13-frame.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-13-timing-fixed.mp4)
 
 [동영상 재생 페이지 열기](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-13.html)
 
@@ -308,7 +308,7 @@ Seed-Audio 1.0의 신뢰도 높은 사용 사례 저장소입니다.
 - 실제 워크플로: 원본 목소리를 준비하고 Seed Audio에서 내레이션을 만든 뒤 목표 길이를 고정하고, 그 길이에 맞춰 스토리보드를 설계하고, 보조 텍스트와 그래픽 모션을 만든 다음 영상을 렌더링하고 마지막으로 내레이션, 음악, 효과음, 자막을 최종 출력에 섞습니다.
 - 주의점: 이 게시물은 워크플로 형태와 도구 체인을 증명하지만 정확한 프롬프트나 노드 설정은 공개하지 않습니다. 프롬프트 재현 사례가 아니라 옮겨 쓸 수 있는 제작 패턴으로 다루세요.
 
-[![사례 14 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-14.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-14.mp4)
+[![사례 14 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-14-frame.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-14.mp4)
 
 [동영상 재생 페이지 열기](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-14.html)
 
@@ -326,7 +326,7 @@ Seed-Audio 1.0의 신뢰도 높은 사용 사례 저장소입니다.
 - 실제 워크플로: 원본 영상을 agent에 전달하고 톤 변경을 요청한 뒤, agent가 클립을 이해하고 새 스크립트를 쓰게 하고, Seed Audio로 대체 보이스오버를 생성하고, 화면을 재구성하거나 확장한 다음, 마지막으로 pacing과 음악을 따로 점검합니다.
 - 주의점: 작성자는 pacing과 tempo가 아직 더 다듬어져야 하고, 이미지 질감은 여전히 모델 선택 문제이며, ElevenLabs에서 시도한 음악은 실패했다고 명시했습니다. 따라서 수동 검토가 필요한 평가형 워크플로로 취급해야 합니다.
 
-[![사례 15 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-15.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-15.mp4)
+[![사례 15 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-15-frame.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-15.mp4)
 
 [동영상 재생 페이지 열기](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-15.html)
 
@@ -360,7 +360,7 @@ Seed-Audio 1.0의 신뢰도 높은 사용 사례 저장소입니다.
 - 실제 워크플로: 4K 캐릭터 시트를 만들고 각 shot을 먼저 still로 만든 뒤 Seedance에서 움직이게 하며, clip prompt를 camera-action-light 비트 구조로 작성하고, 최종 컷을 음악 타임스탬프에 맞춘 다음 Seed Audio로 내레이션 공백과 강조 효과음을 채웁니다.
 - 주의점: 이 thread는 prompt 구조와 순서를 공개하지만 재사용 가능한 Seed Audio prompt 본문이나 다른 audio stack과의 통제된 비교는 제공하지 않습니다.
 
-[![사례 17 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-17.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-17.mp4)
+[![사례 17 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-17-frame.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-17.mp4)
 
 [동영상 재생 페이지 열기](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-17.html)
 
@@ -378,7 +378,7 @@ Seed-Audio 1.0의 신뢰도 높은 사용 사례 저장소입니다.
 - 실제 워크플로: Krea 2에서 기준 이미지를 만들고 이를 Seedance의 시각 앵커로 삼아 짧은 애니메이션 장면을 만든 뒤, 텍스트 지시는 가볍게 유지하고 Seed Audio가 음악을 담당하게 하며, 마지막 타이밍 조정은 CapCut에서 마무리합니다.
 - 주의점: 이 게시물은 두 장의 이미지로도 완성형 애니메이션 단편을 만들 수 있다는 패턴을 보여주지만, 정확한 지시문이나 장면 사이의 추가 후처리 여부까지 공개하지는 않습니다.
 
-[![사례 18 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-18.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-18.mp4)
+[![사례 18 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-18-frame.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-18.mp4)
 
 [동영상 재생 페이지 열기](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-18.html)
 
@@ -396,7 +396,7 @@ Seed-Audio 1.0의 신뢰도 높은 사용 사례 저장소입니다.
 - 실제 워크플로: 먼저 완성된 영상을 하나 내보내 기준 오디오 버전을 남기고, 두 번째 패스에서 오디오만 Seed Audio로 교체한 뒤 두 버전을 감정, 억양, 음성 정체성 누출 관점에서 비교합니다.
 - 주의점: 이는 한 명의 크리에이터가 수행한 정성 평가이며 공개 prompt, 참조 오디오, 수치 벤치마크는 없습니다. 최종 순위표가 아니라 비교 패턴으로 받아들여야 합니다.
 
-[![사례 19 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-19.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-19.mp4)
+[![사례 19 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-19-frame.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-19.mp4)
 
 [동영상 재생 페이지 열기](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-19.html)
 
@@ -414,7 +414,7 @@ Seed-Audio 1.0의 신뢰도 높은 사용 사례 저장소입니다.
 - 실제 워크플로: 방의 소리, 배경음, 캐릭터 행동, 대사를 모두 포함하는 짧은 장면 설명을 작성하고 먼저 완성형 오디오 퍼포먼스를 생성한 뒤, 그 오디오를 캐릭터 이미지나 스틸과 묶어서 영상 모델에 애니메이션을 맡깁니다.
 - 주의점: 뒤이은 공개 스레드에서 작성자는 커스텀 스튜디오 안에 private voice library를 연결했다고 말합니다. 따라서 공개적으로 보존해야 할 것은 오디오 우선 워크플로뿐이며, 같은 사설 음성 스택이나 lip-sync 품질이 일반적으로 제공된다고 가정하면 안 됩니다.
 
-[![사례 20 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-20.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-20.mp4)
+[![사례 20 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-20-frame.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-20.mp4)
 
 [동영상 재생 페이지 열기](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-20.html)
 
@@ -432,7 +432,7 @@ Seed-Audio 1.0의 신뢰도 높은 사용 사례 저장소입니다.
 - 실제 워크플로: 더 긴 아랍어 파이프라인을 만들기 전에 짧은 대화나 voiceover 한 번만 생성해 보고, 결과 음성이 실제로 이해 가능한지 확인한 뒤, 출력이 무너지면 영상이나 편집 후속 단계에 시간을 쓰기 전에 바로 중단합니다.
 - 주의점: 공개 스레드에 추가된 것은 정확한 prompt 예시 하나와 결과 영상 하나뿐입니다. 따라서 보이는 한계와 prompt 경계만 보존하고, 더 넓은 아랍어 벤치마크나 숨겨진 설정을 추정하지 마세요.
 
-[![사례 21 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-21.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-21.mp4)
+[![사례 21 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-21-frame.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-21.mp4)
 
 [동영상 재생 페이지 열기](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-21.html)
 
