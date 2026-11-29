@@ -4,10 +4,11 @@
     "scripts": "public-tracked"
   },
   "banner_policy": {
-    "mode": "shared-local",
-    "source": "images/seed-audio-1-5.png",
+    "mode": "shared-r2",
+    "source": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.5/cover.png",
     "width": 760,
-    "required_readmes": 11
+    "required_readmes": 11,
+    "archive_source": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/cover.png"
   },
   "namespace": {
     "heading_prefix": "Case",
@@ -18,17 +19,18 @@
       "README_ja.md": "ケース",
       "README_ko.md": "사례",
       "README_pt.md": "Caso",
-      "README_ru.md": "Кейс",
-      "README_tr.md": "Vaka",
+      "README_ru.md": "Пример",
+      "README_tr.md": "Örnek",
       "README_zh-CN.md": "案例",
       "README_zh-TW.md": "案例"
     },
-    "anchor_prefix": "seed-audio-1-5-case",
-    "section_anchor": "scene-audio",
-    "numbering_order": "document",
+    "anchor_prefix": "case",
+    "section_anchor": "",
+    "numbering_order": "set-contiguous",
     "menu_policy": "per-case",
     "category_anchors": [
-      "scene-audio"
+      "scene-audio",
+      "seed-audio-1-0"
     ]
   },
   "requirements": {
@@ -37,7 +39,7 @@
     "localized_title_translation_exempt_numbers": []
   },
   "structured_data": {
-    "path": "data/use-cases-1.5.json",
+    "path": "data/usecase-catalog.json",
     "items_key": "cases",
     "source_field": "source_url"
   }

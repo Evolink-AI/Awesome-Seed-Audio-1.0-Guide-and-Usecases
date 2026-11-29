@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://byteplus-sa.github.io/ComfyUI-BytePlus-ModelArk/nodes/seed-audio-1-5/"><img src="images/seed-audio-1-5.png" alt="Seed Audio 1.5" width="760"></a>
+<a href="https://evolink.ai/seed-audio-1-5?utm_source=github&amp;utm_medium=banner&amp;utm_campaign=awesome-seed-audio-1-5-usecases&amp;utm_content=readme_banner"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.5/cover.png" alt="Seed Audio 1.5" width="760"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](LICENSE)
 
@@ -10,21 +10,11 @@
 
 # Seed Audio 1.5 · Руководство и примеры
 
-<a id="quick-start"></a>
-## ⚡ Как пользоваться Seed Audio 1.5
-
-1. Установите или обновите пакет узлов BytePlus ModelArk в ComfyUI. По инструкции настройте учётную запись ModelArk для региона Сингапур.
-2. Добавьте **BytePlus Seed Audio 1.5**, выберите **text to audio** и введите короткую реплику. Опишите голос и манеру речи, при необходимости добавьте фон, эффекты и музыку.
-3. Подключите **audio** к **Preview Audio** или **Save Audio** и запустите граф. Прослушайте результат, прежде чем добавлять материалы.
-4. Приложите разрешённые образцы голоса и укажите `@audio1`, `@audio2` и т. д. Для референса по изображению приложите портрет и опишите манеру речи.
-5. Для новой звуковой дорожки к готовому видео используйте **video to audio**, для перевода с дубляжом — **video translation**. Режим **stem separation** выделяет отдельные дорожки из готового микса.
-6. Для дубляжа выберите целевой язык и при необходимости запросите субтитры. Для разделения укажите исходный микс и нужные дорожки.
-
-Скопировать стартовый запрос
-
-> A warm English voice says: "Welcome to creative sound."
-
-[Открыть руководство по узлу BytePlus](https://byteplus-sa.github.io/ComfyUI-BytePlus-ModelArk/nodes/seed-audio-1-5/) · [Посмотреть все 21 пример Seed Audio 1.0](docs/seed-audio-1.0/README_ru.md)
+> **Как пользоваться Seed Audio 1.5**
+>
+> 1. Установите или обновите пакет узлов BytePlus ModelArk в ComfyUI. По инструкции настройте учётную запись ModelArk для региона Сингапур.
+> 2. Добавьте **BytePlus Seed Audio 1.5**, выберите **text to audio** и введите короткую реплику. Опишите голос и манеру речи, при необходимости добавьте фон, эффекты и музыку.
+> 3. Подключите **audio** к **Preview Audio** или **Save Audio** и запустите граф. Прослушайте результат, прежде чем добавлять материалы.
 
 ## 🍌 Введение
 
@@ -32,74 +22,355 @@
 
 ## 📊 Обзор
 
-- **3 отобранных примера Seed Audio 1.5**. В подборке есть первая генерация, режиссура звука, дубляж и привязка событий ко времени.
+- **3 отобранных примера Seed Audio 1.5**
+- В подборке есть первая генерация, режиссура звука, дубляж и привязка событий ко времени.
 - В каждом примере указаны источник, автор, практический приём, тип материала и дата.
+- Создайте первый клип, сравните примеры и выберите способ работы с исходным материалом.
 
 > [!NOTE]
 > Материалы включают интеграции с описанием запуска и готовые образцы для прослушивания.
 
+[Открыть обзор Seed Audio 1.5 на EvoLink](https://evolink.ai/seed-audio-1-5?utm_source=github&utm_medium=readme&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=landing_overview)
+
+<a id="quick-start"></a>
+## ⚡ Быстрый старт
+
+[Открыть руководство по узлу BytePlus](https://byteplus-sa.github.io/ComfyUI-BytePlus-ModelArk/nodes/seed-audio-1-5/) · [Посмотреть все 21 пример Seed Audio 1.0](docs/seed-audio-1.0/README_ru.md)
+
+**Скопировать стартовый запрос:**
+
+```
+A warm English voice says: "Welcome to creative sound." Speak naturally and clearly, with no background music.
+```
+
+- Приложите разрешённые образцы голоса и укажите `@audio1`, `@audio2` и т. д. Для референса по изображению приложите портрет и опишите манеру речи.
+- Для новой звуковой дорожки к готовому видео используйте **video to audio**, для перевода с дубляжом — **video translation**. Режим **stem separation** выделяет отдельные дорожки из готового микса.
+- Для дубляжа выберите целевой язык и при необходимости запросите субтитры. Для разделения укажите исходный микс и нужные дорожки.
+
 ## 📑 Содержание
 
-| Кейс | Что попробовать |
-|---|---|
-| [Кейс 1: Создать первый клип в ComfyUI](#seed-audio-1-5-case-1) | Подключите узел к предпрослушиванию и сгенерируйте одну реплику. |
-| [Кейс 2: Воссоздать звук побережья в Pippit](#seed-audio-1-5-case-2) | В одной инструкции задайте приоритеты для волн, ветра и музыки. |
-| [Кейс 3: Сравнить дубляж и рекламу с таймингом](#seed-audio-1-5-case-3) | Послушайте, в какой момент вступают голоса, эффекты и музыка. |
+| Пример | Категория | Что показывает пример | Тип |
+|---|---|---|---|
+| [Создать первый клип в ComfyUI](#case-22) | Создание звука для сцен | Подключите узел к предпрослушиванию и сгенерируйте одну реплику. | Integration |
+| [Воссоздать звук побережья в Pippit](#case-23) | Создание звука для сцен | В одной инструкции задайте приоритеты для волн, ветра и музыки. | Demo |
+| [Сравнить дубляж и рекламу с таймингом](#case-24) | Создание звука для сцен | Послушайте, в какой момент вступают голоса, эффекты и музыка. | Demo |
+| [Аудио с шестью голосами для управления видео Seedance](#case-1) | Архив Seed Audio 1.0 | Создайте рабочий процесс с приоритетом аудио, в котором диалоги нескольких говорящих и фоновые эффекты определяют последующую генерацию видео. | Tutorial |
+| [Аудиопланирование для многофрагментной истории](#case-2) | Архив Seed Audio 1.0 | Проверьте, может ли Seed-Audio 1.0 уменьшить проблемы с синхронизацией и согласованностью в видеосюжетах, состоящих из нескольких клипов. | Evaluation |
+| [Audio-first рабочий процесс Seedance](#case-3) | Архив Seed Audio 1.0 | Структурируйте трехэтапный рабочий процесс: сгенерируйте аудио, создайте ключевой визуальный элемент, а затем используйте оба в качестве эталонов Seedance. | Tutorial |
+| [Двухминутный диалог с атмосферой](#case-4) | Архив Seed Audio 1.0 | Оцените Seed-Audio 1.0 для компактных звуковых драматических сцен с несколькими голосами, атмосферой и фоновой музыкой. | Tutorial |
+| [Сценический диалог с музейным гидом](#case-5) | Архив Seed Audio 1.0 | Протестируйте языковое мышление на уровне сцены, где Seed-Audio генерирует диалоги, подачу и отдельные голоса персонажей. | Demo |
+| [MC-процесс с референсным голосом](#case-6) | Архив Seed Audio 1.0 | Оцените эталонные голосовые рабочие процессы для повторяющегося MC или повествования в сериале перед созданием последующего видео. | Tutorial |
+| [Интеграция озвучки и дубляжа в Claude MCP](#case-7) | Архив Seed Audio 1.0 | Оцените Seed-Audio 1.0 как часть собственного творческого рабочего пространства помощника для озвучивания, клонирования голоса и дублирования. | Integration |
+| [Качество референсного аудио и ограничение высоких голосов](#case-8) | Архив Seed Audio 1.0 | Оценить японскую речь, следование эмоциям, точность эталонного звука и риск высокого синтетического звука. | Evaluation |
+| [Движок озвучки социальных историй](#case-9) | Архив Seed Audio 1.0 | Протестируйте форматы повествования социальных историй, в которых текстовые сообщения становятся аудиоразвлечением. | Demo |
+| [Подбор голоса персонажа по изображению](#case-10) | Архив Seed Audio 1.0 | Оценивайте звук эталонного изображения как раннюю озвучку персонажа, а не как окончательную голосовую блокировку. | Evaluation |
+| [Недорогой тест озвучки и foley](#case-11) | Архив Seed Audio 1.0 | Оцените Seed-Audio 1.0 как недорогой итерационный слой для озвучки и фоли, прежде чем переходить к созданию видео. | Evaluation |
+| [Сборка музыки и эффектов в Premiere через Claude](#case-12) | Архив Seed Audio 1.0 | Генерируйте музыку, эффекты и голос отдельными проходами, а затем поручите Claude собрать их в Premiere, сохранив ручной контроль тайминга и затуханий. | Tutorial |
+| [Тест тайминга бойцовского комментария по референс-аудио](#case-13) | Архив Seed Audio 1.0 | Используйте готовый монтаж Seedance как reference для Seed Audio, создавайте тайм-кодированный бойцовский комментарий из экранного действия и рассматривайте точное совпадение по времени как главный риск оценки. | Evaluation |
+| [Workflow motion graphics с клонированной озвучкой](#case-14) | Архив Seed Audio 1.0 | Склонируйте собственный голос в Seed Audio и используйте эту озвучку как временной каркас для motion graphics видео с текстом, анимацией форм, BGM и субтитрами. | Tutorial |
+| [Тест озвучки для позитивно переписанной агентом версии видео](#case-15) | Архив Seed Audio 1.0 | Передайте агенту существующее видео, дайте ему переписать сценарий под новый тон и используйте Seed Audio, чтобы синтезировать подходящий новый voiceover перед перестройкой визуалов. | Evaluation |
+| [Приключенческий трейлер Scenario MCP по одному фото](#case-16) | Архив Seed Audio 1.0 | используйте один портрет и один orchestration prompt, чтобы MCP-workflow в Codex/GPT за один проход собрал несколько сцен Seedance, narration в Seed Audio, музыку и финальную упаковку. | Integration |
+| [Синхронизированный по битам саунд-дизайн трейлера](#case-17) | Архив Seed Audio 1.0 | сначала зафиксируйте персонажей и still-кадры, затем привяжите trailer cuts к музыкальным timestamp и используйте Seed Audio только там, где narration или акцентный sound design должны попадать точно в ритм. | Tutorial |
+| [Анимационный шорт на двух изображениях с Seed Audio](#case-18) | Архив Seed Audio 1.0 | используйте одно или два reference image как визуальный lock, поручите Seed Audio музыку и расширьте короткую работу в законченный animated clip через Seedance. | Demo |
+| [Сравнение TTS на одном клипе](#case-19) | Архив Seed Audio 1.0 | перед выбором боевого TTS-стека оставьте готовый клип визуально неизменным и меняйте только звук, чтобы сравнить эмоцию, акцент и утечку голосовой идентичности у Seed Audio и других TTS. | Evaluation |
+| [Референс исполнения в audio-first soundstage](#case-20) | Архив Seed Audio 1.0 | опишите комнатный тон, атмосферу, поведение персонажей и диалог как одну сцену в Seed Audio, а затем используйте готовый звук вместе с изображениями персонажей как референс исполнения для следующего видеомоделя. | Tutorial |
+| [Тест ограничения поддержки арабских диалогов](#case-21) | Архив Seed Audio 1.0 | перед тем как закладывать Seed Audio в пайплайн для неподдерживаемого языка, запустите короткий тест арабского диалога или voiceover, потому что текущий релиз может развалиться даже тогда, когда тот же поток приемлемо работает на поддерживаемых языках. | Limit |
 
+| Раздел | Назначение |
+|---|---|
+| [Быстрый старт](#quick-start) | Настроить первую генерацию и попробовать стартовый запрос. |
+| [Связанные репозитории](#related-repositories) | Открыть репозиторий узлов BytePlus и документацию. |
+| [Благодарности](#acknowledge) | Проверить авторство и сообщить об ошибках. |
+
+## 🔊 Создание звука для сцен
 <a id="scene-audio"></a>
-## Создание звука для сцен
 
 <a id="seed-audio-1-5-case-1"></a>
-### Кейс 1: [Создать первый клип в ComfyUI](https://github.com/byteplus-sa/ComfyUI-BytePlus-ModelArk/releases/tag/v0.13.0) (автор [@byteplus-sa](https://github.com/byteplus-sa))
+<a id="case-22"></a>
+### Пример 22: [Создать первый клип в ComfyUI](https://github.com/byteplus-sa/ComfyUI-BytePlus-ModelArk/releases/tag/v0.13.0) (автор [@byteplus-sa](https://github.com/byteplus-sa))
 
 **Подключите узел к предпрослушиванию и сгенерируйте одну реплику.**
 
 BytePlus описывает генерацию из текста и переключение на референсы, перевод видео и разделение дорожек.
 
-Type: Integration | Date: 2026-11-26
+![Узел Seed Audio 1.5 в режиме синтеза звука из текста](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.5/posters/byteplus-first-clip.png)
+
+Тип: Integration | Дата: 2026-11-26
 
 ---
 
 <a id="seed-audio-1-5-case-2"></a>
-### Кейс 2: [Воссоздать звук побережья в Pippit](https://www.pippit.ai/tools/seed-audio-1-5-cinematic) (автор [@Pippit](https://www.pippit.ai/))
+<a id="case-23"></a>
+### Пример 23: [Воссоздать звук побережья в Pippit](https://www.pippit.ai/tools/seed-audio-1-5-cinematic) (автор [@Pippit](https://www.pippit.ai/))
 
 **В одной инструкции задайте приоритеты для волн, ветра и музыки.**
 
 Pippit публикует пример для прослушивания и запрос, выводящий волны на передний план.
 
-[Воспроизвести сцену на побережье](https://p16-seeyou-useast5.capcutcdn-us.com/tos-useast5-i-2zwwjm3azk-tx/c13196fe2d6e48f38ff14acc609e0ad8~tplv-2zwwjm3azk-image.image)
-
-Type: Demo | Date: 2026-11-28
+[![Воспроизвести сцену на побережье](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.5/posters/coast.png)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.5/outputs/coast.mp4)
 
 *Дата просмотра. Дата публикации в источнике не указана.*
+
+Тип: Demo | Дата: 2026-11-28
 
 ---
 
 <a id="seed-audio-1-5-case-3"></a>
-### Кейс 3: [Сравнить дубляж и рекламу с таймингом](https://popcraft.ai/models/seed-audio-1-5) (автор [@Popcraft](https://popcraft.ai/))
+<a id="case-24"></a>
+### Пример 24: [Сравнить дубляж и рекламу с таймингом](https://popcraft.ai/models/seed-audio-1-5) (автор [@Popcraft](https://popcraft.ai/))
 
 **Послушайте, в какой момент вступают голоса, эффекты и музыка.**
 
 Popcraft показывает ролик с подписями звуковых слоёв и рекламу, где голоса и эффекты распределены по времени.
 
-[Воспроизвести пример дубляжа](https://cdn.popcraft.ai/static/models/seed-audio-1-5/assets/dubbing-example.mp4) · [Послушать рекламу с таймингом](https://cdn.popcraft.ai/static/models/seed-audio-1-5/assets/timestamp-example.mp3)
+[![Воспроизвести пример дубляжа](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.5/posters/video.png)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.5/outputs/video.mp4)
 
-Type: Demo | Date: 2026-11-28
+[![Послушать рекламу с таймингом](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.5/posters/audio.png)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.5/outputs/audio.mp3)
 
 *Дата просмотра. Дата публикации в источнике не указана.*
 
+Тип: Demo | Дата: 2026-11-28
+
 ---
 
-## Архив Seed Audio 1.0
+
+## 🗂 Архив Seed Audio 1.0
+<a id="seed-audio-1-0"></a>
 
 [Посмотреть все 21 пример Seed Audio 1.0](docs/seed-audio-1.0/README_ru.md)
 
-<a id="case-1"></a>[1](docs/seed-audio-1.0/README_ru.md#case-1) · <a id="case-2"></a>[2](docs/seed-audio-1.0/README_ru.md#case-2) · <a id="case-3"></a>[3](docs/seed-audio-1.0/README_ru.md#case-3) · <a id="case-4"></a>[4](docs/seed-audio-1.0/README_ru.md#case-4) · <a id="case-5"></a>[5](docs/seed-audio-1.0/README_ru.md#case-5) · <a id="case-6"></a>[6](docs/seed-audio-1.0/README_ru.md#case-6) · <a id="case-7"></a>[7](docs/seed-audio-1.0/README_ru.md#case-7)
+<a id="case-1"></a>
+### Пример 1: [Аудио с шестью голосами для управления видео Seedance](https://x.com/gokayfem/status/2070429287950188547) (автор [@gokayfem](https://x.com/gokayfem))
 
-<a id="case-8"></a>[8](docs/seed-audio-1.0/README_ru.md#case-8) · <a id="case-9"></a>[9](docs/seed-audio-1.0/README_ru.md#case-9) · <a id="case-10"></a>[10](docs/seed-audio-1.0/README_ru.md#case-10) · <a id="case-11"></a>[11](docs/seed-audio-1.0/README_ru.md#case-11) · <a id="case-12"></a>[12](docs/seed-audio-1.0/README_ru.md#case-12) · <a id="case-13"></a>[13](docs/seed-audio-1.0/README_ru.md#case-13) · <a id="case-14"></a>[14](docs/seed-audio-1.0/README_ru.md#case-14)
+**Создайте рабочий процесс с приоритетом аудио, в котором диалоги нескольких говорящих и фоновые эффекты определяют последующую генерацию видео.**
 
-<a id="case-15"></a>[15](docs/seed-audio-1.0/README_ru.md#case-15) · <a id="case-16"></a>[16](docs/seed-audio-1.0/README_ru.md#case-16) · <a id="case-17"></a>[17](docs/seed-audio-1.0/README_ru.md#case-17) · <a id="case-18"></a>[18](docs/seed-audio-1.0/README_ru.md#case-18) · <a id="case-19"></a>[19](docs/seed-audio-1.0/README_ru.md#case-19) · <a id="case-20"></a>[20](docs/seed-audio-1.0/README_ru.md#case-20) · <a id="case-21"></a>[21](docs/seed-audio-1.0/README_ru.md#case-21)
+[Читать архивный пример полностью](docs/seed-audio-1.0/README_ru.md#case-1)
 
+Тип: Tutorial | Дата: 2026-06-26
+
+---
+
+<a id="case-2"></a>
+### Пример 2: [Аудиопланирование для многофрагментной истории](https://x.com/gavinpurcell/status/2070246132341727506) (автор [@gavinpurcell](https://x.com/gavinpurcell))
+
+**Проверьте, может ли Seed-Audio 1.0 уменьшить проблемы с синхронизацией и согласованностью в видеосюжетах, состоящих из нескольких клипов.**
+
+[Читать архивный пример полностью](docs/seed-audio-1.0/README_ru.md#case-2)
+
+Тип: Evaluation | Дата: 2026-06-25
+
+---
+
+<a id="case-3"></a>
+### Пример 3: [Audio-first рабочий процесс Seedance](https://x.com/EvoLinkAi/status/2070722722217578562) (автор [@EvoLinkAi](https://x.com/EvoLinkAi))
+
+**Структурируйте трехэтапный рабочий процесс: сгенерируйте аудио, создайте ключевой визуальный элемент, а затем используйте оба в качестве эталонов Seedance.**
+
+[Читать архивный пример полностью](docs/seed-audio-1.0/README_ru.md#case-3)
+
+Тип: Tutorial | Дата: 2026-06-27
+
+---
+
+<a id="case-4"></a>
+### Пример 4: [Двухминутный диалог с атмосферой](https://x.com/tarumainfo/status/2071255504907891186) (автор [@tarumainfo](https://x.com/tarumainfo))
+
+**Оцените Seed-Audio 1.0 для компактных звуковых драматических сцен с несколькими голосами, атмосферой и фоновой музыкой.**
+
+[Читать архивный пример полностью](docs/seed-audio-1.0/README_ru.md#case-4)
+
+Тип: Tutorial | Дата: 2026-06-28
+
+---
+
+<a id="case-5"></a>
+### Пример 5: [Сценический диалог с музейным гидом](https://x.com/TomLikesRobots/status/2070923534449119424) (автор [@TomLikesRobots](https://x.com/TomLikesRobots))
+
+**Протестируйте языковое мышление на уровне сцены, где Seed-Audio генерирует диалоги, подачу и отдельные голоса персонажей.**
+
+[Читать архивный пример полностью](docs/seed-audio-1.0/README_ru.md#case-5)
+
+Тип: Demo | Дата: 2026-06-27
+
+---
+
+<a id="case-6"></a>
+### Пример 6: [MC-процесс с референсным голосом](https://x.com/JPAI_HEAVEN/status/2070842306329227264) (автор [@JPAI_HEAVEN](https://x.com/JPAI_HEAVEN))
+
+**Оцените эталонные голосовые рабочие процессы для повторяющегося MC или повествования в сериале перед созданием последующего видео.**
+
+[Читать архивный пример полностью](docs/seed-audio-1.0/README_ru.md#case-6)
+
+Тип: Tutorial | Дата: 2026-06-27
+
+---
+
+<a id="case-7"></a>
+### Пример 7: [Интеграция озвучки и дубляжа в Claude MCP](https://x.com/higgsfield/status/2070916672106680360) (автор [@higgsfield](https://x.com/higgsfield))
+
+**Оцените Seed-Audio 1.0 как часть собственного творческого рабочего пространства помощника для озвучивания, клонирования голоса и дублирования.**
+
+[Читать архивный пример полностью](docs/seed-audio-1.0/README_ru.md#case-7)
+
+Тип: Integration | Дата: 2026-06-27
+
+---
+
+<a id="case-8"></a>
+### Пример 8: [Качество референсного аудио и ограничение высоких голосов](https://x.com/genel_ai/status/2070438167019409582) (автор [@genel_ai](https://x.com/genel_ai))
+
+**Оценить японскую речь, следование эмоциям, точность эталонного звука и риск высокого синтетического звука.**
+
+[Читать архивный пример полностью](docs/seed-audio-1.0/README_ru.md#case-8)
+
+Тип: Evaluation | Дата: 2026-06-26
+
+---
+
+<a id="case-9"></a>
+### Пример 9: [Движок озвучки социальных историй](https://twitter.com/deepwhitman/status/2071485165390704837) (автор [@deepwhitman](https://x.com/deepwhitman))
+
+**Протестируйте форматы повествования социальных историй, в которых текстовые сообщения становятся аудиоразвлечением.**
+
+[Читать архивный пример полностью](docs/seed-audio-1.0/README_ru.md#case-9)
+
+Тип: Demo | Дата: 2026-06-29
+
+---
+
+<a id="case-10"></a>
+### Пример 10: [Подбор голоса персонажа по изображению](https://x.com/tc50501/status/2070498347824337389) (автор [@tc50501](https://x.com/tc50501))
+
+**Оценивайте звук эталонного изображения как раннюю озвучку персонажа, а не как окончательную голосовую блокировку.**
+
+[Читать архивный пример полностью](docs/seed-audio-1.0/README_ru.md#case-10)
+
+Тип: Evaluation | Дата: 2026-06-26
+
+---
+
+<a id="case-11"></a>
+### Пример 11: [Недорогой тест озвучки и foley](https://x.com/TomLikesRobots/status/2070288519684108353) (автор [@TomLikesRobots](https://x.com/TomLikesRobots))
+
+**Оцените Seed-Audio 1.0 как недорогой итерационный слой для озвучки и фоли, прежде чем переходить к созданию видео.**
+
+[Читать архивный пример полностью](docs/seed-audio-1.0/README_ru.md#case-11)
+
+Тип: Evaluation | Дата: 2026-06-25
+
+---
+
+<a id="case-12"></a>
+### Пример 12: [Сборка музыки и эффектов в Premiere через Claude](https://x.com/mattworkman/status/2076148989687181705) (автор [@mattworkman](https://x.com/mattworkman))
+
+**Генерируйте музыку, эффекты и голос отдельными проходами, а затем поручите Claude собрать их в Premiere, сохранив ручной контроль тайминга и затуханий.**
+
+[Читать архивный пример полностью](docs/seed-audio-1.0/README_ru.md#case-12)
+
+Тип: Tutorial | Дата: 2026-07-12
+
+---
+
+<a id="case-13"></a>
+### Пример 13: [Тест тайминга бойцовского комментария по референс-аудио](https://x.com/aimikoda/status/2076526254417735781) (автор [@aimikoda](https://x.com/aimikoda))
+
+**Используйте готовый монтаж Seedance как reference для Seed Audio, создавайте тайм-кодированный бойцовский комментарий из экранного действия и рассматривайте точное совпадение по времени как главный риск оценки.**
+
+[Читать архивный пример полностью](docs/seed-audio-1.0/README_ru.md#case-13)
+
+Тип: Evaluation | Дата: 2026-07-13
+
+---
+
+<a id="case-14"></a>
+### Пример 14: [Workflow motion graphics с клонированной озвучкой](https://x.com/akiyoshisan/status/2077650497536987154) (автор [@akiyoshisan](https://x.com/akiyoshisan))
+
+**Склонируйте собственный голос в Seed Audio и используйте эту озвучку как временной каркас для motion graphics видео с текстом, анимацией форм, BGM и субтитрами.**
+
+[Читать архивный пример полностью](docs/seed-audio-1.0/README_ru.md#case-14)
+
+Тип: Tutorial | Дата: 2026-07-16
+
+---
+
+<a id="case-15"></a>
+### Пример 15: [Тест озвучки для позитивно переписанной агентом версии видео](https://x.com/fabianstelzer/status/2077138756939727067) (автор [@fabianstelzer](https://x.com/fabianstelzer))
+
+**Передайте агенту существующее видео, дайте ему переписать сценарий под новый тон и используйте Seed Audio, чтобы синтезировать подходящий новый voiceover перед перестройкой визуалов.**
+
+[Читать архивный пример полностью](docs/seed-audio-1.0/README_ru.md#case-15)
+
+Тип: Evaluation | Дата: 2026-07-14
+
+---
+
+<a id="case-16"></a>
+### Пример 16: [Приключенческий трейлер Scenario MCP по одному фото](https://x.com/emmanuel_2m/status/2078227114818707891) (автор [@emmanuel_2m](https://x.com/emmanuel_2m))
+
+**используйте один портрет и один orchestration prompt, чтобы MCP-workflow в Codex/GPT за один проход собрал несколько сцен Seedance, narration в Seed Audio, музыку и финальную упаковку.**
+
+[Читать архивный пример полностью](docs/seed-audio-1.0/README_ru.md#case-16)
+
+Тип: Integration | Дата: 2026-07-17
+
+---
+
+<a id="case-17"></a>
+### Пример 17: [Синхронизированный по битам саунд-дизайн трейлера](https://x.com/maxescu/status/2078146037517312129) (автор [@maxescu](https://x.com/maxescu))
+
+**сначала зафиксируйте персонажей и still-кадры, затем привяжите trailer cuts к музыкальным timestamp и используйте Seed Audio только там, где narration или акцентный sound design должны попадать точно в ритм.**
+
+[Читать архивный пример полностью](docs/seed-audio-1.0/README_ru.md#case-17)
+
+Тип: Tutorial | Дата: 2026-07-17
+
+---
+
+<a id="case-18"></a>
+### Пример 18: [Анимационный шорт на двух изображениях с Seed Audio](https://x.com/Dani__oros/status/2077829108818657420) (автор [@Dani__oros](https://x.com/Dani__oros))
+
+**используйте одно или два reference image как визуальный lock, поручите Seed Audio музыку и расширьте короткую работу в законченный animated clip через Seedance.**
+
+[Читать архивный пример полностью](docs/seed-audio-1.0/README_ru.md#case-18)
+
+Тип: Demo | Дата: 2026-07-16
+
+---
+
+<a id="case-19"></a>
+### Пример 19: [Сравнение TTS на одном клипе](https://x.com/takareinhard/status/2079028004202918291) (автор [@takareinhard](https://x.com/takareinhard))
+
+**перед выбором боевого TTS-стека оставьте готовый клип визуально неизменным и меняйте только звук, чтобы сравнить эмоцию, акцент и утечку голосовой идентичности у Seed Audio и других TTS.**
+
+[Читать архивный пример полностью](docs/seed-audio-1.0/README_ru.md#case-19)
+
+Тип: Evaluation | Дата: 2026-07-20
+
+---
+
+<a id="case-20"></a>
+### Пример 20: [Референс исполнения в audio-first soundstage](https://x.com/WriterMcG/status/2079351581460287890) (автор [@WriterMcG](https://x.com/WriterMcG))
+
+**опишите комнатный тон, атмосферу, поведение персонажей и диалог как одну сцену в Seed Audio, а затем используйте готовый звук вместе с изображениями персонажей как референс исполнения для следующего видеомоделя.**
+
+[Читать архивный пример полностью](docs/seed-audio-1.0/README_ru.md#case-20)
+
+Тип: Tutorial | Дата: 2026-07-20
+
+---
+
+<a id="case-21"></a>
+### Пример 21: [Тест ограничения поддержки арабских диалогов](https://x.com/tawleefai/status/2079626302835884345) (автор [@tawleefai](https://x.com/tawleefai))
+
+**перед тем как закладывать Seed Audio в пайплайн для неподдерживаемого языка, запустите короткий тест арабского диалога или voiceover, потому что текущий релиз может развалиться даже тогда, когда тот же поток приемлемо работает на поддерживаемых языках.**
+
+[Читать архивный пример полностью](docs/seed-audio-1.0/README_ru.md#case-21)
+
+Тип: Limit | Дата: 2026-07-21
+
+---
+
+<a id="related-repositories"></a>
 ## Связанные репозитории
 
 [ComfyUI BytePlus ModelArk](https://github.com/byteplus-sa/ComfyUI-BytePlus-ModelArk)
@@ -107,6 +378,6 @@ Type: Demo | Date: 2026-11-28
 <a id="acknowledge"></a>
 ## 🙏 Благодарности
 
-[@byteplus-sa](https://github.com/byteplus-sa), [@Pippit](https://www.pippit.ai/), [@Popcraft](https://popcraft.ai/)
+[@gokayfem](https://x.com/gokayfem), [@gavinpurcell](https://x.com/gavinpurcell), [@EvoLinkAi](https://x.com/EvoLinkAi), [@tarumainfo](https://x.com/tarumainfo), [@TomLikesRobots](https://x.com/TomLikesRobots), [@JPAI_HEAVEN](https://x.com/JPAI_HEAVEN), [@higgsfield](https://x.com/higgsfield), [@genel_ai](https://x.com/genel_ai), [@deepwhitman](https://x.com/deepwhitman), [@tc50501](https://x.com/tc50501), [@mattworkman](https://x.com/mattworkman), [@aimikoda](https://x.com/aimikoda), [@akiyoshisan](https://x.com/akiyoshisan), [@fabianstelzer](https://x.com/fabianstelzer), [@emmanuel_2m](https://x.com/emmanuel_2m), [@maxescu](https://x.com/maxescu), [@Dani__oros](https://x.com/Dani__oros), [@takareinhard](https://x.com/takareinhard), [@WriterMcG](https://x.com/WriterMcG), [@tawleefai](https://x.com/tawleefai), [@byteplus-sa](https://github.com/byteplus-sa), [@Pippit](https://www.pippit.ai/), [@Popcraft](https://popcraft.ai/)
 
-Сообщить о битых ссылках, ошибках в авторстве или вопросах прав можно через [GitHub Issues](https://github.com/Evolink-AI/Awesome-Seed-Audio-1.0-Guide-and-Usecases/issues/new/choose).
+*Сообщить о битых ссылках, ошибках в авторстве или вопросах прав можно через [GitHub Issues](https://github.com/Evolink-AI/Awesome-Seed-Audio-1.0-Guide-and-Usecases/issues/new/choose).*

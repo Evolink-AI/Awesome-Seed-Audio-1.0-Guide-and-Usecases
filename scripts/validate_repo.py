@@ -11,8 +11,8 @@ import re
 import sys
 
 sys.dont_write_bytecode = True
-from build_readmes import DATA, LOCALES, ROOT, badge, build_player_page, build_readme
-from build_seed_audio_1_5 import CASE_ANCHOR, HISTORY, load_data, render_archive, render_homepage
+from build_readmes import DATA, LOCALES, ROOT, badge, build_player_page, build_readme, homepage_cases
+from build_seed_audio_1_5 import CASE_ANCHOR, CURRENT_ALIAS, HISTORY, catalog_rows, load_data, render_archive, render_homepage
 
 
 COMMUNITY_FILES = (
@@ -68,6 +68,15 @@ def check_case_data(current: list[dict], historical: list[dict], errors: list[st
 
     if len(historical) != 21:
         errors.append("The 1.0 archive must retain all 21 original cases")
+    for case in historical:
+        for key in ("remote_url", "poster_url") if case["media"]["type"] == "video" else ("remote_url",):
+            if ".r2.dev/github-repo-media/" not in case["media"].get(key, ""):
+                errors.append(f"Seed Audio 1.0 case {case['number']} has an unconfigured {key}")
+    for case in current:
+        for asset in case["source_media"]:
+            fields = ("image_url",) if asset["type"] == "image" else ("poster_url", "playback_url")
+            if any(".r2.dev/github-repo-media/" not in asset.get(key, "") for key in fields):
+                errors.append(f"Seed Audio 1.5 case {case['number']} has an unconfigured media asset")
 
 
 def main() -> int:
@@ -76,7 +85,12 @@ def main() -> int:
     current = load_data("use-cases-1.5.json")["cases"]
     localized = load_data("seed-audio-1.5-locales.json")
     config = load_data("usecase-update-config.json")
+    catalog = catalog_rows(current, historical)
     check_case_data(current, historical, errors)
+    indexed_cases = load_data(config["structured_data"]["path"].removeprefix("data/"))["cases"]
+    index_fields = ("number", "title", "takeaway", "category", "source_url", "author", "author_url", "type", "date", "model_version")
+    if indexed_cases != [{field: case[field] for field in index_fields} for case in catalog]:
+        errors.append("The generated cross-version catalog differs from its source case data")
     for name in COMMUNITY_FILES:
         if not (ROOT / name).is_file():
             errors.append(f"Missing {name}")
@@ -86,38 +100,40 @@ def main() -> int:
     if set(localized) != set(LOCALES):
         errors.append("The 1.5 translation file must cover all 11 locales")
     banner = config["banner_policy"]["source"]
-    if not (ROOT / banner).is_file():
-        errors.append(f"Missing banner {banner}")
+    if config["banner_policy"]["mode"] != "shared-r2" or not banner.startswith("https://") or ".r2.dev/github-repo-media/" not in banner:
+        errors.append("The 1.5 cover must have a configured shared R2 URL")
 
     for locale, entry in LOCALES.items():
         filename = entry["file"]
         copy = localized[locale]
         if locale != "en" and set(copy["cases"]) != {str(case["number"]) for case in current}:
             errors.append(f"{filename} copy does not cover the complete 1.5 case set")
-        root = check_generated(ROOT / filename, render_homepage(locale, LOCALES, badge, current, copy), errors)
+        root = check_generated(ROOT / filename, render_homepage(locale, LOCALES, badge, homepage_cases(locale, catalog, copy), copy, banner), errors)
         archive = check_generated(
             ROOT / HISTORY / filename,
             render_archive(build_readme(locale), filename, copy["headings"]["quick"]),
             errors,
         )
         headings = re.findall(r"^## (.+)$", root, re.MULTILINE)
-        if not headings or headings[0] != f"⚡ {copy['headings']['quick']}":
-            errors.append(f"{filename} must start with the Seed Audio 1.5 usage steps")
+        expected = [f"{icon} {copy['headings'][key]}" for icon, key in (("🍌", "intro"), ("📊", "overview"), ("⚡", "quick"), ("📑", "menu"))]
+        if headings[:4] != expected or f"> **{copy['headings']['start_here']}**" not in root.split("## ", 1)[0]:
+            errors.append(f"{filename} must lead with usage steps and preserve the standard section order")
         if f'src="{banner}"' not in root:
             errors.append(f"{filename} does not use the configured cover")
         if "star-history.com" in root or "star-history.com" in archive:
             errors.append(f"{filename} or its archived edition displays Star History")
         if re.search(r"bytedance\.larkoffice\.com|x-tos-signature|private-cases/", root + archive, re.IGNORECASE):
             errors.append(f"{filename} references a restricted document or temporary media")
-        for case in current:
+        for case in catalog:
             number = case["number"]
             anchor = f"{CASE_ANCHOR}-{number}"
             if root.count(f'<a id="{anchor}"></a>') != 1 or root.count(f"](#{anchor})") != 1:
-                errors.append(f"{filename} is missing a unique 1.5 case {number} and Menu link")
+                errors.append(f"{filename} is missing a unique case {number} and Menu link")
+            if "alias" in case and root.count(f'<a id="{CURRENT_ALIAS}-{case["alias"]}"></a>') != 1:
+                errors.append(f"{filename} lost the previous 1.5 fragment for case {number}")
         for case in historical:
             number = case["number"]
-            alias = f'<a id="case-{number}"></a>[{number}]({HISTORY}/{filename}#case-{number})'
-            if alias not in root or archive.count(f'<a id="case-{number}"></a>') != 1:
+            if f"]({HISTORY}/{filename}#case-{number})" not in root or archive.count(f'<a id="case-{number}"></a>') != 1:
                 errors.append(f"{filename} or its archived edition is missing historical case {number}")
             if archive.count(f"](#case-{number})") != 1:
                 errors.append(f"{filename} archive Menu omits or duplicates case {number}")

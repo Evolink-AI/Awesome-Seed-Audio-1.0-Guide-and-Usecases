@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://byteplus-sa.github.io/ComfyUI-BytePlus-ModelArk/nodes/seed-audio-1-5/"><img src="images/seed-audio-1-5.png" alt="Seed Audio 1.5" width="760"></a>
+<a href="https://evolink.ai/seed-audio-1-5?utm_source=github&amp;utm_medium=banner&amp;utm_campaign=awesome-seed-audio-1-5-usecases&amp;utm_content=readme_banner"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.5/cover.png" alt="Seed Audio 1.5" width="760"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](LICENSE)
 
@@ -10,21 +10,11 @@
 
 # Seed Audio 1.5 · 使用指南与案例
 
-<a id="quick-start"></a>
-## ⚡ 到底如何使用
-
-1. 在 ComfyUI 安装或更新 BytePlus ModelArk 节点包，按节点说明配置新加坡区域的 ModelArk 账户。
-2. 添加 **BytePlus Seed Audio 1.5** 节点，选择 **text to audio**。先输入一句台词，写明谁在说、说话的语气和速度，再按需补环境声、音效和音乐。
-3. 把 **audio** 输出连到 **Preview Audio** 或 **Save Audio**，运行后先听这一段，再加更多输入。
-4. 要指定音色时，上传有使用授权的参考音频，在提示词里用 `@audio1`、`@audio2` 对应角色。用图定角色时，上传一张角色图，再描述角色怎么说话。
-5. 已有视频的话，用 **video to audio** 配一条新声轨，或用 **video translation** 翻配到目标语言。已有混音需要拆开时，用 **stem separation**。
-6. 翻配时选目标语言，按需导出字幕。分轨时上传已有混音，写明要拆出人声、音乐还是音效。
-
-可以先复制这条提示词
-
-> A warm English voice says: "Welcome to creative sound."
-
-[打开 BytePlus 节点说明](https://byteplus-sa.github.io/ComfyUI-BytePlus-ModelArk/nodes/seed-audio-1-5/) · [查看 Seed Audio 1.0 的全部 21 个案例](docs/seed-audio-1.0/README_zh-CN.md)
+> **到底如何使用**
+>
+> 1. 在 ComfyUI 安装或更新 BytePlus ModelArk 节点包，按节点说明配置新加坡区域的 ModelArk 账户。
+> 2. 添加 **BytePlus Seed Audio 1.5** 节点，选择 **text to audio**。先输入一句台词，写明谁在说、说话的语气和速度，再按需补环境声、音效和音乐。
+> 3. 把 **audio** 输出连到 **Preview Audio** 或 **Save Audio**，运行后先听这一段，再加更多输入。
 
 ## 🍌 简介
 
@@ -32,74 +22,355 @@ Seed Audio 1.5 可以在一个场景里一起控制对白、环境声、音效�
 
 ## 📊 概览
 
-- **3 个 Seed Audio 1.5 精选案例**. 覆盖首次生成、场景声音设计、配音和时间轴控制。
+- **3 个 Seed Audio 1.5 精选案例**
+- 覆盖首次生成、场景声音设计、配音和时间轴控制。
 - 各案例附原始来源、作者、可操作的要点、证据类型及日期。
+- 用这份指南生成第一段音频、试听案例，并为现有素材挑选合适的工作流。
 
 > [!NOTE]
 > 案例分别呈现可以搭建的工作流和供试听的公开成品。
 
+[查看 EvoLink 的 Seed Audio 1.5 介绍](https://evolink.ai/seed-audio-1-5?utm_source=github&utm_medium=readme&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=landing_overview)
+
+<a id="quick-start"></a>
+## ⚡ 快速开始
+
+[打开 BytePlus 节点说明](https://byteplus-sa.github.io/ComfyUI-BytePlus-ModelArk/nodes/seed-audio-1-5/) · [查看 Seed Audio 1.0 的全部 21 个案例](docs/seed-audio-1.0/README_zh-CN.md)
+
+**可以先复制这条提示词:**
+
+```
+A warm English voice says: "Welcome to creative sound." Speak naturally and clearly, with no background music.
+```
+
+- 要指定音色时，上传有使用授权的参考音频，在提示词里用 `@audio1`、`@audio2` 对应角色。用图定角色时，上传一张角色图，再描述角色怎么说话。
+- 已有视频的话，用 **video to audio** 配一条新声轨，或用 **video translation** 翻配到目标语言。已有混音需要拆开时，用 **stem separation**。
+- 翻配时选目标语言，按需导出字幕。分轨时上传已有混音，写明要拆出人声、音乐还是音效。
+
 ## 📑 目录
 
-| 案例 | 可以尝试什么 |
-|---|---|
-| [案例 1: 在 ComfyUI 生成第一段音频](#seed-audio-1-5-case-1) | 将 Seed Audio 1.5 节点连到音频预览，先生成一句台词。 |
-| [案例 2: 在 Pippit 设计海岸环境声](#seed-audio-1-5-case-2) | 在同一条提示词里分清海浪、风声和配乐的主次。 |
-| [案例 3: 试听场景配音与时间轴广告](#seed-audio-1-5-case-3) | 分别试听配音片段和广告，关注人声、音效和音乐各在什么时间进入。 |
+| 案例 | 分类 | 展示重点 | 类型 |
+|---|---|---|---|
+| [在 ComfyUI 生成第一段音频](#case-22) | 场景音频工作流 | 将 Seed Audio 1.5 节点连到音频预览，先生成一句台词。 | Integration |
+| [在 Pippit 设计海岸环境声](#case-23) | 场景音频工作流 | 在同一条提示词里分清海浪、风声和配乐的主次。 | Demo |
+| [试听场景配音与时间轴广告](#case-24) | 场景音频工作流 | 分别试听配音片段和广告，关注人声、音效和音乐各在什么时间进入。 | Demo |
+| [用六人音频引导 Seedance 视频](#case-1) | Seed Audio 1.0 历史案例 | 构建音频优先的视频工作流：先用公开 Seed Audio prompt 生成六个角色对白和背景音效，再进入图像与 Seedance 视频生成。 | Tutorial |
+| [多片段故事视频的音频规划](#case-2) | Seed Audio 1.0 历史案例 | 评估多片段故事视频中的 agentic soundscape 生成，并保留音效与画面动作仍可能不匹配的限制。 | Evaluation |
+| [音频优先的 Seedance 参考工作流](#case-3) | Seed Audio 1.0 历史案例 | 采用官方三步流程：先生成 Seed-Audio，再创建关键视觉图，最后把音频和视觉一起作为 Seedance 2 reference-to-video 的参考。 | Tutorial |
+| [带环境声的两分钟对白](#case-4) | Seed Audio 1.0 历史案例 | 用脚本格式编写音频剧 prompt，同时指定环境声、角色声音、背景音乐和逐句表演方向。 | Tutorial |
+| [博物馆导览式场景对白](#case-5) | Seed Audio 1.0 历史案例 | 测试场景级对白推理：Seed-Audio 能从紧凑情境 prompt 中生成台词、表达方式和角色声音。 | Demo |
+| [参考声音 MC 工作流](#case-6) | Seed Audio 1.0 历史案例 | 从参考素材生成固定 MC 声音，将音频切分后作为 Seedance 2.0 lip-sync 视频参考。 | Tutorial |
+| [Claude MCP 旁白与多语言配音集成](#case-7) | Seed Audio 1.0 历史案例 | 通过 Higgsfield MCP 在 Claude 内完成旁白、声音克隆和多语言配音，Seed Audio 1.0 是其中的音频能力之一。 | Integration |
+| [参考音频质量与高声线限制](#case-8) | Seed Audio 1.0 历史案例 | 基于实际使用评估日语稳定性、情绪跟随、参考音频精度，以及高声线机械感风险。 | Evaluation |
+| [社交故事旁白内容引擎](#case-9) | Seed Audio 1.0 历史案例 | 把公开文字故事帖转成音频优先娱乐内容，并评估它能否成为可重复的内容引擎。 | Demo |
+| [图像引导的角色声音探索](#case-10) | Seed Audio 1.0 历史案例 | 用参考图片做早期角色声音 casting，同时把 pitch 和 tone 稳定性视为未解决的生产风险。 | Evaluation |
+| [低成本测试声音表演与拟音](#case-11) | Seed Audio 1.0 历史案例 | 在投入下游视频生成前，把 Seed-Audio 作为声音表演和拟音的低成本测试层。 | Evaluation |
+| [用 Claude 在 Premiere 中编排音乐与音效](#case-12) | Seed Audio 1.0 历史案例 | 将音乐、音效和人声拆成独立生成，再让 Claude 把音频装配进 Premiere，同时保留对节奏与淡入淡出的手动控制。 | Tutorial |
+| [参考音频格斗解说时序测试](#case-13) | Seed Audio 1.0 历史案例 | 先把 Seedance 成片作为 Seed Audio 的参考输入，再根据画面动作生成带时间轴的解说词，并把时序对齐当作主要评估风险。 | Evaluation |
+| [用克隆旁白驱动动态图形技能工作流](#case-14) | Seed Audio 1.0 历史案例 | 先用 Seed Audio 克隆自己的声音，再把生成的旁白当作时间轴骨架，驱动带文本、图形动画、BGM 和字幕的动态图形视频。 | Tutorial |
+| [Agent 重写正向版本的视频旁白测试](#case-15) | Seed Audio 1.0 历史案例 | 把现有视频交给 agent，让它为新的情绪方向重写脚本，再用 Seed Audio 合成匹配的新旁白，然后重建画面。 | Evaluation |
+| [单照片 Scenario MCP 冒险预告片](#case-16) | Seed Audio 1.0 历史案例 | 用一张人像加一条编排 prompt，就能让 Codex/GPT 的 MCP 工作流在一次运行里完成多场景 Seedance 镜头、Seed Audio 旁白、配乐和成片包装。 | Integration |
+| [按节拍对齐的预告片声音设计](#case-17) | Seed Audio 1.0 历史案例 | 先锁定角色和静帧，再把预告片剪辑对齐到音乐时间点，并只在需要精确落点的旁白或强调音效位置使用 Seed Audio。 | Tutorial |
+| [用 Seed Audio 完成的双图动画短片](#case-18) | Seed Audio 1.0 历史案例 | 把一张或两张参考图当作视觉锁定层，再让 Seed Audio 负责配乐，最后由 Seedance 把短片扩展成完整动画。 | Demo |
+| [同画面换音频的 TTS 质量对比](#case-19) | Seed Audio 1.0 历史案例 | 在锁定正式 TTS 方案前，先保持成片画面不变，只替换音轨，就能更快比较 Seed Audio 与其他 TTS 的情绪、口音和原声泄漏问题。 | Evaluation |
+| [音效棚的音频优先表演参考](#case-20) | Seed Audio 1.0 历史案例 | 把房间音、环境声、角色行为和对白当成一个 Seed Audio 场景一次生成，再把完成音频和角色图片一起作为后续视频模型的表演参考。 | Tutorial |
+| [阿拉伯语对话支持限制测试](#case-21) | Seed Audio 1.0 历史案例 | 在把 Seed Audio 用进未支持语言流程前，先做一次短的阿拉伯语对白或 voiceover 测试，因为当前版本即使在支持语言可用，到了未支持语言也可能直接失败。 | Limit |
 
+| 章节 | 用途 |
+|---|---|
+| [快速开始](#quick-start) | 完成第一次生成并试用起步提示词。 |
+| [相关仓库](#related-repositories) | 打开 BytePlus 节点仓库和说明。 |
+| [致谢](#acknowledge) | 查看署名并报告需要纠正的问题。 |
+
+## 🔊 场景音频工作流
 <a id="scene-audio"></a>
-## 场景音频工作流
 
 <a id="seed-audio-1-5-case-1"></a>
-### 案例 1: [在 ComfyUI 生成第一段音频](https://github.com/byteplus-sa/ComfyUI-BytePlus-ModelArk/releases/tag/v0.13.0) (作者 [@byteplus-sa](https://github.com/byteplus-sa))
+<a id="case-22"></a>
+### 案例 22: [在 ComfyUI 生成第一段音频](https://github.com/byteplus-sa/ComfyUI-BytePlus-ModelArk/releases/tag/v0.13.0) (作者 [@byteplus-sa](https://github.com/byteplus-sa))
 
 **将 Seed Audio 1.5 节点连到音频预览，先生成一句台词。**
 
 BytePlus 文档展示了文本生成音频的步骤，也说明了参考输入、视频翻译和分轨如何切换。
 
-Type: Integration | Date: 2026-11-26
+![文本生成音频模式下的 Seed Audio 1.5 节点](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.5/posters/byteplus-first-clip.png)
+
+类型: Integration | 日期: 2026-11-26
 
 ---
 
 <a id="seed-audio-1-5-case-2"></a>
-### 案例 2: [在 Pippit 设计海岸环境声](https://www.pippit.ai/tools/seed-audio-1-5-cinematic) (作者 [@Pippit](https://www.pippit.ai/))
+<a id="case-23"></a>
+### 案例 23: [在 Pippit 设计海岸环境声](https://www.pippit.ai/tools/seed-audio-1-5-cinematic) (作者 [@Pippit](https://www.pippit.ai/))
 
 **在同一条提示词里分清海浪、风声和配乐的主次。**
 
 Pippit 提供可播放的海岸示例和提示词，让海浪在前景，配乐保持克制。
 
-[播放海岸场景](https://p16-seeyou-useast5.capcutcdn-us.com/tos-useast5-i-2zwwjm3azk-tx/c13196fe2d6e48f38ff14acc609e0ad8~tplv-2zwwjm3azk-image.image)
-
-Type: Demo | Date: 2026-11-28
+[![播放海岸场景](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.5/posters/coast.png)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.5/outputs/coast.mp4)
 
 *此日期为查阅日期，来源未标发布日期。*
+
+类型: Demo | 日期: 2026-11-28
 
 ---
 
 <a id="seed-audio-1-5-case-3"></a>
-### 案例 3: [试听场景配音与时间轴广告](https://popcraft.ai/models/seed-audio-1-5) (作者 [@Popcraft](https://popcraft.ai/))
+<a id="case-24"></a>
+### 案例 24: [试听场景配音与时间轴广告](https://popcraft.ai/models/seed-audio-1-5) (作者 [@Popcraft](https://popcraft.ai/))
 
 **分别试听配音片段和广告，关注人声、音效和音乐各在什么时间进入。**
 
 Popcraft 展示了两段成品。配音视频在画面上标明各声音层，广告则展示多个声音如何按时间推进。
 
-[播放配音示例](https://cdn.popcraft.ai/static/models/seed-audio-1-5/assets/dubbing-example.mp4) · [播放带时间轴的广告](https://cdn.popcraft.ai/static/models/seed-audio-1-5/assets/timestamp-example.mp3)
+[![播放配音示例](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.5/posters/video.png)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.5/outputs/video.mp4)
 
-Type: Demo | Date: 2026-11-28
+[![播放带时间轴的广告](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.5/posters/audio.png)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.5/outputs/audio.mp3)
 
 *此日期为查阅日期，来源未标发布日期。*
 
+类型: Demo | 日期: 2026-11-28
+
 ---
 
-## Seed Audio 1.0 历史案例
+
+## 🗂 Seed Audio 1.0 历史案例
+<a id="seed-audio-1-0"></a>
 
 [查看 Seed Audio 1.0 的全部 21 个案例](docs/seed-audio-1.0/README_zh-CN.md)
 
-<a id="case-1"></a>[1](docs/seed-audio-1.0/README_zh-CN.md#case-1) · <a id="case-2"></a>[2](docs/seed-audio-1.0/README_zh-CN.md#case-2) · <a id="case-3"></a>[3](docs/seed-audio-1.0/README_zh-CN.md#case-3) · <a id="case-4"></a>[4](docs/seed-audio-1.0/README_zh-CN.md#case-4) · <a id="case-5"></a>[5](docs/seed-audio-1.0/README_zh-CN.md#case-5) · <a id="case-6"></a>[6](docs/seed-audio-1.0/README_zh-CN.md#case-6) · <a id="case-7"></a>[7](docs/seed-audio-1.0/README_zh-CN.md#case-7)
+<a id="case-1"></a>
+### 案例 1: [用六人音频引导 Seedance 视频](https://x.com/gokayfem/status/2070429287950188547) (作者 [@gokayfem](https://x.com/gokayfem))
 
-<a id="case-8"></a>[8](docs/seed-audio-1.0/README_zh-CN.md#case-8) · <a id="case-9"></a>[9](docs/seed-audio-1.0/README_zh-CN.md#case-9) · <a id="case-10"></a>[10](docs/seed-audio-1.0/README_zh-CN.md#case-10) · <a id="case-11"></a>[11](docs/seed-audio-1.0/README_zh-CN.md#case-11) · <a id="case-12"></a>[12](docs/seed-audio-1.0/README_zh-CN.md#case-12) · <a id="case-13"></a>[13](docs/seed-audio-1.0/README_zh-CN.md#case-13) · <a id="case-14"></a>[14](docs/seed-audio-1.0/README_zh-CN.md#case-14)
+**构建音频优先的视频工作流：先用公开 Seed Audio prompt 生成六个角色对白和背景音效，再进入图像与 Seedance 视频生成。**
 
-<a id="case-15"></a>[15](docs/seed-audio-1.0/README_zh-CN.md#case-15) · <a id="case-16"></a>[16](docs/seed-audio-1.0/README_zh-CN.md#case-16) · <a id="case-17"></a>[17](docs/seed-audio-1.0/README_zh-CN.md#case-17) · <a id="case-18"></a>[18](docs/seed-audio-1.0/README_zh-CN.md#case-18) · <a id="case-19"></a>[19](docs/seed-audio-1.0/README_zh-CN.md#case-19) · <a id="case-20"></a>[20](docs/seed-audio-1.0/README_zh-CN.md#case-20) · <a id="case-21"></a>[21](docs/seed-audio-1.0/README_zh-CN.md#case-21)
+[查看完整历史案例](docs/seed-audio-1.0/README_zh-CN.md#case-1)
 
+类型: Tutorial | 日期: 2026-06-26
+
+---
+
+<a id="case-2"></a>
+### 案例 2: [多片段故事视频的音频规划](https://x.com/gavinpurcell/status/2070246132341727506) (作者 [@gavinpurcell](https://x.com/gavinpurcell))
+
+**评估多片段故事视频中的 agentic soundscape 生成，并保留音效与画面动作仍可能不匹配的限制。**
+
+[查看完整历史案例](docs/seed-audio-1.0/README_zh-CN.md#case-2)
+
+类型: Evaluation | 日期: 2026-06-25
+
+---
+
+<a id="case-3"></a>
+### 案例 3: [音频优先的 Seedance 参考工作流](https://x.com/EvoLinkAi/status/2070722722217578562) (作者 [@EvoLinkAi](https://x.com/EvoLinkAi))
+
+**采用官方三步流程：先生成 Seed-Audio，再创建关键视觉图，最后把音频和视觉一起作为 Seedance 2 reference-to-video 的参考。**
+
+[查看完整历史案例](docs/seed-audio-1.0/README_zh-CN.md#case-3)
+
+类型: Tutorial | 日期: 2026-06-27
+
+---
+
+<a id="case-4"></a>
+### 案例 4: [带环境声的两分钟对白](https://x.com/tarumainfo/status/2071255504907891186) (作者 [@tarumainfo](https://x.com/tarumainfo))
+
+**用脚本格式编写音频剧 prompt，同时指定环境声、角色声音、背景音乐和逐句表演方向。**
+
+[查看完整历史案例](docs/seed-audio-1.0/README_zh-CN.md#case-4)
+
+类型: Tutorial | 日期: 2026-06-28
+
+---
+
+<a id="case-5"></a>
+### 案例 5: [博物馆导览式场景对白](https://x.com/TomLikesRobots/status/2070923534449119424) (作者 [@TomLikesRobots](https://x.com/TomLikesRobots))
+
+**测试场景级对白推理：Seed-Audio 能从紧凑情境 prompt 中生成台词、表达方式和角色声音。**
+
+[查看完整历史案例](docs/seed-audio-1.0/README_zh-CN.md#case-5)
+
+类型: Demo | 日期: 2026-06-27
+
+---
+
+<a id="case-6"></a>
+### 案例 6: [参考声音 MC 工作流](https://x.com/JPAI_HEAVEN/status/2070842306329227264) (作者 [@JPAI_HEAVEN](https://x.com/JPAI_HEAVEN))
+
+**从参考素材生成固定 MC 声音，将音频切分后作为 Seedance 2.0 lip-sync 视频参考。**
+
+[查看完整历史案例](docs/seed-audio-1.0/README_zh-CN.md#case-6)
+
+类型: Tutorial | 日期: 2026-06-27
+
+---
+
+<a id="case-7"></a>
+### 案例 7: [Claude MCP 旁白与多语言配音集成](https://x.com/higgsfield/status/2070916672106680360) (作者 [@higgsfield](https://x.com/higgsfield))
+
+**通过 Higgsfield MCP 在 Claude 内完成旁白、声音克隆和多语言配音，Seed Audio 1.0 是其中的音频能力之一。**
+
+[查看完整历史案例](docs/seed-audio-1.0/README_zh-CN.md#case-7)
+
+类型: Integration | 日期: 2026-06-27
+
+---
+
+<a id="case-8"></a>
+### 案例 8: [参考音频质量与高声线限制](https://x.com/genel_ai/status/2070438167019409582) (作者 [@genel_ai](https://x.com/genel_ai))
+
+**基于实际使用评估日语稳定性、情绪跟随、参考音频精度，以及高声线机械感风险。**
+
+[查看完整历史案例](docs/seed-audio-1.0/README_zh-CN.md#case-8)
+
+类型: Evaluation | 日期: 2026-06-26
+
+---
+
+<a id="case-9"></a>
+### 案例 9: [社交故事旁白内容引擎](https://twitter.com/deepwhitman/status/2071485165390704837) (作者 [@deepwhitman](https://x.com/deepwhitman))
+
+**把公开文字故事帖转成音频优先娱乐内容，并评估它能否成为可重复的内容引擎。**
+
+[查看完整历史案例](docs/seed-audio-1.0/README_zh-CN.md#case-9)
+
+类型: Demo | 日期: 2026-06-29
+
+---
+
+<a id="case-10"></a>
+### 案例 10: [图像引导的角色声音探索](https://x.com/tc50501/status/2070498347824337389) (作者 [@tc50501](https://x.com/tc50501))
+
+**用参考图片做早期角色声音 casting，同时把 pitch 和 tone 稳定性视为未解决的生产风险。**
+
+[查看完整历史案例](docs/seed-audio-1.0/README_zh-CN.md#case-10)
+
+类型: Evaluation | 日期: 2026-06-26
+
+---
+
+<a id="case-11"></a>
+### 案例 11: [低成本测试声音表演与拟音](https://x.com/TomLikesRobots/status/2070288519684108353) (作者 [@TomLikesRobots](https://x.com/TomLikesRobots))
+
+**在投入下游视频生成前，把 Seed-Audio 作为声音表演和拟音的低成本测试层。**
+
+[查看完整历史案例](docs/seed-audio-1.0/README_zh-CN.md#case-11)
+
+类型: Evaluation | 日期: 2026-06-25
+
+---
+
+<a id="case-12"></a>
+### 案例 12: [用 Claude 在 Premiere 中编排音乐与音效](https://x.com/mattworkman/status/2076148989687181705) (作者 [@mattworkman](https://x.com/mattworkman))
+
+**将音乐、音效和人声拆成独立生成，再让 Claude 把音频装配进 Premiere，同时保留对节奏与淡入淡出的手动控制。**
+
+[查看完整历史案例](docs/seed-audio-1.0/README_zh-CN.md#case-12)
+
+类型: Tutorial | 日期: 2026-07-12
+
+---
+
+<a id="case-13"></a>
+### 案例 13: [参考音频格斗解说时序测试](https://x.com/aimikoda/status/2076526254417735781) (作者 [@aimikoda](https://x.com/aimikoda))
+
+**先把 Seedance 成片作为 Seed Audio 的参考输入，再根据画面动作生成带时间轴的解说词，并把时序对齐当作主要评估风险。**
+
+[查看完整历史案例](docs/seed-audio-1.0/README_zh-CN.md#case-13)
+
+类型: Evaluation | 日期: 2026-07-13
+
+---
+
+<a id="case-14"></a>
+### 案例 14: [用克隆旁白驱动动态图形技能工作流](https://x.com/akiyoshisan/status/2077650497536987154) (作者 [@akiyoshisan](https://x.com/akiyoshisan))
+
+**先用 Seed Audio 克隆自己的声音，再把生成的旁白当作时间轴骨架，驱动带文本、图形动画、BGM 和字幕的动态图形视频。**
+
+[查看完整历史案例](docs/seed-audio-1.0/README_zh-CN.md#case-14)
+
+类型: Tutorial | 日期: 2026-07-16
+
+---
+
+<a id="case-15"></a>
+### 案例 15: [Agent 重写正向版本的视频旁白测试](https://x.com/fabianstelzer/status/2077138756939727067) (作者 [@fabianstelzer](https://x.com/fabianstelzer))
+
+**把现有视频交给 agent，让它为新的情绪方向重写脚本，再用 Seed Audio 合成匹配的新旁白，然后重建画面。**
+
+[查看完整历史案例](docs/seed-audio-1.0/README_zh-CN.md#case-15)
+
+类型: Evaluation | 日期: 2026-07-14
+
+---
+
+<a id="case-16"></a>
+### 案例 16: [单照片 Scenario MCP 冒险预告片](https://x.com/emmanuel_2m/status/2078227114818707891) (作者 [@emmanuel_2m](https://x.com/emmanuel_2m))
+
+**用一张人像加一条编排 prompt，就能让 Codex/GPT 的 MCP 工作流在一次运行里完成多场景 Seedance 镜头、Seed Audio 旁白、配乐和成片包装。**
+
+[查看完整历史案例](docs/seed-audio-1.0/README_zh-CN.md#case-16)
+
+类型: Integration | 日期: 2026-07-17
+
+---
+
+<a id="case-17"></a>
+### 案例 17: [按节拍对齐的预告片声音设计](https://x.com/maxescu/status/2078146037517312129) (作者 [@maxescu](https://x.com/maxescu))
+
+**先锁定角色和静帧，再把预告片剪辑对齐到音乐时间点，并只在需要精确落点的旁白或强调音效位置使用 Seed Audio。**
+
+[查看完整历史案例](docs/seed-audio-1.0/README_zh-CN.md#case-17)
+
+类型: Tutorial | 日期: 2026-07-17
+
+---
+
+<a id="case-18"></a>
+### 案例 18: [用 Seed Audio 完成的双图动画短片](https://x.com/Dani__oros/status/2077829108818657420) (作者 [@Dani__oros](https://x.com/Dani__oros))
+
+**把一张或两张参考图当作视觉锁定层，再让 Seed Audio 负责配乐，最后由 Seedance 把短片扩展成完整动画。**
+
+[查看完整历史案例](docs/seed-audio-1.0/README_zh-CN.md#case-18)
+
+类型: Demo | 日期: 2026-07-16
+
+---
+
+<a id="case-19"></a>
+### 案例 19: [同画面换音频的 TTS 质量对比](https://x.com/takareinhard/status/2079028004202918291) (作者 [@takareinhard](https://x.com/takareinhard))
+
+**在锁定正式 TTS 方案前，先保持成片画面不变，只替换音轨，就能更快比较 Seed Audio 与其他 TTS 的情绪、口音和原声泄漏问题。**
+
+[查看完整历史案例](docs/seed-audio-1.0/README_zh-CN.md#case-19)
+
+类型: Evaluation | 日期: 2026-07-20
+
+---
+
+<a id="case-20"></a>
+### 案例 20: [音效棚的音频优先表演参考](https://x.com/WriterMcG/status/2079351581460287890) (作者 [@WriterMcG](https://x.com/WriterMcG))
+
+**把房间音、环境声、角色行为和对白当成一个 Seed Audio 场景一次生成，再把完成音频和角色图片一起作为后续视频模型的表演参考。**
+
+[查看完整历史案例](docs/seed-audio-1.0/README_zh-CN.md#case-20)
+
+类型: Tutorial | 日期: 2026-07-20
+
+---
+
+<a id="case-21"></a>
+### 案例 21: [阿拉伯语对话支持限制测试](https://x.com/tawleefai/status/2079626302835884345) (作者 [@tawleefai](https://x.com/tawleefai))
+
+**在把 Seed Audio 用进未支持语言流程前，先做一次短的阿拉伯语对白或 voiceover 测试，因为当前版本即使在支持语言可用，到了未支持语言也可能直接失败。**
+
+[查看完整历史案例](docs/seed-audio-1.0/README_zh-CN.md#case-21)
+
+类型: Limit | 日期: 2026-07-21
+
+---
+
+<a id="related-repositories"></a>
 ## 相关仓库
 
 [ComfyUI BytePlus ModelArk](https://github.com/byteplus-sa/ComfyUI-BytePlus-ModelArk)
@@ -107,6 +378,6 @@ Type: Demo | Date: 2026-11-28
 <a id="acknowledge"></a>
 ## 🙏 致谢
 
-[@byteplus-sa](https://github.com/byteplus-sa), [@Pippit](https://www.pippit.ai/), [@Popcraft](https://popcraft.ai/)
+[@gokayfem](https://x.com/gokayfem), [@gavinpurcell](https://x.com/gavinpurcell), [@EvoLinkAi](https://x.com/EvoLinkAi), [@tarumainfo](https://x.com/tarumainfo), [@TomLikesRobots](https://x.com/TomLikesRobots), [@JPAI_HEAVEN](https://x.com/JPAI_HEAVEN), [@higgsfield](https://x.com/higgsfield), [@genel_ai](https://x.com/genel_ai), [@deepwhitman](https://x.com/deepwhitman), [@tc50501](https://x.com/tc50501), [@mattworkman](https://x.com/mattworkman), [@aimikoda](https://x.com/aimikoda), [@akiyoshisan](https://x.com/akiyoshisan), [@fabianstelzer](https://x.com/fabianstelzer), [@emmanuel_2m](https://x.com/emmanuel_2m), [@maxescu](https://x.com/maxescu), [@Dani__oros](https://x.com/Dani__oros), [@takareinhard](https://x.com/takareinhard), [@WriterMcG](https://x.com/WriterMcG), [@tawleefai](https://x.com/tawleefai), [@byteplus-sa](https://github.com/byteplus-sa), [@Pippit](https://www.pippit.ai/), [@Popcraft](https://popcraft.ai/)
 
-若发现断链、署名错误或素材权利问题，请提交至 [GitHub Issues](https://github.com/Evolink-AI/Awesome-Seed-Audio-1.0-Guide-and-Usecases/issues/new/choose).
+*若发现断链、署名错误或素材权利问题，请提交至 [GitHub Issues](https://github.com/Evolink-AI/Awesome-Seed-Audio-1.0-Guide-and-Usecases/issues/new/choose).*

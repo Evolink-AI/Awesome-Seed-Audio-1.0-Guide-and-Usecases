@@ -1,6 +1,6 @@
 # Media Rights
 
-This repository collects public Seed Audio 1.5 use cases and preserves the Seed Audio 1.0 archive. Current examples link to the publisher's source or media. The archive keeps its existing preview thumbnails and links to the original public case media.
+This repository collects public Seed Audio 1.5 use cases and preserves the Seed Audio 1.0 archive. Cases link to their original publishers and use R2 copies and previews for playback. The structured case data retains the original source URLs.
 
 ## Repository Text
 

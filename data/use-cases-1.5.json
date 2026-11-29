@@ -13,7 +13,14 @@
       "date": "2026-11-26",
       "date_basis": "published",
       "category": "scene-audio",
-      "source_media": []
+      "source_media": [
+        {
+          "label": "first_clip",
+          "url": "https://raw.githubusercontent.com/byteplus-sa/ComfyUI-BytePlus-ModelArk/55d0994a602be9dc49e1ff060899cde8d5418614/docs-site/src/assets/nodes/seed-audio-1-5.png",
+          "type": "image",
+          "image_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.5/posters/byteplus-first-clip.png"
+        }
+      ]
     },
     {
       "number": 2,
@@ -30,7 +37,10 @@
       "source_media": [
         {
           "label": "coast",
-          "url": "https://p16-seeyou-useast5.capcutcdn-us.com/tos-useast5-i-2zwwjm3azk-tx/c13196fe2d6e48f38ff14acc609e0ad8~tplv-2zwwjm3azk-image.image"
+          "url": "https://p16-seeyou-useast5.capcutcdn-us.com/tos-useast5-i-2zwwjm3azk-tx/c13196fe2d6e48f38ff14acc609e0ad8~tplv-2zwwjm3azk-image.image",
+          "type": "video",
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.5/posters/coast.png",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.5/outputs/coast.mp4"
         }
       ]
     },
@@ -49,11 +59,17 @@
       "source_media": [
         {
           "label": "video",
-          "url": "https://cdn.popcraft.ai/static/models/seed-audio-1-5/assets/dubbing-example.mp4"
+          "url": "https://cdn.popcraft.ai/static/models/seed-audio-1-5/assets/dubbing-example.mp4",
+          "type": "video",
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.5/posters/video.png",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.5/outputs/video.mp4"
         },
         {
           "label": "audio",
-          "url": "https://cdn.popcraft.ai/static/models/seed-audio-1-5/assets/timestamp-example.mp3"
+          "url": "https://cdn.popcraft.ai/static/models/seed-audio-1-5/assets/timestamp-example.mp3",
+          "type": "audio",
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.5/posters/audio.png",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.5/outputs/audio.mp3"
         }
       ]
     }

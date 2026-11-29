@@ -7,12 +7,12 @@
 | Seed Audio 1.5 | [Cases](../data/use-cases-1.5.json) | [Homepage copy](../data/seed-audio-1.5-locales.json) |
 | [Seed Audio 1.0 archive](seed-audio-1.0/README.md) | [Cases](../data/use-cases.json) | [Archive translations](../data/use-case-translations.json) |
 
-The root README files cover Seed Audio 1.5. The archive retains all 21 Seed Audio 1.0 case identities. Root fragments such as `#case-20` link to their 1.0 archive counterparts. Seed Audio 1.5 uses `#seed-audio-1-5-case-N`.
+The root README files present Seed Audio 1.5 first and index the 21 Seed Audio 1.0 cases. The public catalog combines both versions. Cases 1–21 keep their 1.0 case identities and link to the full archive. The 1.5 public numbering begins at 22. The earlier `#seed-audio-1-5-case-N` links still map to the same 1.5 cases.
 
 ## Add a case
 
 1. Confirm the public source explicitly supports the model version. Obtain the title, creator, takeaway, evidence type, and date from that source. When a public page is undated, use the date it was observed and label it accordingly.
-2. Keep documented integrations and playable demonstrations accurately described. Attribute all recordings to the source. Use public source links for examples that are hosted by their publishers.
+2. Keep documented integrations and playable demonstrations accurately described. Keep the original public source URL and the corresponding R2 media URL in the case data. Check that each video has a poster and a playable file.
 3. Update the 1.5 case and locale files. Include the canonical source URL in the [source index](../data/source-index.json) and record the change in the [update log](update-log.md).
 4. Rebuild and validate all 11 editions.
 
@@ -22,7 +22,7 @@ python3 scripts/validate_repo.py
 git diff --check
 ```
 
-Review desktop and narrow rendering, verify source links and media playback, and check [media rights](../MEDIA_RIGHTS.md) before publishing. The historical archive links to the Pages players. They serve the repository's existing thumbnails and load the original media without a referrer because the source rejects cross-site requests with a referrer. The return links open the rendered case on GitHub.
+Review desktop and narrow rendering, verify source links and media playback, and check [media rights](../MEDIA_RIGHTS.md) before publishing. The archive and its Pages players use the same R2 posters and playable files. Publisher URLs remain in the case records for attribution and traceability.
 
 ## GitHub About
 

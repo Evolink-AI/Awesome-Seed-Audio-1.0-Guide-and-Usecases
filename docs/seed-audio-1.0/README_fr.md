@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://evolink.ai/seed-audio-1-0?utm_source=github&utm_medium=banner&utm_campaign=awesome-seed-audio-1.0-usecases&utm_content=readme_banner"><img src="../../images/en.png" alt="Seed-Audio 1.0 usecase repository banner" width="760"></a>
+<a href="https://evolink.ai/seed-audio-1-0?utm_source=github&utm_medium=banner&utm_campaign=awesome-seed-audio-1.0-usecases&utm_content=readme_banner"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/cover.png" alt="Seed-Audio 1.0 usecase repository banner" width="760"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](../../LICENSE)
 [![Try it on Evolink](https://img.shields.io/badge/Try_it_on-Evolink-black)](https://evolink.ai/seed-audio-1-0?utm_source=github&utm_medium=badge&utm_campaign=awesome-seed-audio-1.0-usecases&utm_content=model_try)
@@ -12,7 +12,7 @@
 
 # Cas d'utilisation de Seed-Audio 1.0 : narration, fiction audio, voix de référence et vidéo pilotée par l'audio
 
-[Comment utiliser Seed Audio 1.5](../../README_fr.md)
+[Démarrage rapide](../../README_fr.md)
 
 ## 🍌 Introduction
 
@@ -78,7 +78,7 @@ Ce README français conserve les liens de source, l'attribution et les ancres, t
 - Flux de travail pratique : Générez d'abord le lit audio multi-locuteurs, créez ensuite une image clé avec silhouettes et ambiance cohérentes, puis envoyez audio et contexte visuel à Seedance pour produire le mouvement final.
 - Points de vigilance : La preuve soutient le design du workflow et la structure du prompt, mais ne prouve pas une séparation parfaite des voix dans les scènes longues ; testez l'identité et le timing avant un usage de production.
 
-[![Cas 1 video preview](../../media/cases/case-01.jpg)](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-01.html)
+[![Cas 1 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-01.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-01.mp4)
 
 [Ouvrir la page de lecture vidéo](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-01.html)
 
@@ -96,7 +96,7 @@ Type: Tutorial | Date: 2026-06-26
 - Flux de travail pratique : Donnez le contexte vidéo à l'agent, demandez-lui un plan audio scène par scène, générez la bande sonore ou les effets, puis comparez le résultat clip par clip plutôt que sur toute la minute.
 - Points de vigilance : La même source indique que certains effets ne correspondent pas encore exactement à l'action à l'écran. C'est donc une Evaluation, pas un Tutorial : elle enseigne une méthode de test et conserve le risque de décalage.
 
-[![Cas 2 video preview](../../media/cases/case-02.jpg)](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-02.html)
+[![Cas 2 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-02.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-02.mp4)
 
 [Ouvrir la page de lecture vidéo](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-02.html)
 
@@ -114,7 +114,7 @@ Type: Evaluation | Date: 2026-06-25
 - Flux de travail pratique : Décidez d'abord du rythme émotionnel dans le prompt audio, créez ou choisissez une image adaptée à la scène, puis fournissez les deux références pour donner au modèle vidéo une direction temporelle et visuelle.
 - Points de vigilance : C'est un modèle de workflow officiel, pas un benchmark indépendant. Il sert de recette de départ, mais le lip-sync, le montage et le suivi réel des indices audio doivent encore être testés.
 
-[![Cas 3 video preview](../../media/cases/case-03.jpg)](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-03.html)
+[![Cas 3 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-03.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-03.mp4)
 
 [Ouvrir la page de lecture vidéo](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-03.html)
 
@@ -132,7 +132,7 @@ Type: Tutorial | Date: 2026-06-27
 - Flux de travail pratique : Rédigez la scène comme un script court, limitez chaque indication à quelques mots, gardez un fond sonore persistant et écoutez si le modèle suit à la fois l'émotion et le rythme.
 - Points de vigilance : La source dit que le résultat suit bien le prompt, mais la cohérence longue reste à vérifier ; pour la production, découpez les scènes longues en unités plus petites si l'émotion ou la musique dérive.
 
-[![Cas 4 video preview](../../media/cases/case-04.jpg)](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-04.html)
+[![Cas 4 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-04.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-04.mp4)
 
 [Ouvrir la page de lecture vidéo](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-04.html)
 
@@ -150,7 +150,7 @@ Type: Tutorial | Date: 2026-06-28
 - Flux de travail pratique : Donnez au modèle les rôles, le concept à expliquer et la relation conversationnelle, puis vérifiez si la parole semble naturelle et si l'explication reste correcte.
 - Points de vigilance : C'est une Demo : elle montre un raisonnement linguistique au niveau de la scène et une livraison naturelle, mais pas de benchmark répétable. Vérifiez les faits pour un usage éducatif.
 
-[![Cas 5 video preview](../../media/cases/case-05.jpg)](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-05.html)
+[![Cas 5 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-05.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-05.mp4)
 
 [Ouvrir la page de lecture vidéo](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-05.html)
 
@@ -168,7 +168,7 @@ Type: Demo | Date: 2026-06-27
 - Flux de travail pratique : Générez un échantillon vocal long et propre, coupez-le en courts segments, utilisez ces segments comme références vidéo, puis corrigez toute dérive après la passe vidéo.
 - Points de vigilance : L'auteur dit clairement que la voix change légèrement quand Seedance la transforme en vidéo. Ce caveat est central : c'est un Tutorial de construction de workflow, pas une garantie d'identité vocale stable.
 
-[![Cas 6 video preview](../../media/cases/case-06.jpg)](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-06.html)
+[![Cas 6 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-06.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-06.mp4)
 
 [Ouvrir la page de lecture vidéo](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-06.html)
 
@@ -186,7 +186,7 @@ Type: Tutorial | Date: 2026-06-27
 - Flux de travail pratique : Commencez dans Claude avec une courte demande de voiceover ou de voix multilingue, générez via la route MCP, puis vérifiez langue cible, identité vocale et intégration au workflow média.
 - Points de vigilance : C'est une Integration, pas une évaluation de qualité. La publication prouve la disponibilité et la surface de workflow, mais ne vérifie pas indépendamment la qualité dans les 50+ langues.
 
-[![Cas 7 video preview](../../media/cases/case-07.jpg)](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-07.html)
+[![Cas 7 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-07.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-07.mp4)
 
 [Ouvrir la page de lecture vidéo](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-07.html)
 
@@ -204,7 +204,7 @@ Type: Integration | Date: 2026-06-27
 - Flux de travail pratique : Générez des clips courts avec voix normales et aiguës, comparez-les à l'audio de référence et testez séparément les workflows guidés par image, car la source dit que référence audio et image ne se combinent pas.
 - Points de vigilance : C'est une Evaluation parce que sa valeur est de cartographier les limites. La leçon n'est pas “Seed-Audio est toujours meilleur”, mais où il fonctionne bien et où il faut encore tester.
 
-[![Cas 8 video preview](../../media/cases/case-08.jpg)](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-08.html)
+[![Cas 8 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-08.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-08.mp4)
 
 [Ouvrir la page de lecture vidéo](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-08.html)
 
@@ -222,7 +222,7 @@ Type: Evaluation | Date: 2026-06-26
 - Flux de travail pratique : Choisissez une histoire publique, adaptez-la en segments de narration, générez la voix, associez-la à des visuels simples ou des sous-titres et mesurez si le format est répétable.
 - Points de vigilance : C'est une Demo, pas une garantie de droits ni de croissance. Il faut encore gérer l'autorisation ou la source correctement, puis tester l'audience avant de parler de canal scalable.
 
-[![Cas 9 video preview](../../media/cases/case-09.jpg)](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-09.html)
+[![Cas 9 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-09.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-09.mp4)
 
 [Ouvrir la page de lecture vidéo](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-09.html)
 
@@ -240,7 +240,7 @@ Type: Demo | Date: 2026-06-29
 - Flux de travail pratique : Testez plusieurs lignes courtes avec la même image, comparez pitch, timbre et personnalité, puis ne gardez que les candidats stables sur plusieurs lignes.
 - Points de vigilance : La source avertit elle-même que la stabilité de pitch et de timbre n'est pas prête pour une voix fixe de personnage de film. C'est une Evaluation : elle définit l'usage de casting et le risque de production.
 
-![Cas 10 media](../../media/cases/case-10.jpg)
+![Cas 10 media](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-10.jpg)
 
 Type: Evaluation | Date: 2026-06-26
 
@@ -256,7 +256,7 @@ Type: Evaluation | Date: 2026-06-26
 - Flux de travail pratique : Générez d'abord des tests audio de 10 à 15 secondes, comparez-les à l'audio natif du modèle vidéo, puis passez à la vidéo seulement si la direction sonore est assez forte.
 - Points de vigilance : Les commentaires laissent ouvertes des questions sur la conversion de voix de référence et l'utilisation d'audio généré avec le lip-sync Seedance. Cela reste une Evaluation : un rôle de test peu coûteux, pas un workflow final complet.
 
-[![Cas 11 video preview](../../media/cases/case-11.jpg)](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-11.html)
+[![Cas 11 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-11.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-11.mp4)
 
 [Ouvrir la page de lecture vidéo](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-11.html)
 
@@ -274,7 +274,7 @@ Type: Evaluation | Date: 2026-06-25
 - Flux de travail pratique : Confiez le scénario à Claude, générez séparément les ressources Seed Audio, laissez Claude assembler la musique et les effets dans Premiere, puis réglez manuellement les paramètres, le timing et les fondus.
 - Points de vigilance : La source exprime une préférence de production pour la qualité des passes isolées, pas un benchmark contrôlé ; comparez cette méthode à une génération combinée sur vos propres médias.
 
-![Cas 12 media](../../media/cases/case-12.jpg)
+![Cas 12 media](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-12.jpg)
 
 Type: Tutorial | Date: 2026-07-12
 
@@ -290,7 +290,7 @@ Type: Tutorial | Date: 2026-07-12
 - Flux de travail pratique : Créez personnages et ring dans Midjourney, générez plusieurs passes de combat avec Seedance, montez les meilleurs moments, extrayez l'audio final, demandez à GPT-5.6 d'écrire le commentaire selon l'action, puis construisez un prompt Seed Audio avec durée, voix, ambiance, repères temporels et contraintes negative.
 - Points de vigilance : L'auteur dit qu'après environ dix générations, le timing ne correspondait toujours pas exactement. Traitez donc ce cas comme une Evaluation plutôt qu'un Tutorial, avec davantage de réglage de prompt ou de synchronisation manuelle à prévoir.
 
-[![Cas 13 video preview](../../media/cases/case-13.jpg)](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-13.html)
+[![Cas 13 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-13.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-13.mp4)
 
 [Ouvrir la page de lecture vidéo](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-13.html)
 
@@ -308,7 +308,7 @@ Type: Evaluation | Date: 2026-07-13
 - Flux de travail pratique : préparez la voix source, générez la narration dans Seed Audio, fixez la durée cible, construisez le storyboard autour de cette durée, créez les textes et mouvements graphiques de soutien, rendez la vidéo, puis mixez narration, musique, effets et sous-titres dans la sortie finale.
 - Points de vigilance : Le post prouve la forme du workflow et la chaîne d'outils, mais ne publie pas les prompts exacts ni les réglages de nœuds. Traitez-le comme un modèle de production transférable, pas comme un cas de reproduction de prompts.
 
-[![Cas 14 video preview](../../media/cases/case-14.jpg)](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-14.html)
+[![Cas 14 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-14.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-14.mp4)
 
 [Ouvrir la page de lecture vidéo](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-14.html)
 
@@ -326,7 +326,7 @@ Type: Tutorial | Date: 2026-07-16
 - Flux de travail pratique : donnez la vidéo source à l'agent, demandez le changement de ton, laissez-le analyser le clip et écrire le nouveau script, générez la voix off de remplacement avec Seed Audio, reconstruisez ou étendez les visuels, puis vérifiez séparément le pacing et la musique.
 - Points de vigilance : L'auteur précise que le pacing et le tempo demandent encore du travail, que la texture visuelle dépend toujours du choix du modèle et que la tentative musicale a échoué dans ElevenLabs. Traitez cela comme un workflow d'évaluation qui exige encore une revue manuelle.
 
-[![Cas 15 video preview](../../media/cases/case-15.jpg)](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-15.html)
+[![Cas 15 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-15.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-15.mp4)
 
 [Ouvrir la page de lecture vidéo](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-15.html)
 
@@ -344,7 +344,7 @@ Type: Evaluation | Date: 2026-07-14
 - Flux de travail pratique : chargez Scenario MCP dans Codex ou GPT 5.6, importez le portrait, lancez le prompt public, maintenez l’identité du visage sur au moins dix scènes Seedance, puis laissez l’agent combiner narration et musique Seed Audio avec des title cards rétro.
 - Points de vigilance : la source prouve le schéma d’orchestration et la frontière du prompt, mais ne publie ni les retries intermédiaires ni les edits manuels. Traitez cela comme un workflow d’intégration, pas comme une promesse de one-click garanti.
 
-![Cas 16 media](../../media/cases/case-16.jpg)
+![Cas 16 media](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-16.jpg)
 
 Type: Integration | Date: 2026-07-17
 
@@ -360,7 +360,7 @@ Type: Integration | Date: 2026-07-17
 - Flux de travail pratique : créez des character sheets en 4K, transformez chaque plan en still avant de l’animer dans Seedance, écrivez les prompts de clip en beats caméra-action-lumière, alignez le cut final sur les timestamps musicaux, puis utilisez Seed Audio pour les trous de narration et les accents sonores.
 - Points de vigilance : le thread publie la structure du prompt et la séquence, mais ne partage ni prompt Seed Audio réutilisable ni comparaison contrôlée avec d’autres stacks audio.
 
-[![Cas 17 video preview](../../media/cases/case-17.jpg)](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-17.html)
+[![Cas 17 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-17.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-17.mp4)
 
 [Ouvrir la page de lecture vidéo](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-17.html)
 
@@ -378,7 +378,7 @@ Type: Tutorial | Date: 2026-07-17
 - Flux de travail pratique : concevez une image clé dans Krea 2, utilisez-la comme ancre visuelle pour générer de courts clips dans Seedance, gardez un text prompting léger, laissez Seed Audio porter la musique et terminez le rythme dans CapCut.
 - Points de vigilance : le post prouve un pattern de production compact à deux images, mais ne partage ni les prompts exacts ni la nécessité éventuelle d’un nettoyage supplémentaire entre les plans.
 
-[![Cas 18 video preview](../../media/cases/case-18.jpg)](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-18.html)
+[![Cas 18 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-18.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-18.mp4)
 
 [Ouvrir la page de lecture vidéo](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-18.html)
 
@@ -396,7 +396,7 @@ Type: Demo | Date: 2026-07-16
 - Flux de travail pratique : exportez un clip terminé, conservez une version audio de base, refaites uniquement la piste vocale avec Seed Audio sur un second passage, puis comparez les deux versions sur l’expressivité, l’accent et une ressemblance trop forte avec l’acteur d’origine.
 - Points de vigilance : il s’agit d’une évaluation qualitative d’un seul créateur, sans prompt public, audio de référence ni benchmark chiffré. Traitez-la comme une méthode de comparaison, pas comme un classement définitif.
 
-[![Cas 19 video preview](../../media/cases/case-19.jpg)](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-19.html)
+[![Cas 19 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-19.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-19.mp4)
 
 [Ouvrir la page de lecture vidéo](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-19.html)
 
@@ -414,7 +414,7 @@ Type: Evaluation | Date: 2026-07-20
 - Flux de travail pratique : rédigez une description compacte qui couvre le son de la pièce, l’ambiance, le comportement des personnages et le dialogue, générez d’abord la performance audio complète, puis associez cet audio finalisé à des images ou à des stills de personnages avant de demander au modèle vidéo d’animer la scène.
 - Points de vigilance : plus tard dans le fil public, le créateur précise qu’il a branché une bibliothèque de voix privée dans son propre studio. Il faut donc conserver uniquement le schéma public audio-first et ne pas supposer que cette même pile privée de voix ou la même qualité de lip-sync soit disponible partout.
 
-[![Cas 20 video preview](../../media/cases/case-20.jpg)](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-20.html)
+[![Cas 20 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-20.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-20.mp4)
 
 [Ouvrir la page de lecture vidéo](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-20.html)
 
@@ -432,7 +432,7 @@ Type: Tutorial | Date: 2026-07-20
 - Flux de travail pratique : avant de construire un flux plus long en arabe, lancez un seul test court de dialogue ou de voiceover, vérifiez si la parole générée est réellement intelligible, puis arrêtez tôt si le résultat s’effondre au lieu de perdre du temps en vidéo ou en montage en aval.
 - Points de vigilance : le fil public n’ajoute qu’un prompt exact et une vidéo de résultat. Il faut donc conserver uniquement cette limite visible et cette frontière de prompt, sans en déduire un benchmark arabe plus large ni des détails de configuration cachés.
 
-[![Cas 21 video preview](../../media/cases/case-21.jpg)](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-21.html)
+[![Cas 21 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-21.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-21.mp4)
 
 [Ouvrir la page de lecture vidéo](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-21.html)
 
