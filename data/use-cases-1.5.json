@@ -1,0 +1,61 @@
+{
+  "model": "Seed Audio 1.5",
+  "cases": [
+    {
+      "number": 1,
+      "title": "Generate a first clip in ComfyUI",
+      "takeaway": "Connect the Seed Audio 1.5 node to an audio preview and start with one spoken line.",
+      "notes": "The BytePlus integration documents a text-to-audio run and explains how to switch to reference inputs, video translation, or stem separation.",
+      "source_url": "https://github.com/byteplus-sa/ComfyUI-BytePlus-ModelArk/releases/tag/v0.13.0",
+      "author": "byteplus-sa",
+      "author_url": "https://github.com/byteplus-sa",
+      "type": "Integration",
+      "date": "2026-11-26",
+      "date_basis": "published",
+      "category": "scene-audio",
+      "source_media": []
+    },
+    {
+      "number": 2,
+      "title": "Direct a coastal soundscape in Pippit",
+      "takeaway": "Give the waves, wind, and music distinct priorities in the same brief.",
+      "notes": "Pippit publishes a playable coastal scene and a prompt that keeps waves in the foreground while the score stays restrained.",
+      "source_url": "https://www.pippit.ai/tools/seed-audio-1-5-cinematic",
+      "author": "Pippit",
+      "author_url": "https://www.pippit.ai/",
+      "type": "Demo",
+      "date": "2026-11-28",
+      "date_basis": "observed",
+      "category": "scene-audio",
+      "source_media": [
+        {
+          "label": "coast",
+          "url": "https://p16-seeyou-useast5.capcutcdn-us.com/tos-useast5-i-2zwwjm3azk-tx/c13196fe2d6e48f38ff14acc609e0ad8~tplv-2zwwjm3azk-image.image"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Review dubbing and timed ad audio",
+      "takeaway": "Compare a dubbed scene and a timed ad to hear how voices, effects and music are cued.",
+      "notes": "Popcraft hosts two showcase outputs. The dubbed clip labels the sound layers on screen, and the ad illustrates how multiple voices and effects can follow a timeline.",
+      "source_url": "https://popcraft.ai/models/seed-audio-1-5",
+      "author": "Popcraft",
+      "author_url": "https://popcraft.ai/",
+      "type": "Demo",
+      "date": "2026-11-28",
+      "date_basis": "observed",
+      "category": "scene-audio",
+      "source_media": [
+        {
+          "label": "video",
+          "url": "https://cdn.popcraft.ai/static/models/seed-audio-1-5/assets/dubbing-example.mp4"
+        },
+        {
+          "label": "audio",
+          "url": "https://cdn.popcraft.ai/static/models/seed-audio-1-5/assets/timestamp-example.mp3"
+        }
+      ]
+    }
+  ]
+}

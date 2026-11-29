@@ -6,8 +6,12 @@ from __future__ import annotations
 import json
 import html
 import re
+import sys
 from pathlib import Path
 from urllib.parse import quote
+
+sys.dont_write_bytecode = True
+from build_seed_audio_1_5 import HISTORY, load_data, render_archive, render_homepage
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -18,16 +22,8 @@ VOICE_SOURCES = VOICE_DATA["voices"]
 VOICE_DOCS_URL = VOICE_DATA["metadata"]["source_doc_url"]
 CAMPAIGN = "awesome-seed-audio-1.0-usecases"
 MODEL_DETAIL_BASE = "https://evolink.ai/seed-audio-1-0"
-KEYS_BASE = "https://evolink.ai/dashboard/keys"
-NPM_PACKAGE_BASE = "https://www.npmjs.com/package/evolink-seed-audio"
-API_ENDPOINT = "https://api.evolink.ai/v1/audios/generations"
-BANNER_R2_URL = "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo/Awesome-Seed-Audio-1.0-Guide-and-Usecases/images/en.png"
-REPO_OWNER = "Evolink-AI"
-REPO_NAME = "Awesome-Seed-Audio-1.0-Guide-and-Usecases"
-REPO_MEDIA_PAGE_BASE = f"https://github.com/{REPO_OWNER}/{REPO_NAME}/blob/main"
-PAGES_PLAYER_BASE = f"https://evolink-ai.github.io/{REPO_NAME}/docs/player"
-
-
+REPOSITORY_URL = "https://github.com/Evolink-AI/Awesome-Seed-Audio-1.0-Guide-and-Usecases"
+PAGES_PLAYER_BASE = "https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player"
 def utm_url(base_url: str, medium: str, content: str) -> str:
     separator = "&" if "?" in base_url else "?"
     return f"{base_url}{separator}utm_source=github&utm_medium={medium}&utm_campaign={CAMPAIGN}&utm_content={content}"
@@ -64,9 +60,6 @@ UI = {
         "note_2": "The collection favors concrete workflow evidence over hype: demos, setup notes, provider launches, hands-on evaluations, and clearly stated limitations.",
         "links": "[Update log](docs/update-log.md) | [Maintenance guide](docs/maintenance.md) | [Case label audit](docs/case-label-audit.md) | [Case data](data/use-cases.json)",
         "api_h": "Quick API Access",
-        "api_1": "Use Seed-Audio 1.0 through the EvoLink audio generation API. Get an API key from [EvoLink]({url}), then set it as `EVOLINK_API_KEY` before running the request.",
-        "api_2": "The response creates an async task. Poll `GET /v1/tasks/{task_id}` until the task reaches `completed`, `failed`, or `cancelled`.",
-        "api_3": "Read the companion API and skill repo: [doubao-seed-audio-api-skill](https://github.com/EvoLinkAI/doubao-seed-audio-api-skill).",
         "menu": "Menu",
         "section": "Section",
         "cases": "Cases",
@@ -98,9 +91,6 @@ UI = {
         "note_2": "本仓库优先收录具体工作流证据，而不是纯宣传：演示、设置说明、服务商发布、上手评估和明确限制。",
         "links": "[更新日志](docs/update-log.md) | [维护指南](docs/maintenance.md) | [案例标注审计](docs/case-label-audit.md) | [案例数据](data/use-cases.json)",
         "api_h": "API 快速访问",
-        "api_1": "通过 EvoLink 音频生成 API 使用 Seed-Audio 1.0。先在 [EvoLink]({url}) 获取 API key，然后在请求前设置 `EVOLINK_API_KEY`。",
-        "api_2": "响应会创建一个异步任务。轮询 `GET /v1/tasks/{task_id}`，直到状态变为 `completed`、`failed` 或 `cancelled`。",
-        "api_3": "配套 API 与 skill 仓库：[doubao-seed-audio-api-skill](https://github.com/EvoLinkAI/doubao-seed-audio-api-skill)。",
         "menu": "目录",
         "section": "章节",
         "cases": "案例",
@@ -132,9 +122,6 @@ UI = {
         "note_2": "本倉庫優先收錄具體工作流證據，而不是純宣傳：演示、設定說明、服務商發布、上手評估和明確限制。",
         "links": "[更新日誌](docs/update-log.md) | [維護指南](docs/maintenance.md) | [案例標註審計](docs/case-label-audit.md) | [案例資料](data/use-cases.json)",
         "api_h": "API 快速存取",
-        "api_1": "透過 EvoLink 音訊生成 API 使用 Seed-Audio 1.0。先在 [EvoLink]({url}) 取得 API key，然後在請求前設定 `EVOLINK_API_KEY`。",
-        "api_2": "回應會建立一個非同步任務。輪詢 `GET /v1/tasks/{task_id}`，直到狀態變為 `completed`、`failed` 或 `cancelled`。",
-        "api_3": "配套 API 與 skill 倉庫：[doubao-seed-audio-api-skill](https://github.com/EvoLinkAI/doubao-seed-audio-api-skill)。",
         "menu": "目錄",
         "section": "章節",
         "cases": "案例",
@@ -170,9 +157,6 @@ UI.update(
             "note_2": "このコレクションは宣伝文句ではなく、デモ、設定メモ、プロバイダー公開、実使用評価、明示された制約などの具体的証拠を重視します。",
             "links": "[更新ログ](docs/update-log.md) | [メンテナンスガイド](docs/maintenance.md) | [ケースラベル監査](docs/case-label-audit.md) | [ケースデータ](data/use-cases.json)",
             "api_h": "API クイックアクセス",
-            "api_1": "EvoLink の音声生成 API から Seed-Audio 1.0 を使用できます。[EvoLink]({url}) で API key を取得し、リクエスト前に `EVOLINK_API_KEY` を設定してください。",
-            "api_2": "レスポンスは非同期タスクを作成します。`GET /v1/tasks/{task_id}` をポーリングし、状態が `completed`、`failed`、または `cancelled` になるまで待ちます。",
-            "api_3": "関連 API・skill リポジトリ：[doubao-seed-audio-api-skill](https://github.com/EvoLinkAI/doubao-seed-audio-api-skill)。",
             "menu": "メニュー",
             "section": "セクション",
             "cases": "ケース",
@@ -203,9 +187,6 @@ UI.update(
             "note_2": "이 컬렉션은 과장보다 데모, 설정 노트, 제공자 출시, 실제 평가, 명확한 한계 같은 구체적 증거를 우선합니다.",
             "links": "[업데이트 로그](docs/update-log.md) | [유지관리 가이드](docs/maintenance.md) | [사례 라벨 감사](docs/case-label-audit.md) | [사례 데이터](data/use-cases.json)",
             "api_h": "빠른 API 접근",
-            "api_1": "EvoLink 오디오 생성 API로 Seed-Audio 1.0을 사용할 수 있습니다. [EvoLink]({url})에서 API key를 받은 뒤 요청 전에 `EVOLINK_API_KEY`를 설정하세요.",
-            "api_2": "응답은 비동기 작업을 생성합니다. 상태가 `completed`, `failed`, `cancelled` 중 하나가 될 때까지 `GET /v1/tasks/{task_id}`를 폴링하세요.",
-            "api_3": "관련 API 및 skill 저장소: [doubao-seed-audio-api-skill](https://github.com/EvoLinkAI/doubao-seed-audio-api-skill).",
             "menu": "메뉴",
             "section": "섹션",
             "cases": "사례",
@@ -224,12 +205,12 @@ UI.update(
 )
 
 for key, values in {
-    "es": ("Casos de uso de Seed-Audio 1.0: narración, audio drama, voces de referencia y video con audio primero", "Introducción", "Repositorio de casos de uso de alta señal para Seed-Audio 1.0.", "Recopilamos casos reales, flujos de creadores, integraciones, evaluaciones y límites prácticos de Seed-Audio 1.0 a partir de fuentes públicas de X/Twitter y documentación de EvoLink.", "Este README en español conserva enlaces de fuente, atribución y anclas, y traduce el texto visible para el lector.", "Probar Seed-Audio 1.0 en EvoLink", "Resumen", "Seleccionamos {n} casos de Seed-Audio 1.0 a partir de {sample} publicaciones recientes aceptadas de X/Twitter.", "Cubre: {categories}.", "Cada caso incluye fuente original, atribución del creador, conclusión de uso, tipo de evidencia y fecha de publicación.", "Usa este repositorio para encontrar flujos reales, comparar fortalezas y límites, descubrir rutas de proveedor y llevar la implementación a EvoLink.", "Los README localizados conservan el mismo orden de casos, enlaces, anclas y atribución que la fuente inglesa.", "La colección prioriza evidencia concreta sobre hype: demos, notas de configuración, lanzamientos de proveedores, evaluaciones prácticas y límites claros.", "[Registro de cambios](docs/update-log.md) | [Guía de mantenimiento](docs/maintenance.md) | [Datos de casos](data/use-cases.json)", "Acceso rápido a la API", "Usa Seed-Audio 1.0 mediante la API de generación de audio de EvoLink. Obtén una API key en [EvoLink]({url}) y configura `EVOLINK_API_KEY` antes de enviar la solicitud.", "La respuesta crea una tarea asíncrona. Consulta `GET /v1/tasks/{task_id}` hasta que el estado sea `completed`, `failed` o `cancelled`.", "Repositorio complementario de API y skill: [doubao-seed-audio-api-skill](https://github.com/EvoLinkAI/doubao-seed-audio-api-skill).", "Menú", "Sección", "Casos", "Caso", "Qué muestra", "Tipo", "Fecha", "Agradecimientos", "Créditos y política de correcciones", "Este repositorio enlaza publicaciones públicas de creadores y proveedores en cada caso. La fuente pública aparece en el encabezado del caso.", "Se aceptan correcciones si una fuente deja de funcionar, la atribución es incorrecta o una afirmación no está respaldada por el enlace.", "Usa este caso para evaluar: {title}.", "Este caso proviene de una fuente pública de X/Twitter y sirve como evidencia para este escenario de uso. El enlace de origen y el perfil del autor se conservan en el encabezado."),
-    "pt": ("Casos de uso do Seed-Audio 1.0: narração, áudio drama, vozes de referência e vídeo guiado por áudio", "Introdução", "Repositório de casos de uso de alto sinal para Seed-Audio 1.0.", "Reunimos casos reais, fluxos de criadores, integrações, avaliações e limites práticos do Seed-Audio 1.0 a partir de fontes públicas do X/Twitter e da documentação da EvoLink.", "Este README em português preserva links de fonte, atribuição e âncoras, enquanto traduz o texto visível ao leitor.", "Testar Seed-Audio 1.0 na EvoLink", "Visão geral", "Selecionamos {n} casos de Seed-Audio 1.0 a partir de {sample} publicações recentes aceitas do X/Twitter.", "Abrange: {categories}.", "Cada caso inclui fonte original, atribuição do criador, conclusão de uso, tipo de evidência e data de publicação.", "Use este repositório para encontrar fluxos reais, comparar forças e limites, descobrir rotas de provedores e levar a implementação para a EvoLink.", "Os READMEs localizados preservam a mesma ordem de casos, links, âncoras e atribuição da fonte em inglês.", "A coleção prioriza evidência concreta em vez de hype: demos, notas de configuração, lançamentos de provedores, avaliações práticas e limites claros.", "[Registro de atualizações](docs/update-log.md) | [Guia de manutenção](docs/maintenance.md) | [Dados dos casos](data/use-cases.json)", "Acesso rápido à API", "Use o Seed-Audio 1.0 pela API de geração de áudio da EvoLink. Obtenha uma API key na [EvoLink]({url}) e configure `EVOLINK_API_KEY` antes da requisição.", "A resposta cria uma tarefa assíncrona. Consulte `GET /v1/tasks/{task_id}` até que o estado seja `completed`, `failed` ou `cancelled`.", "Repositório complementar de API e skill: [doubao-seed-audio-api-skill](https://github.com/EvoLinkAI/doubao-seed-audio-api-skill).", "Menu", "Seção", "Casos", "Caso", "O que mostra", "Tipo", "Data", "Agradecimentos", "Créditos e política de correções", "Este repositório aponta para publicações públicas de criadores e provedores em cada caso. A fonte pública aparece no título do caso.", "Correções são bem-vindas quando um link quebra, a atribuição está errada ou uma afirmação não é sustentada pela fonte.", "Use este caso para avaliar: {title}.", "Este caso vem de uma fonte pública do X/Twitter e serve como evidência para este cenário de uso. O link de origem e o perfil do autor permanecem no título."),
-    "de": ("Seed-Audio 1.0 Anwendungsfälle: Narration, Audio-Drama, Referenzstimmen und Audio-First-Video", "Einführung", "Ein kuratiertes Repository mit belastbaren Seed-Audio 1.0 Anwendungsfällen.", "Wir sammeln reale Anwendungsfälle, Creator-Workflows, Integrationen, Bewertungen und praktische Grenzen aus öffentlichen X/Twitter-Quellen und EvoLink-Dokumentation.", "Diese deutsche README behält Quellenlinks, Attribution und Anker bei und übersetzt den sichtbaren Lesetext.", "Seed-Audio 1.0 auf EvoLink testen", "Überblick", "Aus {sample} akzeptierten aktuellen X/Twitter-Beiträgen wurden {n} Seed-Audio 1.0 Fälle ausgewählt.", "Abgedeckte Bereiche: {categories}.", "Jeder Fall enthält Originalquelle, Creator-Attribution, Nutzungserkenntnis, Evidenztyp und Veröffentlichungsdatum.", "Nutze dieses Repository, um reale Workflows zu finden, Stärken und Grenzen zu vergleichen, Provider-Routen zu entdecken und Implementierung zu EvoLink zu führen.", "Lokalisierte READMEs behalten dieselbe Fallreihenfolge, Links, Anker und Attribution wie die englische Quelle.", "Die Sammlung priorisiert konkrete Workflow-Evidenz statt Hype: Demos, Setup-Notizen, Provider-Launches, praktische Bewertungen und klare Grenzen.", "[Update-Log](docs/update-log.md) | [Wartungsleitfaden](docs/maintenance.md) | [Falldaten](data/use-cases.json)", "Schneller API-Zugang", "Verwende Seed-Audio 1.0 über die Audio-Generierungs-API von EvoLink. Hole einen API key bei [EvoLink]({url}) und setze vor der Anfrage `EVOLINK_API_KEY`.", "Die Antwort erstellt eine asynchrone Aufgabe. Frage `GET /v1/tasks/{task_id}` ab, bis der Status `completed`, `failed` oder `cancelled` ist.", "Begleitendes API- und Skill-Repository: [doubao-seed-audio-api-skill](https://github.com/EvoLinkAI/doubao-seed-audio-api-skill).", "Menü", "Abschnitt", "Fälle", "Fall", "Was er zeigt", "Typ", "Datum", "Danksagung", "Credits und Korrekturrichtlinie", "Dieses Repository verlinkt öffentliche Creator- und Provider-Beiträge auf Fallebene. Die öffentliche Quelle steht in jeder Fallüberschrift.", "Korrekturen sind willkommen, wenn ein Link defekt ist, Attribution falsch ist oder eine Aussage nicht durch die Quelle gestützt wird.", "Nutze diesen Fall zur Bewertung von: {title}.", "Dieser Fall stammt aus einer öffentlichen X/Twitter-Quelle und dient als Evidenz für dieses Nutzungsszenario. Quellenlink und Autorprofil bleiben in der Überschrift erhalten."),
-    "fr": ("Cas d'utilisation de Seed-Audio 1.0 : narration, fiction audio, voix de référence et vidéo pilotée par l'audio", "Introduction", "Dépôt de cas d'utilisation à fort signal pour Seed-Audio 1.0.", "Nous rassemblons des cas réels, workflows de créateurs, intégrations, évaluations et limites pratiques à partir de sources publiques X/Twitter et de la documentation EvoLink.", "Ce README français conserve les liens de source, l'attribution et les ancres, tout en traduisant le texte visible.", "Essayer Seed-Audio 1.0 sur EvoLink", "Aperçu", "{n} cas Seed-Audio 1.0 ont été sélectionnés à partir de {sample} publications X/Twitter récentes acceptées.", "Couvre : {categories}.", "Chaque cas inclut la source originale, l'attribution du créateur, le point d'usage, le type de preuve et la date de publication.", "Utilisez ce dépôt pour trouver des workflows réels, comparer forces et limites, découvrir les routes de fournisseurs et orienter l'implémentation vers EvoLink.", "Les README localisés conservent le même ordre de cas, liens, ancres et attributions que la source anglaise.", "La collection privilégie les preuves concrètes plutôt que le buzz : démos, notes de configuration, lancements de fournisseurs, évaluations pratiques et limites explicites.", "[Journal des mises à jour](docs/update-log.md) | [Guide de maintenance](docs/maintenance.md) | [Données des cas](data/use-cases.json)", "Accès rapide à l'API", "Utilisez Seed-Audio 1.0 via l'API de génération audio d'EvoLink. Obtenez une API key sur [EvoLink]({url}), puis définissez `EVOLINK_API_KEY` avant la requête.", "La réponse crée une tâche asynchrone. Interrogez `GET /v1/tasks/{task_id}` jusqu'à l'état `completed`, `failed` ou `cancelled`.", "Dépôt API et skill associé : [doubao-seed-audio-api-skill](https://github.com/EvoLinkAI/doubao-seed-audio-api-skill).", "Menu", "Section", "Cas", "Cas", "Ce qu'il montre", "Type", "Date", "Remerciements", "Crédits et politique de correction", "Ce dépôt relie les publications publiques de créateurs et de fournisseurs au niveau de chaque cas. La source publique est indiquée dans chaque titre.", "Les corrections sont bienvenues lorsqu'un lien est cassé, une attribution est erronée ou une affirmation n'est pas soutenue par la source.", "Utilisez ce cas pour évaluer : {title}.", "Ce cas provient d'une source publique X/Twitter et sert de preuve pour ce scénario d'usage. Le lien source et le profil de l'auteur restent dans le titre."),
-    "tr": ("Seed-Audio 1.0 Kullanım Örnekleri: anlatım, sesli drama, referans sesler ve ses öncelikli video", "Giriş", "Seed-Audio 1.0 için yüksek sinyalli kullanım örnekleri deposu.", "Açık X/Twitter kaynakları ve EvoLink belgelerine dayanarak gerçek kullanım örneklerini, üretici iş akışlarını, entegrasyonları, değerlendirmeleri ve pratik sınırları topluyoruz.", "Bu Türkçe README kaynak bağlantılarını, atıfları ve ankrajları korur; kullanıcıya görünen açıklama metnini çevirir.", "Seed-Audio 1.0'ı EvoLink'te dene", "Genel bakış", "Yakın tarihli kabul edilmiş {sample} X/Twitter gönderisinden {n} Seed-Audio 1.0 vakası seçildi.", "Kapsam: {categories}.", "Her vaka özgün kaynak, üretici atfı, kullanım sonucu, kanıt türü ve yayın tarihi içerir.", "Bu repoyu gerçek iş akışlarını bulmak, güçlü ve zayıf yönleri karşılaştırmak, sağlayıcı yollarını keşfetmek ve uygulamayı EvoLink'e yönlendirmek için kullanın.", "Yerelleştirilmiş README dosyaları İngilizce kaynakla aynı vaka sırasını, bağlantıları, ankrajları ve atıfları korur.", "Koleksiyon abartı yerine somut iş akışı kanıtlarını önceler: demolar, kurulum notları, sağlayıcı duyuruları, pratik değerlendirmeler ve açık sınırlar.", "[Güncelleme günlüğü](docs/update-log.md) | [Bakım rehberi](docs/maintenance.md) | [Vaka verisi](data/use-cases.json)", "Hızlı API erişimi", "Seed-Audio 1.0'ı EvoLink ses üretim API'si üzerinden kullanın. [EvoLink]({url}) üzerinden API key alın ve isteği göndermeden önce `EVOLINK_API_KEY` ayarlayın.", "Yanıt asenkron bir görev oluşturur. Durum `completed`, `failed` veya `cancelled` olana kadar `GET /v1/tasks/{task_id}` adresini yoklayın.", "Eşlik eden API ve skill deposu: [doubao-seed-audio-api-skill](https://github.com/EvoLinkAI/doubao-seed-audio-api-skill).", "Menü", "Bölüm", "Vakalar", "Vaka", "Neyi gösterir", "Tür", "Tarih", "Teşekkür", "Atıflar ve düzeltme politikası", "Bu repo, her vaka düzeyinde herkese açık üretici ve sağlayıcı gönderilerine bağlantı verir. Kamu kaynağı her vaka başlığında yer alır.", "Kaynak bağlantısı bozulduğunda, atıf yanlış olduğunda veya bir iddia bağlantılı kaynakça desteklenmediğinde düzeltmeler memnuniyetle karşılanır.", "Bu vakayı şunu değerlendirmek için kullanın: {title}.", "Bu vaka herkese açık bir X/Twitter kaynağından seçilmiştir ve bu kullanım senaryosu için kanıt olarak kullanılabilir. Kaynak bağlantısı ve yazar profili başlıkta korunur."),
-    "ru": ("Варианты использования Seed-Audio 1.0: озвучка, аудиодрама, референсные голоса и видео от аудио", "Введение", "Репозиторий с проверенными вариантами использования Seed-Audio 1.0.", "Мы собираем реальные кейсы, рабочие процессы авторов, интеграции, оценки и практические ограничения на основе публичных источников X/Twitter и документации EvoLink.", "Этот русский README сохраняет ссылки на источники, атрибуцию и якоря, а пользовательский текст переведен.", "Попробовать Seed-Audio 1.0 на EvoLink", "Обзор", "Из {sample} принятых недавних публикаций X/Twitter выбрано {n} кейсов Seed-Audio 1.0.", "Охват: {categories}.", "Каждый кейс содержит исходный источник, атрибуцию автора, вывод по применению, тип доказательства и дату публикации.", "Используйте репозиторий, чтобы находить реальные рабочие процессы, сравнивать сильные стороны и ограничения, находить маршруты провайдеров и переходить к реализации через EvoLink.", "Локализованные README сохраняют тот же порядок кейсов, ссылки, якоря и атрибуцию, что и английский источник.", "Коллекция отдает приоритет конкретным доказательствам вместо хайпа: демо, заметкам по настройке, запускам провайдеров, практическим оценкам и явным ограничениям.", "[Журнал обновлений](docs/update-log.md) | [Руководство по поддержке](docs/maintenance.md) | [Данные кейсов](data/use-cases.json)", "Быстрый доступ к API", "Используйте Seed-Audio 1.0 через API генерации аудио EvoLink. Получите API key на [EvoLink]({url}), затем задайте `EVOLINK_API_KEY` перед запросом.", "Ответ создает асинхронную задачу. Опрашивайте `GET /v1/tasks/{task_id}`, пока статус не станет `completed`, `failed` или `cancelled`.", "Связанный репозиторий API и skill: [doubao-seed-audio-api-skill](https://github.com/EvoLinkAI/doubao-seed-audio-api-skill).", "Меню", "Раздел", "Кейсы", "Кейс", "Что показывает", "Тип", "Дата", "Благодарности", "Кредиты и политика исправлений", "Этот репозиторий ссылается на публичные публикации авторов и провайдеров на уровне каждого кейса. Публичный источник указан в заголовке кейса.", "Исправления приветствуются, если ссылка сломана, атрибуция неверна или утверждение не подтверждается источником.", "Используйте этот кейс для оценки: {title}.", "Этот кейс выбран из публичного источника X/Twitter и подходит как доказательство для данного сценария. Ссылка на источник и профиль автора сохранены в заголовке."),
+    'es': ('Casos de uso de Seed-Audio 1.0: narración, audio drama, voces de referencia y video con audio primero', 'Introducción', 'Repositorio de casos de uso de alta señal para Seed-Audio 1.0.', 'Recopilamos casos reales, flujos de creadores, integraciones, evaluaciones y límites prácticos de Seed-Audio 1.0 a partir de fuentes públicas de X/Twitter y documentación de EvoLink.', 'Este README en español conserva enlaces de fuente, atribución y anclas, y traduce el texto visible para el lector.', 'Probar Seed-Audio 1.0 en EvoLink', 'Resumen', 'Seleccionamos {n} casos de Seed-Audio 1.0 a partir de {sample} publicaciones recientes aceptadas de X/Twitter.', 'Cubre: {categories}.', 'Cada caso incluye fuente original, atribución del creador, conclusión de uso, tipo de evidencia y fecha de publicación.', 'Usa este repositorio para encontrar flujos reales, comparar fortalezas y límites, descubrir rutas de proveedor y llevar la implementación a EvoLink.', 'Los README localizados conservan el mismo orden de casos, enlaces, anclas y atribución que la fuente inglesa.', 'La colección prioriza evidencia concreta sobre hype: demos, notas de configuración, lanzamientos de proveedores, evaluaciones prácticas y límites claros.', '[Registro de cambios](docs/update-log.md) | [Guía de mantenimiento](docs/maintenance.md) | [Datos de casos](data/use-cases.json)', 'Acceso rápido a la API', 'Menú', 'Sección', 'Casos', 'Caso', 'Qué muestra', 'Tipo', 'Fecha', 'Agradecimientos', 'Créditos y política de correcciones', 'Este repositorio enlaza publicaciones públicas de creadores y proveedores en cada caso. La fuente pública aparece en el encabezado del caso.', 'Se aceptan correcciones si una fuente deja de funcionar, la atribución es incorrecta o una afirmación no está respaldada por el enlace.', 'Usa este caso para evaluar: {title}.', 'Este caso proviene de una fuente pública de X/Twitter y sirve como evidencia para este escenario de uso. El enlace de origen y el perfil del autor se conservan en el encabezado.'),
+    'pt': ('Casos de uso do Seed-Audio 1.0: narração, áudio drama, vozes de referência e vídeo guiado por áudio', 'Introdução', 'Repositório de casos de uso de alto sinal para Seed-Audio 1.0.', 'Reunimos casos reais, fluxos de criadores, integrações, avaliações e limites práticos do Seed-Audio 1.0 a partir de fontes públicas do X/Twitter e da documentação da EvoLink.', 'Este README em português preserva links de fonte, atribuição e âncoras, enquanto traduz o texto visível ao leitor.', 'Testar Seed-Audio 1.0 na EvoLink', 'Visão geral', 'Selecionamos {n} casos de Seed-Audio 1.0 a partir de {sample} publicações recentes aceitas do X/Twitter.', 'Abrange: {categories}.', 'Cada caso inclui fonte original, atribuição do criador, conclusão de uso, tipo de evidência e data de publicação.', 'Use este repositório para encontrar fluxos reais, comparar forças e limites, descobrir rotas de provedores e levar a implementação para a EvoLink.', 'Os READMEs localizados preservam a mesma ordem de casos, links, âncoras e atribuição da fonte em inglês.', 'A coleção prioriza evidência concreta em vez de hype: demos, notas de configuração, lançamentos de provedores, avaliações práticas e limites claros.', '[Registro de atualizações](docs/update-log.md) | [Guia de manutenção](docs/maintenance.md) | [Dados dos casos](data/use-cases.json)', 'Acesso rápido à API', 'Menu', 'Seção', 'Casos', 'Caso', 'O que mostra', 'Tipo', 'Data', 'Agradecimentos', 'Créditos e política de correções', 'Este repositório aponta para publicações públicas de criadores e provedores em cada caso. A fonte pública aparece no título do caso.', 'Correções são bem-vindas quando um link quebra, a atribuição está errada ou uma afirmação não é sustentada pela fonte.', 'Use este caso para avaliar: {title}.', 'Este caso vem de uma fonte pública do X/Twitter e serve como evidência para este cenário de uso. O link de origem e o perfil do autor permanecem no título.'),
+    'de': ('Seed-Audio 1.0 Anwendungsfälle: Narration, Audio-Drama, Referenzstimmen und Audio-First-Video', 'Einführung', 'Ein kuratiertes Repository mit belastbaren Seed-Audio 1.0 Anwendungsfällen.', 'Wir sammeln reale Anwendungsfälle, Creator-Workflows, Integrationen, Bewertungen und praktische Grenzen aus öffentlichen X/Twitter-Quellen und EvoLink-Dokumentation.', 'Diese deutsche README behält Quellenlinks, Attribution und Anker bei und übersetzt den sichtbaren Lesetext.', 'Seed-Audio 1.0 auf EvoLink testen', 'Überblick', 'Aus {sample} akzeptierten aktuellen X/Twitter-Beiträgen wurden {n} Seed-Audio 1.0 Fälle ausgewählt.', 'Abgedeckte Bereiche: {categories}.', 'Jeder Fall enthält Originalquelle, Creator-Attribution, Nutzungserkenntnis, Evidenztyp und Veröffentlichungsdatum.', 'Nutze dieses Repository, um reale Workflows zu finden, Stärken und Grenzen zu vergleichen, Provider-Routen zu entdecken und Implementierung zu EvoLink zu führen.', 'Lokalisierte READMEs behalten dieselbe Fallreihenfolge, Links, Anker und Attribution wie die englische Quelle.', 'Die Sammlung priorisiert konkrete Workflow-Evidenz statt Hype: Demos, Setup-Notizen, Provider-Launches, praktische Bewertungen und klare Grenzen.', '[Update-Log](docs/update-log.md) | [Wartungsleitfaden](docs/maintenance.md) | [Falldaten](data/use-cases.json)', 'Schneller API-Zugang', 'Menü', 'Abschnitt', 'Fälle', 'Fall', 'Was er zeigt', 'Typ', 'Datum', 'Danksagung', 'Credits und Korrekturrichtlinie', 'Dieses Repository verlinkt öffentliche Creator- und Provider-Beiträge auf Fallebene. Die öffentliche Quelle steht in jeder Fallüberschrift.', 'Korrekturen sind willkommen, wenn ein Link defekt ist, Attribution falsch ist oder eine Aussage nicht durch die Quelle gestützt wird.', 'Nutze diesen Fall zur Bewertung von: {title}.', 'Dieser Fall stammt aus einer öffentlichen X/Twitter-Quelle und dient als Evidenz für dieses Nutzungsszenario. Quellenlink und Autorprofil bleiben in der Überschrift erhalten.'),
+    'fr': ("Cas d'utilisation de Seed-Audio 1.0 : narration, fiction audio, voix de référence et vidéo pilotée par l'audio", 'Introduction', "Dépôt de cas d'utilisation à fort signal pour Seed-Audio 1.0.", 'Nous rassemblons des cas réels, workflows de créateurs, intégrations, évaluations et limites pratiques à partir de sources publiques X/Twitter et de la documentation EvoLink.', "Ce README français conserve les liens de source, l'attribution et les ancres, tout en traduisant le texte visible.", 'Essayer Seed-Audio 1.0 sur EvoLink', 'Aperçu', '{n} cas Seed-Audio 1.0 ont été sélectionnés à partir de {sample} publications X/Twitter récentes acceptées.', 'Couvre : {categories}.', "Chaque cas inclut la source originale, l'attribution du créateur, le point d'usage, le type de preuve et la date de publication.", "Utilisez ce dépôt pour trouver des workflows réels, comparer forces et limites, découvrir les routes de fournisseurs et orienter l'implémentation vers EvoLink.", 'Les README localisés conservent le même ordre de cas, liens, ancres et attributions que la source anglaise.', 'La collection privilégie les preuves concrètes plutôt que le buzz : démos, notes de configuration, lancements de fournisseurs, évaluations pratiques et limites explicites.', '[Journal des mises à jour](docs/update-log.md) | [Guide de maintenance](docs/maintenance.md) | [Données des cas](data/use-cases.json)', "Accès rapide à l'API", 'Menu', 'Section', 'Cas', 'Cas', "Ce qu'il montre", 'Type', 'Date', 'Remerciements', 'Crédits et politique de correction', 'Ce dépôt relie les publications publiques de créateurs et de fournisseurs au niveau de chaque cas. La source publique est indiquée dans chaque titre.', "Les corrections sont bienvenues lorsqu'un lien est cassé, une attribution est erronée ou une affirmation n'est pas soutenue par la source.", 'Utilisez ce cas pour évaluer : {title}.', "Ce cas provient d'une source publique X/Twitter et sert de preuve pour ce scénario d'usage. Le lien source et le profil de l'auteur restent dans le titre."),
+    'tr': ('Seed-Audio 1.0 Kullanım Örnekleri: anlatım, sesli drama, referans sesler ve ses öncelikli video', 'Giriş', 'Seed-Audio 1.0 için yüksek sinyalli kullanım örnekleri deposu.', 'Açık X/Twitter kaynakları ve EvoLink belgelerine dayanarak gerçek kullanım örneklerini, üretici iş akışlarını, entegrasyonları, değerlendirmeleri ve pratik sınırları topluyoruz.', 'Bu Türkçe README kaynak bağlantılarını, atıfları ve ankrajları korur; kullanıcıya görünen açıklama metnini çevirir.', "Seed-Audio 1.0'ı EvoLink'te dene", 'Genel bakış', 'Yakın tarihli kabul edilmiş {sample} X/Twitter gönderisinden {n} Seed-Audio 1.0 vakası seçildi.', 'Kapsam: {categories}.', 'Her vaka özgün kaynak, üretici atfı, kullanım sonucu, kanıt türü ve yayın tarihi içerir.', "Bu repoyu gerçek iş akışlarını bulmak, güçlü ve zayıf yönleri karşılaştırmak, sağlayıcı yollarını keşfetmek ve uygulamayı EvoLink'e yönlendirmek için kullanın.", 'Yerelleştirilmiş README dosyaları İngilizce kaynakla aynı vaka sırasını, bağlantıları, ankrajları ve atıfları korur.', 'Koleksiyon abartı yerine somut iş akışı kanıtlarını önceler: demolar, kurulum notları, sağlayıcı duyuruları, pratik değerlendirmeler ve açık sınırlar.', '[Güncelleme günlüğü](docs/update-log.md) | [Bakım rehberi](docs/maintenance.md) | [Vaka verisi](data/use-cases.json)', 'Hızlı API erişimi', 'Menü', 'Bölüm', 'Vakalar', 'Vaka', 'Neyi gösterir', 'Tür', 'Tarih', 'Teşekkür', 'Atıflar ve düzeltme politikası', 'Bu repo, her vaka düzeyinde herkese açık üretici ve sağlayıcı gönderilerine bağlantı verir. Kamu kaynağı her vaka başlığında yer alır.', 'Kaynak bağlantısı bozulduğunda, atıf yanlış olduğunda veya bir iddia bağlantılı kaynakça desteklenmediğinde düzeltmeler memnuniyetle karşılanır.', 'Bu vakayı şunu değerlendirmek için kullanın: {title}.', 'Bu vaka herkese açık bir X/Twitter kaynağından seçilmiştir ve bu kullanım senaryosu için kanıt olarak kullanılabilir. Kaynak bağlantısı ve yazar profili başlıkta korunur.'),
+    'ru': ('Варианты использования Seed-Audio 1.0: озвучка, аудиодрама, референсные голоса и видео от аудио', 'Введение', 'Репозиторий с проверенными вариантами использования Seed-Audio 1.0.', 'Мы собираем реальные кейсы, рабочие процессы авторов, интеграции, оценки и практические ограничения на основе публичных источников X/Twitter и документации EvoLink.', 'Этот русский README сохраняет ссылки на источники, атрибуцию и якоря, а пользовательский текст переведен.', 'Попробовать Seed-Audio 1.0 на EvoLink', 'Обзор', 'Из {sample} принятых недавних публикаций X/Twitter выбрано {n} кейсов Seed-Audio 1.0.', 'Охват: {categories}.', 'Каждый кейс содержит исходный источник, атрибуцию автора, вывод по применению, тип доказательства и дату публикации.', 'Используйте репозиторий, чтобы находить реальные рабочие процессы, сравнивать сильные стороны и ограничения, находить маршруты провайдеров и переходить к реализации через EvoLink.', 'Локализованные README сохраняют тот же порядок кейсов, ссылки, якоря и атрибуцию, что и английский источник.', 'Коллекция отдает приоритет конкретным доказательствам вместо хайпа: демо, заметкам по настройке, запускам провайдеров, практическим оценкам и явным ограничениям.', '[Журнал обновлений](docs/update-log.md) | [Руководство по поддержке](docs/maintenance.md) | [Данные кейсов](data/use-cases.json)', 'Быстрый доступ к API', 'Меню', 'Раздел', 'Кейсы', 'Кейс', 'Что показывает', 'Тип', 'Дата', 'Благодарности', 'Кредиты и политика исправлений', 'Этот репозиторий ссылается на публичные публикации авторов и провайдеров на уровне каждого кейса. Публичный источник указан в заголовке кейса.', 'Исправления приветствуются, если ссылка сломана, атрибуция неверна или утверждение не подтверждается источником.', 'Используйте этот кейс для оценки: {title}.', 'Этот кейс выбран из публичного источника X/Twitter и подходит как доказательство для данного сценария. Ссылка на источник и профиль автора сохранены в заголовке.'),
 }.items():
     (
         title,
@@ -247,9 +228,6 @@ for key, values in {
         note_2,
         links,
         api_h,
-        api_1,
-        api_2,
-        api_3,
         menu,
         section,
         cases,
@@ -280,9 +258,6 @@ for key, values in {
         "note_2": note_2,
         "links": links,
         "api_h": api_h,
-        "api_1": api_1,
-        "api_2": api_2,
-        "api_3": api_3,
         "menu": menu,
         "section": section,
         "cases": cases,
@@ -314,78 +289,6 @@ BY_LABELS = {
 
 for locale, label in BY_LABELS.items():
     UI[locale]["by"] = label
-
-QUICK_START_UI = {
-    "en": {
-        "api_h": "Quick Start",
-        "api_1": "Install the Seed-Audio agent skill, then get an API key from [EvoLink Dashboard Keys]({key_url}) and set it as `EVOLINK_API_KEY`.",
-        "api_2": "The package is published as [evolink-seed-audio]({npm_url}) for agent and local skill workflows.",
-        "api_3": "Use the model page for product details and examples: [Seed-Audio 1.0 on EvoLink]({model_url}).",
-    },
-    "zh-CN": {
-        "api_h": "快速开始",
-        "api_1": "先安装 Seed-Audio agent skill，然后到 [EvoLink Dashboard Keys]({key_url}) 获取 API key，并设置为 `EVOLINK_API_KEY`。",
-        "api_2": "skill 包发布为 [evolink-seed-audio]({npm_url})，用于 agent 和本地 skill 工作流。",
-        "api_3": "模型详情和示例入口：[EvoLink 上的 Seed-Audio 1.0]({model_url})。",
-    },
-    "zh-TW": {
-        "api_h": "快速開始",
-        "api_1": "先安裝 Seed-Audio agent skill，然後到 [EvoLink Dashboard Keys]({key_url}) 取得 API key，並設定為 `EVOLINK_API_KEY`。",
-        "api_2": "skill 套件發布為 [evolink-seed-audio]({npm_url})，用於 agent 和本地 skill 工作流。",
-        "api_3": "模型詳情和範例入口：[EvoLink 上的 Seed-Audio 1.0]({model_url})。",
-    },
-    "ja": {
-        "api_h": "クイックスタート",
-        "api_1": "Seed-Audio agent skill をインストールし、[EvoLink Dashboard Keys]({key_url}) で API key を取得して `EVOLINK_API_KEY` に設定します。",
-        "api_2": "パッケージは agent / ローカル skill ワークフロー向けに [evolink-seed-audio]({npm_url}) として公開されています。",
-        "api_3": "モデル詳細と例：[EvoLink の Seed-Audio 1.0]({model_url})。",
-    },
-    "ko": {
-        "api_h": "빠른 시작",
-        "api_1": "Seed-Audio agent skill을 설치한 뒤 [EvoLink Dashboard Keys]({key_url})에서 API key를 받아 `EVOLINK_API_KEY`로 설정하세요.",
-        "api_2": "이 패키지는 agent 및 로컬 skill 워크플로용 [evolink-seed-audio]({npm_url})로 배포됩니다.",
-        "api_3": "모델 상세와 예시는 [EvoLink의 Seed-Audio 1.0]({model_url})에서 확인하세요.",
-    },
-    "es": {
-        "api_h": "Inicio rápido",
-        "api_1": "Instala el agent skill de Seed-Audio, obtén una API key en [EvoLink Dashboard Keys]({key_url}) y configúrala como `EVOLINK_API_KEY`.",
-        "api_2": "El paquete está publicado como [evolink-seed-audio]({npm_url}) para flujos de agent y skill local.",
-        "api_3": "Detalles y ejemplos del modelo: [Seed-Audio 1.0 en EvoLink]({model_url}).",
-    },
-    "pt": {
-        "api_h": "Início rápido",
-        "api_1": "Instale o agent skill do Seed-Audio, obtenha uma API key em [EvoLink Dashboard Keys]({key_url}) e defina `EVOLINK_API_KEY`.",
-        "api_2": "O pacote é publicado como [evolink-seed-audio]({npm_url}) para fluxos de agent e skill local.",
-        "api_3": "Detalhes e exemplos do modelo: [Seed-Audio 1.0 na EvoLink]({model_url}).",
-    },
-    "de": {
-        "api_h": "Schnellstart",
-        "api_1": "Installiere den Seed-Audio agent skill, hole eine API key unter [EvoLink Dashboard Keys]({key_url}) und setze sie als `EVOLINK_API_KEY`.",
-        "api_2": "Das Paket ist als [evolink-seed-audio]({npm_url}) fuer Agent- und lokale Skill-Workflows veroeffentlicht.",
-        "api_3": "Modelldetails und Beispiele: [Seed-Audio 1.0 auf EvoLink]({model_url}).",
-    },
-    "fr": {
-        "api_h": "Démarrage rapide",
-        "api_1": "Installez le agent skill Seed-Audio, obtenez une API key dans [EvoLink Dashboard Keys]({key_url}), puis définissez `EVOLINK_API_KEY`.",
-        "api_2": "Le package est publié sous [evolink-seed-audio]({npm_url}) pour les workflows agent et skill local.",
-        "api_3": "Détails et exemples du modèle : [Seed-Audio 1.0 sur EvoLink]({model_url}).",
-    },
-    "tr": {
-        "api_h": "Hızlı başlangıç",
-        "api_1": "Seed-Audio agent skill paketini kurun, [EvoLink Dashboard Keys]({key_url}) üzerinden API key alın ve `EVOLINK_API_KEY` olarak ayarlayın.",
-        "api_2": "Paket agent ve yerel skill iş akışları için [evolink-seed-audio]({npm_url}) adıyla yayınlanır.",
-        "api_3": "Model ayrıntıları ve örnekler: [EvoLink'te Seed-Audio 1.0]({model_url}).",
-    },
-    "ru": {
-        "api_h": "Быстрый старт",
-        "api_1": "Установите agent skill Seed-Audio, получите API key в [EvoLink Dashboard Keys]({key_url}) и задайте `EVOLINK_API_KEY`.",
-        "api_2": "Пакет опубликован как [evolink-seed-audio]({npm_url}) для agent и локальных skill workflow.",
-        "api_3": "Детали модели и примеры: [Seed-Audio 1.0 на EvoLink]({model_url}).",
-    },
-}
-
-for locale, values in QUICK_START_UI.items():
-    UI[locale].update(values)
 
 VIDEO_LINK_LABELS = {
     "en": "Open video playback page",
@@ -710,7 +613,7 @@ def build_header(locale: str) -> list[str]:
     return [
         "<div align=\"center\">",
         "",
-        f"<a href=\"{banner_url}\"><img src=\"{BANNER_R2_URL}\" alt=\"Seed-Audio 1.0 usecase repository banner\" width=\"760\"></a>",
+        f"<a href=\"{banner_url}\"><img src=\"images/en.png\" alt=\"Seed-Audio 1.0 usecase repository banner\" width=\"760\"></a>",
         "",
         "[![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](LICENSE)",
         f"[![Try it on Evolink](https://img.shields.io/badge/Try_it_on-Evolink-black)]({badge_url})",
@@ -725,63 +628,13 @@ def build_header(locale: str) -> list[str]:
     ]
 
 
-def build_quick_api(locale: str) -> list[str]:
-    key_url = utm_url(KEYS_BASE, "quickstart", "api_key")
-    model_url = utm_url(MODEL_DETAIL_BASE, "quickstart", "model_link")
-    npm_url = NPM_PACKAGE_BASE
-    api_intro = tr(locale, "api_1").format(key_url=key_url, model_url=model_url, npm_url=npm_url)
-    api_intro = api_intro.replace("EvoLink Dashboard Keys", "Get API Key")
-    return [
-        '<a id="quick-start"></a>',
-        f"## ⚡ {tr(locale, 'api_h')}",
-        "",
-        api_intro,
-        "",
-        "```bash",
-        "npm i evolink-seed-audio",
-        "",
-        "export EVOLINK_API_KEY=\"your_api_key_here\"",
-        "",
-        "TASK_JSON=$(curl --silent --request POST \\",
-        f"  --url {API_ENDPOINT} \\",
-        "  --header \"Authorization: Bearer ${EVOLINK_API_KEY}\" \\",
-        "  --header 'Content-Type: application/json' \\",
-        "  --data '{\"model\":\"doubao-seed-audio-1-0\",\"prompt\":\"Welcome to the audio generation service.\",\"format\":\"mp3\"}')",
-        "",
-        "echo \"$TASK_JSON\"",
-        "TASK_ID=$(python3 -c 'import json,sys; data=json.load(sys.stdin); print(data.get(\"id\") or data.get(\"task_id\") or \"\")' <<<\"$TASK_JSON\")",
-        "[ -n \"$TASK_ID\" ] || { echo \"Task creation did not return an id\" >&2; exit 1; }",
-        "",
-        "while true; do",
-        "  STATUS_JSON=$(curl --silent --request GET \\",
-        "    --url \"https://api.evolink.ai/v1/tasks/${TASK_ID}\" \\",
-        "    --header \"Authorization: Bearer ${EVOLINK_API_KEY}\")",
-        "  echo \"$STATUS_JSON\"",
-        "  STATUS=$(python3 -c 'import json,sys; data=json.load(sys.stdin); print((data.get(\"status\") or data.get(\"task\", {}).get(\"status\") or \"\").lower())' <<<\"$STATUS_JSON\")",
-        "  if [ \"$STATUS\" = \"completed\" ]; then",
-        "    python3 -c 'import json,sys; data=json.load(sys.stdin); print(data.get(\"output_url\") or data.get(\"result_url\") or data.get(\"url\") or data.get(\"task\", {}).get(\"output_url\") or data.get(\"task\", {}).get(\"result_url\") or \"\")' <<<\"$STATUS_JSON\"",
-        "    break",
-        "  fi",
-        "  if [ \"$STATUS\" = \"failed\" ] || [ \"$STATUS\" = \"cancelled\" ]; then",
-        "    echo \"Task ${TASK_ID} ended with status ${STATUS}\" >&2",
-        "    exit 1",
-        "  fi",
-        "  sleep 5",
-        "done",
-        "```",
-        "",
-        f"Endpoint: `POST {API_ENDPOINT}`",
-        "",
-        tr(locale, "api_2").format(key_url=key_url, model_url=model_url, npm_url=npm_url),
-        "",
-    ]
-
-
 def build_menu(locale: str) -> list[str]:
-    lines = [f"## 📑 {tr(locale, 'menu')}", "", f"| {tr(locale, 'section')} | {tr(locale, 'cases')} |", "|---|---|"]
+    lines = [f"## 📑 {tr(locale, 'menu')}", "", f"| {tr(locale, 'section')} | {tr(locale, 'case')} |", "|---|---|"]
     for index, category in enumerate(DATA["categories"]):
-        case_list = ", ".join(f"{tr(locale, 'case')} {number}" for number in category["case_numbers"])
-        lines.append(f"| [{localized_category_title(locale, category, index)}](#{category_anchor(category)}) | {case_list} |")
+        for row, number in enumerate(category["case_numbers"]):
+            title = localized_case_title(locale, CASE_BY_NUMBER[number])
+            anchor = f'<a id="{category_anchor(category)}"></a>' if row == 0 else ""
+            lines.append(f"| {anchor}{localized_category_title(locale, category, index)} | [{tr(locale, 'case')} {number}: {title}](#case-{number}) |")
     lines.append(f"| [{tr(locale, 'ack')}](#acknowledge) | {tr(locale, 'ack_row')} |")
     lines.append("")
     return lines
@@ -821,27 +674,6 @@ def build_voice_list(locale: str) -> list[str]:
     return lines
 
 
-def build_category_tables(locale: str) -> list[str]:
-    lines: list[str] = []
-    for index, category in enumerate(DATA["categories"]):
-        lines.extend(
-            [
-                f"<a id=\"{category_anchor(category)}\"></a>",
-                f"## {localized_category_title(locale, category, index)}",
-                "",
-                f"| {tr(locale, 'case')} | {tr(locale, 'what')} | {tr(locale, 'type')} |",
-                "|---|---|---|",
-            ]
-        )
-        for number in category["case_numbers"]:
-            case = CASE_BY_NUMBER[number]
-            title = localized_case_title(locale, case)
-            takeaway = localized_takeaway(locale, case)
-            lines.append(f"| [{tr(locale, 'case')} {number}: {title}](#case-{number}) | {takeaway} | {localized_type(locale, case['type'])} |")
-        lines.append("")
-    return lines
-
-
 def build_case_details(locale: str) -> list[str]:
     lines = []
     for case in DATA["cases"]:
@@ -860,19 +692,19 @@ def build_case_details(locale: str) -> list[str]:
             ]
         )
         media = case.get("media") or {}
-        if media.get("type") == "video" and media.get("thumbnail_path") and media.get("remote_url"):
-            video_url = media.get("remote_url") or utm_url(f"{PAGES_PLAYER_BASE}/case-{case['number']:02d}.html", "media", f"case_{case['number']:02d}_player")
-            poster_url = media.get("poster_url") or media.get("thumbnail_path")
+        if media.get("type") == "video" and media.get("thumbnail_path") and media.get("download_url"):
+            player_url = f"{PAGES_PLAYER_BASE}/case-{case['number']:02d}.html"
+            poster_url = media["thumbnail_path"]
             lines.extend(
                 [
-                    f"[![{tr(locale, 'case')} {case['number']} video preview]({poster_url})]({video_url})",
+                    f"[![{tr(locale, 'case')} {case['number']} video preview]({poster_url})]({player_url})",
                     "",
-                    f"[{tr(locale, 'open_video')}]({video_url})",
+                    f"[{tr(locale, 'open_video')}]({player_url})",
                     "",
                 ]
             )
-        elif media.get("type") == "image" and (media.get("remote_url") or media.get("path")):
-            image_url = media.get("remote_url") or media.get("path")
+        elif media.get("type") == "image" and media.get("path"):
+            image_url = media["path"]
             lines.extend(
                 [
                     f"![{tr(locale, 'case')} {case['number']} media]({image_url})",
@@ -924,12 +756,11 @@ def build_readme(locale: str) -> str:
             "",
         ]
     )
-    lines.extend(build_quick_api(locale))
     lines.extend(build_menu(locale))
-    lines.extend(build_category_tables(locale))
+    lines.extend([f"## Seed Audio 1.0 · {tr(locale, 'cases')}", ""])
     lines.extend(build_case_details(locale))
     related_heading, related_intro, related_label = RELATED_COPY[locale]
-    creators = " ".join(f"[@{case['author']}]({case['author_url']})" for case in DATA["cases"])
+    creators = ", ".join(dict.fromkeys(f"[@{case['author']}]({case['author_url']})" for case in DATA["cases"]))
     lines.extend(
         [
             f"## {related_heading}",
@@ -945,8 +776,6 @@ def build_readme(locale: str) -> str:
             "",
             f"*{tr(locale, 'ack_2')}*",
             "",
-            f"[![Star History Chart](https://api.star-history.com/svg?repos={REPO_OWNER}/{REPO_NAME}&type=Date)](https://www.star-history.com/#{REPO_OWNER}/{REPO_NAME}&Date)",
-            "",
         ]
     )
     return "\n".join(lines)
@@ -959,13 +788,15 @@ def build_player_page(case: dict) -> str:
     source_url = html.escape(case["source_url"], quote=True)
     author = html.escape(case["author"])
     author_url = html.escape(case["author_url"], quote=True)
-    video_src = html.escape(media["remote_url"], quote=True)
-    poster_src = html.escape(media.get("poster_url") or f"../../{media['thumbnail_path']}", quote=True)
+    video_src = html.escape(media["download_url"], quote=True)
+    poster_src = html.escape(f"../../{media['thumbnail_path']}", quote=True)
+    case_url = f"{REPOSITORY_URL}/blob/main/{HISTORY}/README.md#case-{number}"
     return f"""<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
   <title>Case {number}: {title} | Seed-Audio 1.0</title>
   <style>
     :root {{
@@ -1034,7 +865,7 @@ def build_player_page(case: dict) -> str:
       </video>
     </div>
     <p class="links">
-      <a href="../../README.md#case-{number}">Back to README case</a>
+      <a href="{case_url}">Back to the Seed Audio 1.0 case</a>
       <a href="{video_src}">Open MP4 file</a>
     </p>
   </main>
@@ -1052,7 +883,7 @@ def build_player_pages() -> None:
         media = case.get("media") or {}
         if media.get("type") != "video":
             continue
-        if not media.get("remote_url") or not media.get("thumbnail_path"):
+        if not media.get("download_url") or not media.get("thumbnail_path"):
             continue
         path = player_dir / f"case-{case['number']:02d}.html"
         path.write_text(build_player_page(case), encoding="utf-8")
@@ -1063,9 +894,19 @@ def main() -> int:
     (ROOT / ".nojekyll").write_text("", encoding="utf-8")
     print("wrote .nojekyll")
     build_player_pages()
+    archive = ROOT / HISTORY
+    archive.mkdir(parents=True, exist_ok=True)
+    current = load_data("use-cases-1.5.json")["cases"]
+    current_copy = load_data("seed-audio-1.5-locales.json")
     for key, loc in LOCALES.items():
         path = ROOT / loc["file"]
-        path.write_text(build_readme(key), encoding="utf-8")
+        copy = current_copy[key]
+        path.write_text(render_homepage(key, LOCALES, badge, current, copy), encoding="utf-8")
+        archive_path = archive / loc["file"]
+        archive_path.write_text(
+            render_archive(build_readme(key), loc["file"], copy["headings"]["quick"]),
+            encoding="utf-8",
+        )
         print(f"wrote {path.relative_to(ROOT)}")
     return 0
 

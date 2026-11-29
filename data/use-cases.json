@@ -43,7 +43,8 @@
         13,
         15,
         17,
-        18
+        18,
+        20
       ],
       "localized_titles": {
         "zh-CN": "音频优先视频工作流",
@@ -126,7 +127,8 @@
       "title": "Social Narration, Foley, And Cost Tests",
       "case_numbers": [
         9,
-        11
+        11,
+        21
       ],
       "localized_titles": {
         "zh-CN": "社交旁白、拟音与成本测试",
@@ -442,7 +444,7 @@
     },
     {
       "number": 9,
-      "category": "long-form-cost-limits",
+      "category": "social-narration-foley-cost-tests",
       "title": "Narrated Social Story Engine",
       "source_url": "https://twitter.com/deepwhitman/status/2071485165390704837",
       "author": "deepwhitman",
@@ -515,7 +517,7 @@
     },
     {
       "number": 11,
-      "category": "long-form-cost-limits",
+      "category": "social-narration-foley-cost-tests",
       "title": "Voice Acting, Foley, And Low-Cost Testing",
       "source_url": "https://x.com/TomLikesRobots/status/2070288519684108353",
       "author": "TomLikesRobots",

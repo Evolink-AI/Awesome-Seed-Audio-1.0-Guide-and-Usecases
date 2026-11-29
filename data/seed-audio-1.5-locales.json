@@ -1,0 +1,580 @@
+{
+  "en": {
+    "headings": {
+      "title": "Guide and Use Cases",
+      "quick": "How to use Seed Audio 1.5 (Quick Start)",
+      "docs": "Open the BytePlus node guide",
+      "history": "Browse all 21 Seed Audio 1.0 cases",
+      "intro": "Introduction",
+      "overview": "Overview",
+      "count": "selected Seed Audio 1.5 cases",
+      "menu": "Menu",
+      "case": "Case",
+      "goal": "What to try",
+      "workflows": "Scene audio workflows",
+      "by": "by",
+      "observed": "Date observed. The source gives no publication date.",
+      "video": "Play the dubbing example",
+      "audio": "Play the timed ad",
+      "history_section": "Seed Audio 1.0 archive",
+      "related": "Related Repositories",
+      "ack": "Acknowledge",
+      "coast": "Play the coastal scene",
+      "sample": "Copy this starter prompt"
+    },
+    "steps": [
+      "Install or update the BytePlus ModelArk node pack in ComfyUI. Follow the node guide to configure your ModelArk account for Singapore.",
+      "Add **BytePlus Seed Audio 1.5**, select **text to audio**, and enter a short line of dialogue. Describe the voice and delivery, then add ambience, effects, or music if the scene needs them.",
+      "Connect **audio** to **Preview Audio** or **Save Audio** and run the workflow. Listen to the result before adding more inputs.",
+      "Attach authorized reference audio and call the slots `@audio1`, `@audio2`, and so on. For an image reference, attach one character image and describe how the character should speak.",
+      "For an existing edit, use **video to audio** to create a new soundtrack or **video translation** to dub speech into another language. Use **stem separation** when you need individual tracks from an existing mix.",
+      "For dubbing, choose the target language and request subtitles if needed. For stem separation, supply a mix and name the tracks to extract."
+    ],
+    "intro": "Use Seed Audio 1.5 to direct dialogue, atmosphere, effects, and music together. The guide covers first runs, reference inputs, dubbing, and listening to public examples.",
+    "overview": "The selection covers first-clip setup, scene direction, dubbing, and timed cues.",
+    "fields": "Each case names its source and creator, a practical takeaway, the evidence type, and the relevant date.",
+    "note": "Sources distinguish runnable integrations from prerecorded showcases. The latter demonstrate an output and its creative direction.",
+    "corrections": "Report broken links, incorrect attribution, or rights concerns through",
+    "cases": {}
+  },
+  "zh-CN": {
+    "headings": {
+      "title": "使用指南与案例",
+      "quick": "到底如何使用",
+      "docs": "打开 BytePlus 节点说明",
+      "history": "查看 Seed Audio 1.0 的全部 21 个案例",
+      "intro": "简介",
+      "overview": "概览",
+      "count": "个 Seed Audio 1.5 精选案例",
+      "menu": "目录",
+      "case": "案例",
+      "goal": "可以尝试什么",
+      "workflows": "场景音频工作流",
+      "by": "作者",
+      "observed": "此日期为查阅日期，来源未标发布日期。",
+      "video": "播放配音示例",
+      "audio": "播放带时间轴的广告",
+      "history_section": "Seed Audio 1.0 历史案例",
+      "related": "相关仓库",
+      "ack": "致谢",
+      "coast": "播放海岸场景",
+      "sample": "可以先复制这条提示词"
+    },
+    "steps": [
+      "在 ComfyUI 安装或更新 BytePlus ModelArk 节点包，按节点说明配置新加坡区域的 ModelArk 账户。",
+      "添加 **BytePlus Seed Audio 1.5** 节点，选择 **text to audio**。先输入一句台词，写明谁在说、说话的语气和速度，再按需补环境声、音效和音乐。",
+      "把 **audio** 输出连到 **Preview Audio** 或 **Save Audio**，运行后先听这一段，再加更多输入。",
+      "要指定音色时，上传有使用授权的参考音频，在提示词里用 `@audio1`、`@audio2` 对应角色。用图定角色时，上传一张角色图，再描述角色怎么说话。",
+      "已有视频的话，用 **video to audio** 配一条新声轨，或用 **video translation** 翻配到目标语言。已有混音需要拆开时，用 **stem separation**。",
+      "翻配时选目标语言，按需导出字幕。分轨时上传已有混音，写明要拆出人声、音乐还是音效。"
+    ],
+    "intro": "Seed Audio 1.5 可以在一个场景里一起控制对白、环境声、音效和音乐。这里整理了上手步骤、参考输入、视频配音和可试听的公开案例。",
+    "overview": "覆盖首次生成、场景声音设计、配音和时间轴控制。",
+    "fields": "各案例附原始来源、作者、可操作的要点、证据类型及日期。",
+    "note": "案例分别呈现可以搭建的工作流和供试听的公开成品。",
+    "corrections": "若发现断链、署名错误或素材权利问题，请提交至",
+    "cases": {
+      "1": [
+        "在 ComfyUI 生成第一段音频",
+        "将 Seed Audio 1.5 节点连到音频预览，先生成一句台词。",
+        "BytePlus 文档展示了文本生成音频的步骤，也说明了参考输入、视频翻译和分轨如何切换。"
+      ],
+      "2": [
+        "在 Pippit 设计海岸环境声",
+        "在同一条提示词里分清海浪、风声和配乐的主次。",
+        "Pippit 提供可播放的海岸示例和提示词，让海浪在前景，配乐保持克制。"
+      ],
+      "3": [
+        "试听场景配音与时间轴广告",
+        "分别试听配音片段和广告，关注人声、音效和音乐各在什么时间进入。",
+        "Popcraft 展示了两段成品。配音视频在画面上标明各声音层，广告则展示多个声音如何按时间推进。"
+      ]
+    }
+  },
+  "zh-TW": {
+    "headings": {
+      "title": "使用指南與案例",
+      "quick": "如何實際使用",
+      "docs": "開啟 BytePlus 節點說明",
+      "history": "查看 Seed Audio 1.0 的全部 21 個案例",
+      "intro": "簡介",
+      "overview": "概覽",
+      "count": "個 Seed Audio 1.5 精選案例",
+      "menu": "目錄",
+      "case": "案例",
+      "goal": "可以嘗試什麼",
+      "workflows": "場景音訊工作流程",
+      "by": "作者",
+      "observed": "此日期為查閱日期，來源未標註發布日期。",
+      "video": "播放配音範例",
+      "audio": "播放時間軸廣告",
+      "history_section": "Seed Audio 1.0 歷史案例",
+      "related": "相關儲存庫",
+      "ack": "致謝",
+      "coast": "播放海岸場景",
+      "sample": "可以先複製這段提示詞"
+    },
+    "steps": [
+      "在 ComfyUI 安裝或更新 BytePlus ModelArk 節點套件，依節點說明設定新加坡區域的 ModelArk 帳戶。",
+      "加入 **BytePlus Seed Audio 1.5** 節點，選擇 **text to audio**。先寫一句台詞，描述說話者的聲音和語氣，再依需要加入環境音、音效或音樂。",
+      "把 **audio** 輸出連到 **Preview Audio** 或 **Save Audio**，執行後先試聽，再加入其他輸入。",
+      "指定音色時，附上有使用授權的參考音訊，在提示詞裡以 `@audio1`、`@audio2` 對應角色。以圖作為參考時，附上一張角色圖並描述說話方式。",
+      "已有影片時，可用 **video to audio** 製作新音軌，或用 **video translation** 配成目標語言。要拆解現成混音，請使用 **stem separation**。",
+      "翻配時選目標語言，按需輸出字幕。分軌時附上混音並寫明要擷取的音軌。"
+    ],
+    "intro": "用 Seed Audio 1.5 在同個場景安排對白、環境音、音效與音樂。這裡整理了上手方式、參考輸入、影片配音和公開範例。",
+    "overview": "涵蓋首次生成、場景聲音設計、配音和時間軸控制。",
+    "fields": "每個案例附原始來源、作者、操作重點、證據類型及日期。",
+    "note": "案例涵蓋可搭建的工作流程和可試聽的公開成品。",
+    "corrections": "若發現連結失效、署名有誤或權利問題，請回報至",
+    "cases": {
+      "1": [
+        "在 ComfyUI 生成第一段音訊",
+        "將 Seed Audio 1.5 節點接到音訊預覽，先生成一句台詞。",
+        "BytePlus 示範如何以文字生成音訊，也說明參考輸入、影片翻譯和分軌的切換方式。"
+      ],
+      "2": [
+        "在 Pippit 設計海岸環境音",
+        "在同一段提示詞中安排海浪、風聲和音樂的主次。",
+        "Pippit 提供可播放的海岸範例及提示詞，將海浪留在前景，讓配樂輕輕襯托。"
+      ],
+      "3": [
+        "試聽場景配音和時間軸廣告",
+        "比較配音和廣告，聽清人聲、音效和音樂的進場時機。",
+        "Popcraft 展示兩段成品。配音影片標註聲音層，廣告呈現多個聲音依時間推進的效果。"
+      ]
+    }
+  },
+  "es": {
+    "headings": {
+      "title": "Guía y casos de uso",
+      "quick": "Cómo usar Seed Audio 1.5",
+      "docs": "Abrir la guía del nodo BytePlus",
+      "history": "Ver los 21 casos de Seed Audio 1.0",
+      "intro": "Introducción",
+      "overview": "Resumen",
+      "count": "casos seleccionados de Seed Audio 1.5",
+      "menu": "Índice",
+      "case": "Caso",
+      "goal": "Qué probar",
+      "workflows": "Flujos de audio para escenas",
+      "by": "por",
+      "observed": "Fecha de consulta. La fuente no indica cuándo se publicó.",
+      "video": "Reproducir el doblaje",
+      "audio": "Escuchar el anuncio con marcas de tiempo",
+      "history_section": "Archivo de Seed Audio 1.0",
+      "related": "Repositorios relacionados",
+      "ack": "Agradecimientos",
+      "coast": "Reproducir la escena costera",
+      "sample": "Copia este prompt para empezar"
+    },
+    "steps": [
+      "Instala o actualiza el paquete BytePlus ModelArk en ComfyUI. Configura tu cuenta ModelArk para Singapur según la guía del nodo.",
+      "Añade **BytePlus Seed Audio 1.5**, selecciona **text to audio** y escribe una frase breve. Describe la voz, su interpretación y, si hace falta, el ambiente, los efectos o la música.",
+      "Conecta **audio** a **Preview Audio** o **Save Audio**. Ejecuta el flujo y escucha el resultado antes de añadir más entradas.",
+      "Adjunta audios de referencia autorizados e indica `@audio1`, `@audio2`, etc. Para usar una imagen, adjunta un retrato y describe cómo debe hablar el personaje.",
+      "Con un vídeo existente, usa **video to audio** para crear una banda sonora o **video translation** para doblarlo. Usa **stem separation** para separar pistas de una mezcla.",
+      "Para doblar, elige el idioma de destino y los subtítulos si hacen falta. Para separar pistas, aporta una mezcla e indica cuáles quieres extraer."
+    ],
+    "intro": "Seed Audio 1.5 permite dirigir el diálogo, el ambiente, los efectos y la música de una escena. La guía reúne los primeros pasos, el uso de referencias y ejemplos públicos.",
+    "overview": "Incluye la primera generación, la dirección del sonido, el doblaje y las entradas marcadas en el tiempo.",
+    "fields": "Cada caso identifica la fuente, la autoría, una acción útil, el tipo de prueba y su fecha.",
+    "note": "La selección distingue las integraciones reproducibles de los ejemplos ya grabados.",
+    "corrections": "Comunica enlaces rotos, errores de atribución o problemas de derechos en",
+    "cases": {
+      "1": [
+        "Generar un primer clip en ComfyUI",
+        "Conecta el nodo a una vista previa y genera una frase de diálogo.",
+        "BytePlus explica la generación desde texto y el acceso a las referencias, la traducción de vídeo y la separación de pistas."
+      ],
+      "2": [
+        "Diseñar un paisaje sonoro costero en Pippit",
+        "Da distintas prioridades a las olas, el viento y la música dentro de una sola instrucción.",
+        "Pippit publica un ejemplo reproducible y una instrucción que sitúa las olas por delante de la música."
+      ],
+      "3": [
+        "Escuchar un doblaje y un anuncio con marcas de tiempo",
+        "Compara cuándo entran las voces, los efectos y la música en ambos clips.",
+        "Popcraft publica un vídeo con las capas sonoras rotuladas y un anuncio con varias voces y efectos organizados en el tiempo."
+      ]
+    }
+  },
+  "pt": {
+    "headings": {
+      "title": "Guia e casos de uso",
+      "quick": "Como usar o Seed Audio 1.5",
+      "docs": "Abrir o guia do nó da BytePlus",
+      "history": "Ver os 21 casos do Seed Audio 1.0",
+      "intro": "Introdução",
+      "overview": "Visão geral",
+      "count": "casos selecionados do Seed Audio 1.5",
+      "menu": "Índice",
+      "case": "Caso",
+      "goal": "O que experimentar",
+      "workflows": "Fluxos de áudio para cenas",
+      "by": "por",
+      "observed": "Data de consulta. A fonte não indica a data de publicação.",
+      "video": "Reproduzir a dublagem",
+      "audio": "Ouvir o anúncio com marcações de tempo",
+      "history_section": "Arquivo do Seed Audio 1.0",
+      "related": "Repositórios relacionados",
+      "ack": "Agradecimentos",
+      "coast": "Reproduzir a cena costeira",
+      "sample": "Copie este prompt para começar"
+    },
+    "steps": [
+      "Instale ou atualize o pacote BytePlus ModelArk no ComfyUI e siga o guia do nó para configurar sua conta ModelArk para Singapura.",
+      "Adicione **BytePlus Seed Audio 1.5**, selecione **text to audio** e escreva uma fala curta. Descreva a voz e a interpretação. Inclua ambiência, efeitos ou música conforme a cena.",
+      "Conecte **audio** a **Preview Audio** ou **Save Audio**, execute e ouça o resultado antes de adicionar mais entradas.",
+      "Anexe áudios autorizados e indique `@audio1`, `@audio2` e assim por diante. Para usar uma imagem, anexe o retrato do personagem e descreva a fala.",
+      "Para um vídeo existente, use **video to audio** para criar uma trilha ou **video translation** para dublar. Use **stem separation** para separar as faixas de uma mixagem.",
+      "Na dublagem, escolha o idioma de destino e solicite legendas se necessário. Para separar faixas, forneça uma mixagem e nomeie as faixas a extrair."
+    ],
+    "intro": "Use o Seed Audio 1.5 para dirigir falas, ambiência, efeitos e música em uma cena. O guia reúne os primeiros passos, entradas de referência e exemplos públicos.",
+    "overview": "Inclui a primeira geração, direção sonora, dublagem e entradas marcadas no tempo.",
+    "fields": "Cada caso informa fonte, autoria, ação prática, tipo de evidência e data.",
+    "note": "Os casos incluem integrações reproduzíveis e demonstrações gravadas para escuta.",
+    "corrections": "Relate links quebrados, créditos incorretos ou questões de direitos em",
+    "cases": {
+      "1": [
+        "Gerar um primeiro clipe no ComfyUI",
+        "Conecte o nó à prévia de áudio e gere uma fala.",
+        "A BytePlus descreve a geração por texto e como alternar para referências, tradução de vídeo ou separação de faixas."
+      ],
+      "2": [
+        "Criar uma paisagem sonora costeira no Pippit",
+        "Dê prioridades diferentes às ondas, ao vento e à música na mesma instrução.",
+        "O Pippit oferece um exemplo para ouvir e um prompt que põe as ondas em primeiro plano."
+      ],
+      "3": [
+        "Ouvir uma dublagem e um anúncio cronometrado",
+        "Compare os momentos em que entram as vozes, os efeitos e a música.",
+        "A Popcraft mostra um vídeo com as camadas identificadas e um anúncio com vozes e efeitos distribuídos em uma linha do tempo."
+      ]
+    }
+  },
+  "ja": {
+    "headings": {
+      "title": "使い方と事例",
+      "quick": "Seed Audio 1.5 の使い方",
+      "docs": "BytePlus のノードガイドを開く",
+      "history": "Seed Audio 1.0 の全21事例を見る",
+      "intro": "はじめに",
+      "overview": "概要",
+      "count": "件の Seed Audio 1.5 事例",
+      "menu": "目次",
+      "case": "ケース",
+      "goal": "試すこと",
+      "workflows": "シーン音声のワークフロー",
+      "by": "作者",
+      "observed": "確認日。参照元に公開日の記載はありません。",
+      "video": "吹き替えの例を再生",
+      "audio": "タイムコード付き広告の例を再生",
+      "history_section": "Seed Audio 1.0 のアーカイブ",
+      "related": "関連リポジトリ",
+      "ack": "謝辞",
+      "coast": "海岸の音を再生",
+      "sample": "最初に試すプロンプト"
+    },
+    "steps": [
+      "ComfyUI に BytePlus ModelArk ノードパックをインストールまたは更新し、ガイドに従って ModelArk アカウントのリージョンをシンガポールに設定します。",
+      "**BytePlus Seed Audio 1.5** を追加し、**text to audio** を選んで短いセリフを入力します。声と話し方を指定し、必要なら環境音、効果音、音楽を加えます。",
+      "**audio** を **Preview Audio** または **Save Audio** に接続して実行し、入力を増やす前に出力を試聴します。",
+      "使用許可のある参照音声を添付して `@audio1`、`@audio2` のように指定します。画像を参照する場合は、人物画像を1枚添付して話し方を指定します。",
+      "既存の映像に音を付けるには **video to audio**、別の言語へ吹き替えるには **video translation** を使います。ミックス済みの音声を分けるには **stem separation** を選びます。",
+      "吹き替えでは対象言語を選び、必要に応じて字幕を指定します。ステム分離ではミックス済み音声を入力し、抽出するトラックを指定します。"
+    ],
+    "intro": "Seed Audio 1.5 では、セリフ、環境音、効果音、音楽をシーン単位で指定できます。初回の生成、参照素材、吹き替え、公開事例をまとめています。",
+    "overview": "初回の生成、音響演出、吹き替え、タイムコード指定を扱います。",
+    "fields": "各ケースに出典、作者、試し方、根拠の種類と日付を記載しています。",
+    "note": "実行手順が公開された連携事例と、音を確認できる作例を掲載しています。",
+    "corrections": "リンク切れ、誤ったクレジット、権利に関する連絡先は",
+    "cases": {
+      "1": [
+        "ComfyUI で最初の音声を生成する",
+        "ノードを試聴用の出力に接続し、まず一言のセリフを生成します。",
+        "BytePlus はテキストからの生成と、参照入力、動画翻訳、ステム分離への切り替えを説明しています。"
+      ],
+      "2": [
+        "Pippit で海岸の音を演出する",
+        "一つの指示で波、風、音楽の優先順位を決めます。",
+        "Pippit では、波を前面に出した作例を、対応するプロンプトとともに公開しています。"
+      ],
+      "3": [
+        "吹き替えとタイムコード付き広告を試聴する",
+        "セリフ、効果音、音楽がどのタイミングで入るかを聞き比べます。",
+        "Popcraft は、音の層を画面に示す吹き替えと、複数の声や効果音を時間順に配した広告を紹介しています。"
+      ]
+    }
+  },
+  "ko": {
+    "headings": {
+      "title": "사용 가이드와 사례",
+      "quick": "Seed Audio 1.5 사용 방법",
+      "docs": "BytePlus 노드 가이드 열기",
+      "history": "Seed Audio 1.0 사례 21개 모두 보기",
+      "intro": "소개",
+      "overview": "개요",
+      "count": "개의 Seed Audio 1.5 사례",
+      "menu": "목차",
+      "case": "사례",
+      "goal": "시도해 볼 작업",
+      "workflows": "장면 오디오 워크플로",
+      "by": "작성자",
+      "observed": "확인 날짜입니다. 출처에 게시일이 표시되지 않습니다.",
+      "video": "더빙 예시 재생",
+      "audio": "타임코드 광고 재생",
+      "history_section": "Seed Audio 1.0 보관함",
+      "related": "관련 저장소",
+      "ack": "감사의 말",
+      "coast": "해안 장면 재생",
+      "sample": "이 프롬프트로 시작하기"
+    },
+    "steps": [
+      "ComfyUI에서 BytePlus ModelArk 노드 팩을 설치하거나 업데이트합니다. 노드 가이드에 따라 ModelArk 계정을 싱가포르 리전으로 설정합니다.",
+      "**BytePlus Seed Audio 1.5**를 추가하고 **text to audio**를 선택한 뒤 짧은 대사를 입력합니다. 말투와 전달 방식을 정하고 필요한 경우 배경음, 효과음, 음악을 설명합니다.",
+      "**audio**를 **Preview Audio** 또는 **Save Audio**에 연결하고 실행합니다. 입력을 더하기 전에 결과를 들어 봅니다.",
+      "사용 권한이 있는 참조 오디오를 첨부하고 `@audio1`, `@audio2`처럼 지정합니다. 이미지를 참고하려면 인물 이미지 한 장을 첨부하고 말하는 방식을 설명합니다.",
+      "기존 영상에 새 사운드트랙을 만들려면 **video to audio**, 다른 언어로 더빙하려면 **video translation**을 선택합니다. 믹스에서 개별 트랙을 얻으려면 **stem separation**을 사용합니다.",
+      "더빙할 때는 대상 언어를 선택하고 필요하면 자막을 요청합니다. 스템 분리에는 믹스와 추출할 트랙을 지정합니다."
+    ],
+    "intro": "Seed Audio 1.5를 사용하면 대사, 배경음, 효과음, 음악을 한 장면 안에서 연출할 수 있습니다. 첫 실행, 참조 입력, 더빙과 공개 사례를 정리했습니다.",
+    "overview": "첫 생성, 장면의 사운드 연출, 더빙, 타임코드 제어를 다룹니다.",
+    "fields": "각 사례에는 출처, 제작자, 적용 방법, 근거 유형과 날짜가 있습니다.",
+    "note": "실행 가능한 연동 워크플로와 이미 녹음된 공개 예시의 근거를 구분했습니다.",
+    "corrections": "깨진 링크, 잘못된 출처 표기 또는 권리 문제는 다음에 알려 주세요",
+    "cases": {
+      "1": [
+        "ComfyUI에서 첫 오디오 클립 만들기",
+        "노드를 오디오 미리보기에 연결해 한 줄의 대사를 생성합니다.",
+        "BytePlus 문서는 텍스트 생성과 참조 입력, 영상 번역, 스템 분리 모드 전환을 설명합니다."
+      ],
+      "2": [
+        "Pippit에서 해안의 소리 연출하기",
+        "하나의 지시에서 파도, 바람, 음악의 우선순위를 정합니다.",
+        "Pippit은 파도 소리를 전면에 둔 재생 가능한 예시와 프롬프트를 제공합니다."
+      ],
+      "3": [
+        "더빙과 타임코드 광고 들어 보기",
+        "두 예시에서 대사, 효과음과 음악이 각각 언제 들어오는지 비교합니다.",
+        "Popcraft의 더빙 영상에는 음원 구성 표시가 있고, 광고는 여러 목소리와 효과가 시간에 맞춰 배치되는 예를 보여 줍니다."
+      ]
+    }
+  },
+  "de": {
+    "headings": {
+      "title": "Anleitung und Anwendungsfälle",
+      "quick": "So verwenden Sie Seed Audio 1.5",
+      "docs": "BytePlus-Anleitung zum Knoten öffnen",
+      "history": "Alle 21 Fälle von Seed Audio 1.0 ansehen",
+      "intro": "Einführung",
+      "overview": "Überblick",
+      "count": "ausgewählte Fälle zu Seed Audio 1.5",
+      "menu": "Inhalt",
+      "case": "Fall",
+      "goal": "Was Sie ausprobieren können",
+      "workflows": "Arbeitsabläufe für Szenenton",
+      "by": "von",
+      "observed": "Abrufdatum. Die Quelle nennt kein Veröffentlichungsdatum.",
+      "video": "Synchronbeispiel abspielen",
+      "audio": "Zeitgesteuerten Werbeclip abspielen",
+      "history_section": "Archiv für Seed Audio 1.0",
+      "related": "Verwandte Repositories",
+      "ack": "Danksagung",
+      "coast": "Küstenszene abspielen",
+      "sample": "Diesen Startprompt kopieren"
+    },
+    "steps": [
+      "Installieren oder aktualisieren Sie das BytePlus-ModelArk-Paket in ComfyUI. Richten Sie Ihr ModelArk-Konto nach der Anleitung für Singapur ein.",
+      "Fügen Sie **BytePlus Seed Audio 1.5** hinzu und wählen Sie **text to audio**. Geben Sie eine kurze Dialogzeile ein und beschreiben Sie Stimme, Vortrag und bei Bedarf Umgebung, Effekte oder Musik.",
+      "Verbinden Sie **audio** mit **Preview Audio** oder **Save Audio** und führen Sie den Ablauf aus. Hören Sie das Ergebnis an, bevor Sie weitere Eingaben hinzufügen.",
+      "Hängen Sie freigegebene Referenzaufnahmen an und geben Sie `@audio1`, `@audio2` usw. an. Für eine Bildreferenz fügen Sie ein Charakterbild hinzu und beschreiben die Sprechweise.",
+      "Verwenden Sie **video to audio** für eine neue Tonspur zu einem vorhandenen Video oder **video translation** zum Synchronisieren. Nutzen Sie **stem separation**, um die Spuren eines Mixes zu trennen.",
+      "Wählen Sie beim Synchronisieren die Zielsprache und bei Bedarf Untertitel. Geben Sie zur Spurtrennung einen Mix und die gewünschten Spuren an."
+    ],
+    "intro": "Mit Seed Audio 1.5 lassen sich Dialog, Umgebung, Effekte und Musik in einer Szene gemeinsam gestalten. Der Leitfaden zeigt erste Schritte, Referenzen und öffentliche Beispiele.",
+    "overview": "Die Auswahl reicht vom ersten Clip über die Tongestaltung bis zu Synchronisation und zeitgesteuerten Einsätzen.",
+    "fields": "Zu jedem Fall finden Sie Quelle, Urheber, Handlungshinweis, Belegart und Datum.",
+    "note": "Die Sammlung unterscheidet nachvollziehbare Integrationen und vorproduzierte Hörbeispiele.",
+    "corrections": "Melden Sie defekte Links, falsche Zuordnungen oder Rechtefragen unter",
+    "cases": {
+      "1": [
+        "Einen ersten Clip in ComfyUI erzeugen",
+        "Verbinden Sie den Knoten mit der Hörvorschau und erzeugen Sie eine Dialogzeile.",
+        "BytePlus beschreibt die Erzeugung aus Text und den Wechsel zu Referenzen, Videoübersetzung oder Spurtrennung."
+      ],
+      "2": [
+        "Eine Küstenkulisse in Pippit gestalten",
+        "Legen Sie in einer Anweisung fest, wie laut Wellen, Wind und Musik im Verhältnis sein sollen.",
+        "Pippit zeigt eine abspielbare Szene mit Wellen im Vordergrund und veröffentlicht die passende Anweisung."
+      ],
+      "3": [
+        "Synchronisation und zeitgesteuerte Werbung anhören",
+        "Vergleichen Sie die Einsätze von Stimmen, Effekten und Musik in beiden Beispielen.",
+        "Popcraft zeigt ein Video mit beschrifteten Tonebenen und einen Werbeclip mit zeitlich angeordneten Stimmen und Effekten."
+      ]
+    }
+  },
+  "fr": {
+    "headings": {
+      "title": "Guide et cas d’usage",
+      "quick": "Comment utiliser Seed Audio 1.5",
+      "docs": "Ouvrir le guide du nœud BytePlus",
+      "history": "Consulter les 21 cas de Seed Audio 1.0",
+      "intro": "Introduction",
+      "overview": "Vue d’ensemble",
+      "count": "cas sélectionnés de Seed Audio 1.5",
+      "menu": "Sommaire",
+      "case": "Cas",
+      "goal": "Quoi essayer",
+      "workflows": "Flux de création sonore",
+      "by": "par",
+      "observed": "Date de consultation. La source ne précise pas la date de publication.",
+      "video": "Lire l’exemple de doublage",
+      "audio": "Écouter la publicité minutée",
+      "history_section": "Archives de Seed Audio 1.0",
+      "related": "Dépôts associés",
+      "ack": "Remerciements",
+      "coast": "Lire la scène de bord de mer",
+      "sample": "Copier ce prompt de départ"
+    },
+    "steps": [
+      "Installez ou mettez à jour le pack BytePlus ModelArk dans ComfyUI. Suivez le guide du nœud pour configurer votre compte ModelArk pour Singapour.",
+      "Ajoutez **BytePlus Seed Audio 1.5**, choisissez **text to audio** et saisissez une réplique courte. Indiquez la voix, son interprétation et, selon la scène, l’ambiance, les effets ou la musique.",
+      "Reliez **audio** à **Preview Audio** ou **Save Audio**, lancez le flux et écoutez le résultat avant d’ajouter d’autres entrées.",
+      "Joignez des extraits autorisés et désignez les emplacements par `@audio1`, `@audio2`, etc. Pour une image de référence, joignez un portrait et décrivez la façon de parler du personnage.",
+      "Pour une vidéo existante, choisissez **video to audio** pour une nouvelle bande-son ou **video translation** pour le doublage. Utilisez **stem separation** pour isoler les pistes d’un mixage.",
+      "Pour le doublage, choisissez la langue cible et les sous-titres au besoin. Pour la séparation, indiquez le mixage et les pistes à extraire."
+    ],
+    "intro": "Seed Audio 1.5 permet de diriger ensemble les dialogues, l’ambiance, les effets et la musique. Ce guide réunit une première prise en main, des références et des exemples publics.",
+    "overview": "La sélection couvre la première génération, la mise en scène sonore, le doublage et le placement des sons dans le temps.",
+    "fields": "Chaque cas indique la source, l’auteur, une action à reproduire, le type de preuve et la date.",
+    "note": "La collection distingue les intégrations documentées des extraits déjà produits à écouter.",
+    "corrections": "Signalez les liens cassés, les erreurs de crédit ou les questions de droits via",
+    "cases": {
+      "1": [
+        "Générer un premier extrait dans ComfyUI",
+        "Reliez le nœud à l’aperçu audio et générez une seule réplique.",
+        "BytePlus décrit la génération à partir de texte et le passage aux références, à la traduction vidéo ou à la séparation des pistes."
+      ],
+      "2": [
+        "Créer une ambiance de bord de mer dans Pippit",
+        "Donnez des priorités différentes aux vagues, au vent et à la musique dans une seule consigne.",
+        "Pippit publie un extrait à écouter et une consigne qui place les vagues au premier plan."
+      ],
+      "3": [
+        "Écouter un doublage et une publicité minutée",
+        "Comparez les moments où entrent les voix, les effets et la musique.",
+        "Popcraft montre un doublage dont les couches sont annotées à l’écran et un exemple publicitaire qui répartit les voix et les effets dans le temps."
+      ]
+    }
+  },
+  "tr": {
+    "headings": {
+      "title": "Kılavuz ve kullanım örnekleri",
+      "quick": "Seed Audio 1.5 nasıl kullanılır",
+      "docs": "BytePlus düğüm kılavuzunu aç",
+      "history": "Seed Audio 1.0 için 21 vakanın tümünü gör",
+      "intro": "Giriş",
+      "overview": "Genel bakış",
+      "count": "seçilmiş Seed Audio 1.5 vakası",
+      "menu": "İçindekiler",
+      "case": "Vaka",
+      "goal": "Neyi denemeli",
+      "workflows": "Sahne sesi iş akışları",
+      "by": "yazar",
+      "observed": "İnceleme tarihi. Kaynak, yayın tarihini belirtmiyor.",
+      "video": "Dublaj örneğini oynat",
+      "audio": "Zamanlanmış reklamı dinle",
+      "history_section": "Seed Audio 1.0 arşivi",
+      "related": "İlgili depolar",
+      "ack": "Teşekkür",
+      "coast": "Kıyı sahnesini oynat",
+      "sample": "Başlangıç için bu istemi kopyalayın"
+    },
+    "steps": [
+      "ComfyUI içinde BytePlus ModelArk düğüm paketini kurun veya güncelleyin. Kılavuzu izleyerek ModelArk hesabınızı Singapur bölgesi için yapılandırın.",
+      "**BytePlus Seed Audio 1.5** düğümünü ekleyin, **text to audio** seçin ve kısa bir replik yazın. Sesi ve söyleyişi tarif edin. Gerektiğinde ortam sesi, efekt veya müzik ekleyin.",
+      "**audio** çıkışını **Preview Audio** ya da **Save Audio** düğümüne bağlayıp çalıştırın. Başka girdiler eklemeden önce sonucu dinleyin.",
+      "İzinli ses kayıtlarını ekleyip `@audio1`, `@audio2` gibi yuvaları belirtin. Görsel referans için bir karakter resmi ekleyip nasıl konuşacağını anlatın.",
+      "Mevcut videoya yeni ses üretmek için **video to audio**, başka dile dublaj için **video translation** kullanın. Karışımdaki kanalları ayırmak için **stem separation** seçin.",
+      "Dublajda hedef dili seçin, gerekirse altyazı isteyin. Kanal ayırmada karışımı verip çıkarılacak kanalları yazın."
+    ],
+    "intro": "Seed Audio 1.5 ile diyalog, ortam sesi, efekt ve müzik tek sahnede yönetilebilir. Kılavuz ilk çalıştırmayı, referansları ve açık örnekleri toplar.",
+    "overview": "İlk ses üretimi, sahne tasarımı, dublaj ve zamanlama örneklerini kapsar.",
+    "fields": "Her vaka kaynak, yapımcı, uygulanabilir öneri, kanıt türü ve tarih içerir.",
+    "note": "Belgelenmiş entegrasyonlar ve önceden kaydedilmiş dinleme örnekleri ayrı kanıt türleridir.",
+    "corrections": "Çalışmayan bağlantıları, yanlış atıfları ve hak sorunlarını şuradan bildirin",
+    "cases": {
+      "1": [
+        "ComfyUI ile ilk ses klibini üretme",
+        "Düğümü ses önizlemesine bağlayıp tek bir replik üretin.",
+        "BytePlus, metinden ses üretimini ve referans, video çevirisi veya kanal ayırma seçeneklerine geçişi anlatıyor."
+      ],
+      "2": [
+        "Pippit ile kıyı sesi tasarlama",
+        "Dalgalara, rüzgâra ve müziğe aynı talimatta ayrı öncelikler verin.",
+        "Pippit, dalgaları öne çıkaran dinlenebilir bir sahne ve ona ait talimatı paylaşıyor."
+      ],
+      "3": [
+        "Dublaj ve zamanlanmış reklamı dinleme",
+        "Seslerin, efektlerin ve müziğin hangi anlarda girdiğini karşılaştırın.",
+        "Popcraft, ses katmanlarının işaretlendiği bir dublaj videosu ve efektleri zaman çizelgesine yerleştiren bir reklam yayımlıyor."
+      ]
+    }
+  },
+  "ru": {
+    "headings": {
+      "title": "Руководство и примеры",
+      "quick": "Как пользоваться Seed Audio 1.5",
+      "docs": "Открыть руководство по узлу BytePlus",
+      "history": "Посмотреть все 21 пример Seed Audio 1.0",
+      "intro": "Введение",
+      "overview": "Обзор",
+      "count": "отобранных примера Seed Audio 1.5",
+      "menu": "Содержание",
+      "case": "Кейс",
+      "goal": "Что попробовать",
+      "workflows": "Создание звука для сцен",
+      "by": "автор",
+      "observed": "Дата просмотра. Дата публикации в источнике не указана.",
+      "video": "Воспроизвести пример дубляжа",
+      "audio": "Послушать рекламу с таймингом",
+      "history_section": "Архив Seed Audio 1.0",
+      "related": "Связанные репозитории",
+      "ack": "Благодарности",
+      "coast": "Воспроизвести сцену на побережье",
+      "sample": "Скопировать стартовый запрос"
+    },
+    "steps": [
+      "Установите или обновите пакет узлов BytePlus ModelArk в ComfyUI. По инструкции настройте учётную запись ModelArk для региона Сингапур.",
+      "Добавьте **BytePlus Seed Audio 1.5**, выберите **text to audio** и введите короткую реплику. Опишите голос и манеру речи, при необходимости добавьте фон, эффекты и музыку.",
+      "Подключите **audio** к **Preview Audio** или **Save Audio** и запустите граф. Прослушайте результат, прежде чем добавлять материалы.",
+      "Приложите разрешённые образцы голоса и укажите `@audio1`, `@audio2` и т. д. Для референса по изображению приложите портрет и опишите манеру речи.",
+      "Для новой звуковой дорожки к готовому видео используйте **video to audio**, для перевода с дубляжом — **video translation**. Режим **stem separation** выделяет отдельные дорожки из готового микса.",
+      "Для дубляжа выберите целевой язык и при необходимости запросите субтитры. Для разделения укажите исходный микс и нужные дорожки."
+    ],
+    "intro": "В Seed Audio 1.5 можно одновременно задавать диалог, звуковой фон, эффекты и музыку для сцены. Здесь собраны первые шаги, работа с референсами и открытые примеры.",
+    "overview": "В подборке есть первая генерация, режиссура звука, дубляж и привязка событий ко времени.",
+    "fields": "В каждом примере указаны источник, автор, практический приём, тип материала и дата.",
+    "note": "Материалы включают интеграции с описанием запуска и готовые образцы для прослушивания.",
+    "corrections": "Сообщить о битых ссылках, ошибках в авторстве или вопросах прав можно через",
+    "cases": {
+      "1": [
+        "Создать первый клип в ComfyUI",
+        "Подключите узел к предпрослушиванию и сгенерируйте одну реплику.",
+        "BytePlus описывает генерацию из текста и переключение на референсы, перевод видео и разделение дорожек."
+      ],
+      "2": [
+        "Воссоздать звук побережья в Pippit",
+        "В одной инструкции задайте приоритеты для волн, ветра и музыки.",
+        "Pippit публикует пример для прослушивания и запрос, выводящий волны на передний план."
+      ],
+      "3": [
+        "Сравнить дубляж и рекламу с таймингом",
+        "Послушайте, в какой момент вступают голоса, эффекты и музыка.",
+        "Popcraft показывает ролик с подписями звуковых слоёв и рекламу, где голоса и эффекты распределены по времени."
+      ]
+    }
+  }
+}

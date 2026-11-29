@@ -50,7 +50,7 @@
     },
     "13": {
       "takeaway": "先把 Seedance 成片作为 Seed Audio 的参考输入，再根据画面动作生成带时间轴的解说词，并把时序对齐当作主要评估风险。",
-      "notes": "- 证据来源：父帖展示最终格斗片段，并指向回复贴 https://x.com/aimikoda/status/2076527528227815779；该回复公开了 Midjourney、Seedance 2.0 与 Seed Audio 的完整提示词，并说明作者把成片音频作为 Seed Audio 参考。\n- 可复制做法：先把视觉打斗片段剪成最终版，再提取成片音频作为 Seed Audio 参考，同时让另一模型根据画面动作生成解说文案。\n- 实际流程：用 Midjourney 做角色和擂台素材，生成多条 Seedance 打斗片段并剪出最强片段，导出成片音频，交给 GPT-5.6 按画面写解说，再用包含时长、声线、环境、时间轴提示和 negative 约束的 Seed Audio 提示词生成解说。\n- 注意事项：作者说大约试了十次，时序仍未完全贴合，因此这更适合作为 Evaluation；预计还要继续改 prompt 或做手动同步。"
+      "notes": "- 证据来源：父帖展示最终格斗片段，并指向回复贴 [原回复](https://x.com/aimikoda/status/2076527528227815779)；该回复公开了 Midjourney、Seedance 2.0 与 Seed Audio 的完整提示词，并说明作者把成片音频作为 Seed Audio 参考。\n- 可复制做法：先把视觉打斗片段剪成最终版，再提取成片音频作为 Seed Audio 参考，同时让另一模型根据画面动作生成解说文案。\n- 实际流程：用 Midjourney 做角色和擂台素材，生成多条 Seedance 打斗片段并剪出最强片段，导出成片音频，交给 GPT-5.6 按画面写解说，再用包含时长、声线、环境、时间轴提示和 negative 约束的 Seed Audio 提示词生成解说。\n- 注意事项：作者说大约试了十次，时序仍未完全贴合，因此这更适合作为 Evaluation；预计还要继续改 prompt 或做手动同步。"
     },
     "14": {
       "takeaway": "先用 Seed Audio 克隆自己的声音，再把生成的旁白当作时间轴骨架，驱动带文本、图形动画、BGM 和字幕的动态图形视频。",
@@ -136,7 +136,7 @@
     },
     "13": {
       "takeaway": "先把 Seedance 成片當作 Seed Audio 的參考輸入，再依照畫面動作生成帶時間軸的解說詞，並把時序對齊視為主要評估風險。",
-      "notes": "- 證據來源：父帖展示最終格鬥片段，並指向回覆貼 https://x.com/aimikoda/status/2076527528227815779；該回覆公開了 Midjourney、Seedance 2.0 與 Seed Audio 的完整提示詞，並說明作者把成片音訊當作 Seed Audio 參考。\n- 可複製做法：先把視覺打鬥片段剪成最終版，再提取成片音訊作為 Seed Audio 參考，同時讓另一個模型依照畫面動作撰寫解說文案。\n- 實際流程：用 Midjourney 製作角色與擂台素材，生成多條 Seedance 打鬥片段並剪出最強片段，匯出成片音訊，交給 GPT-5.6 依照畫面撰寫解說，再用包含時長、聲線、環境、時間軸提示與 negative 約束的 Seed Audio 提示詞生成解說。\n- 注意事項：作者表示大約試了十次，時序仍未完全貼合，因此更適合作為 Evaluation；預期還要繼續調 prompt 或做手動同步。"
+      "notes": "- 證據來源：父帖展示最終格鬥片段，並指向回覆貼 [原回覆](https://x.com/aimikoda/status/2076527528227815779)；該回覆公開了 Midjourney、Seedance 2.0 與 Seed Audio 的完整提示詞，並說明作者把成片音訊當作 Seed Audio 參考。\n- 可複製做法：先把視覺打鬥片段剪成最終版，再提取成片音訊作為 Seed Audio 參考，同時讓另一個模型依照畫面動作撰寫解說文案。\n- 實際流程：用 Midjourney 製作角色與擂台素材，生成多條 Seedance 打鬥片段並剪出最強片段，匯出成片音訊，交給 GPT-5.6 依照畫面撰寫解說，再用包含時長、聲線、環境、時間軸提示與 negative 約束的 Seed Audio 提示詞生成解說。\n- 注意事項：作者表示大約試了十次，時序仍未完全貼合，因此更適合作為 Evaluation；預期還要繼續調 prompt 或做手動同步。"
     },
     "14": {
       "takeaway": "先用 Seed Audio 複製自己的聲音，再把生成的旁白當作時間軸骨架，驅動帶文字、圖形動畫、BGM 和字幕的動態圖形影片。",
