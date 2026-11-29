@@ -78,9 +78,9 @@
 - 实际流程：先生成完整多人对白和环境声底，再生成匹配人物轮廓与氛围的关键视觉图，最后把音频和视觉一起交给 Seedance 做最终运动画面。
 - 注意事项：这个来源能证明工作流和 prompt 结构有学习价值，但不能保证长场景里每个角色都永久稳定。正式生产前要专门测试说话人区分、节奏和转场。
 
-[![案例 1 video preview](../../media/cases/case-01.jpg)](https://video.twimg.com/amplify_video/2070427848414744576/vid/avc1/1280x720/dGkKE_H5iHVsvdxR.mp4)
+[![案例 1 video preview](../../media/cases/case-01.jpg)](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-01.html)
 
-[打开视频播放页](https://video.twimg.com/amplify_video/2070427848414744576/vid/avc1/1280x720/dGkKE_H5iHVsvdxR.mp4)
+[打开视频播放页](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-01.html)
 
 类型: Tutorial | 日期: 2026-06-26
 
@@ -96,9 +96,9 @@
 - 实际流程：先让 agent 读取视频情境并产出逐镜头音频计划，再生成背景声、环境声或音效，最后按每个片段核对声音是否跟画面动作对齐。
 - 注意事项：同作者后续说明部分 SFX 仍然没有准确匹配画面动作，所以它是评估案例，不是完整教程。它的价值在于教你如何测试，以及提醒多片段视频仍有错配风险。
 
-[![案例 2 video preview](../../media/cases/case-02.jpg)](https://video.twimg.com/amplify_video/2070245820671365120/vid/avc1/1280x720/yPIHRpNeILkgd_dz.mp4)
+[![案例 2 video preview](../../media/cases/case-02.jpg)](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-02.html)
 
-[打开视频播放页](https://video.twimg.com/amplify_video/2070245820671365120/vid/avc1/1280x720/yPIHRpNeILkgd_dz.mp4)
+[打开视频播放页](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-02.html)
 
 类型: Evaluation | 日期: 2026-06-25
 
@@ -114,9 +114,9 @@
 - 实际流程：先确定音频里的情绪弧线、旁白节奏和环境声，再创建匹配场景的图片，最后把两者共同作为参考，让视频模型同时获得时间和视觉方向。
 - 注意事项：这是官方式工作流模板，不是独立 benchmark。它适合作为起点，但仍需要单独检查 lip-sync、镜头节奏，以及视频是否真的跟随音频 cue。
 
-[![案例 3 video preview](../../media/cases/case-03.jpg)](https://video.twimg.com/amplify_video/2070428838451179520/vid/avc1/1920x1080/s9tJ7bOOwIbqg6xv.mp4)
+[![案例 3 video preview](../../media/cases/case-03.jpg)](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-03.html)
 
-[打开视频播放页](https://video.twimg.com/amplify_video/2070428838451179520/vid/avc1/1920x1080/s9tJ7bOOwIbqg6xv.mp4)
+[打开视频播放页](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-03.html)
 
 类型: Tutorial | 日期: 2026-06-27
 
@@ -132,9 +132,9 @@
 - 实际流程：把场景写成短剧本，控制每句表演指令不要太长，同时保留持续背景音，让模型既能跟随情绪，也能保持场景质感。
 - 注意事项：作者认为结果较好地跟随了 prompt，但长音频仍要检查一致性。生产内容最好把长场景拆成多个 beat，避免角色情绪或背景音乐中途漂移。
 
-[![案例 4 video preview](../../media/cases/case-04.jpg)](https://video.twimg.com/amplify_video/2071252034599387136/vid/avc1/1920x1080/B6dFMCBSu9XTy1kI.mp4)
+[![案例 4 video preview](../../media/cases/case-04.jpg)](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-04.html)
 
-[打开视频播放页](https://video.twimg.com/amplify_video/2071252034599387136/vid/avc1/1920x1080/B6dFMCBSu9XTy1kI.mp4)
+[打开视频播放页](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-04.html)
 
 类型: Tutorial | 日期: 2026-06-28
 
@@ -150,9 +150,9 @@
 - 实际流程：输入角色身份、解释对象、听众困惑点和语气要求；生成后重点检查讲话是否自然，以及解释是否准确。
 - 注意事项：这是演示案例，因为来源证明了场景级语言推理和自然表达，但没有提供完整生产流程。用于教育内容时必须复核事实正确性。
 
-[![案例 5 video preview](../../media/cases/case-05.jpg)](https://video.twimg.com/amplify_video/2070922637551759361/vid/avc1/1280x720/yV5DFaF9BXwgAYwG.mp4)
+[![案例 5 video preview](../../media/cases/case-05.jpg)](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-05.html)
 
-[打开视频播放页](https://video.twimg.com/amplify_video/2070922637551759361/vid/avc1/1280x720/yV5DFaF9BXwgAYwG.mp4)
+[打开视频播放页](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-05.html)
 
 类型: Demo | 日期: 2026-06-27
 
@@ -168,9 +168,9 @@
 - 实际流程：先生成一分钟左右的主持声音，挑选发音稳定的片段，按视频台词切分，再作为视频生成或 lip-sync 的声音参考。
 - 注意事项：作者明确记录了下游视频生成后声音会轻微变化，因此这个案例是工作流教程，不是声音身份稳定性的保证。最终片段仍需要后期校正。
 
-[![案例 6 video preview](../../media/cases/case-06.jpg)](https://video.twimg.com/amplify_video/2070840680382119936/vid/avc1/1280x720/kn4Q0ypgFARyGLLL.mp4)
+[![案例 6 video preview](../../media/cases/case-06.jpg)](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-06.html)
 
-[打开视频播放页](https://video.twimg.com/amplify_video/2070840680382119936/vid/avc1/1280x720/kn4Q0ypgFARyGLLL.mp4)
+[打开视频播放页](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-06.html)
 
 类型: Tutorial | 日期: 2026-06-27
 
@@ -186,9 +186,9 @@
 - 实际流程：从短旁白或配音请求开始，在 Claude 内调用 MCP 生成，再检查输出语言、声音身份和媒体工作流是否满足目标。
 - 注意事项：这是集成案例，不是质量评测。来源证明了可访问路径和产品入口，但不能独立证明 50 多种语言的配音质量都可靠。
 
-[![案例 7 video preview](../../media/cases/case-07.jpg)](https://video.twimg.com/amplify_video/2070916180701790210/vid/avc1/1920x1080/ZbbVXCjQ1t3UIZm-.mp4)
+[![案例 7 video preview](../../media/cases/case-07.jpg)](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-07.html)
 
-[打开视频播放页](https://video.twimg.com/amplify_video/2070916180701790210/vid/avc1/1920x1080/ZbbVXCjQ1t3UIZm-.mp4)
+[打开视频播放页](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-07.html)
 
 类型: Integration | 日期: 2026-06-27
 
@@ -204,9 +204,9 @@
 - 实际流程：分别用普通声线和高声线跑短片段，跟参考音频做对比；如果你还需要图像引导，要单独测，因为来源指出音频和图像 reference 不能合用。
 - 注意事项：这个案例的核心不是宣称 Seed-Audio 永远更好，而是把表现好和需要谨慎的地方都列出来，所以标注为评估。
 
-[![案例 8 video preview](../../media/cases/case-08.jpg)](https://video.twimg.com/amplify_video/2070428838451179520/vid/avc1/1920x1080/s9tJ7bOOwIbqg6xv.mp4)
+[![案例 8 video preview](../../media/cases/case-08.jpg)](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-08.html)
 
-[打开视频播放页](https://video.twimg.com/amplify_video/2070428838451179520/vid/avc1/1920x1080/s9tJ7bOOwIbqg6xv.mp4)
+[打开视频播放页](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-08.html)
 
 类型: Evaluation | 日期: 2026-06-26
 
@@ -222,9 +222,9 @@
 - 实际流程：选择有公开来源的文字故事，拆成旁白段落，生成声音，再搭配简单视觉、字幕或视频素材，最后观察这种格式能否重复生产。
 - 注意事项：这是演示案例，不等于版权或增长已经成立。正式使用时要处理授权和来源标注，也要用真实发布数据验证它是否能成为内容渠道。
 
-[![案例 9 video preview](../../media/cases/case-09.jpg)](https://video.twimg.com/amplify_video/2071484888499531776/vid/avc1/1920x1080/LxcuOZA6E0g50PPq.mp4)
+[![案例 9 video preview](../../media/cases/case-09.jpg)](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-09.html)
 
-[打开视频播放页](https://video.twimg.com/amplify_video/2071484888499531776/vid/avc1/1920x1080/LxcuOZA6E0g50PPq.mp4)
+[打开视频播放页](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-09.html)
 
 类型: Demo | 日期: 2026-06-29
 
@@ -256,9 +256,9 @@
 - 实际流程：先生成 10 到 15 秒短音频，对比它和视频模型原生音频的表现；只有当声音方向足够强时，再进入下游视频生成。
 - 注意事项：评论里补充了 reference voice conversion 可能失败，以及生成音频如何最好地进入 Seedance lip-sync 仍未解决。因此它是评估案例，不是完整最终管线。
 
-[![案例 11 video preview](../../media/cases/case-11.jpg)](https://video.twimg.com/amplify_video/2070286932232294400/vid/avc1/1280x720/5AP7aNntuIP4Wqf1.mp4)
+[![案例 11 video preview](../../media/cases/case-11.jpg)](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-11.html)
 
-[打开视频播放页](https://video.twimg.com/amplify_video/2070286932232294400/vid/avc1/1280x720/5AP7aNntuIP4Wqf1.mp4)
+[打开视频播放页](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-11.html)
 
 类型: Evaluation | 日期: 2026-06-25
 
@@ -290,9 +290,9 @@
 - 实际流程：用 Midjourney 做角色和擂台素材，生成多条 Seedance 打斗片段并剪出最强片段，导出成片音频，交给 GPT-5.6 按画面写解说，再用包含时长、声线、环境、时间轴提示和 negative 约束的 Seed Audio 提示词生成解说。
 - 注意事项：作者说大约试了十次，时序仍未完全贴合，因此这更适合作为 Evaluation；预计还要继续改 prompt 或做手动同步。
 
-[![案例 13 video preview](../../media/cases/case-13.jpg)](https://video.twimg.com/amplify_video/2076526024506880000/vid/avc1/1280x720/9SKzigp46SP0LAyp.mp4?tag=28)
+[![案例 13 video preview](../../media/cases/case-13.jpg)](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-13.html)
 
-[打开视频播放页](https://video.twimg.com/amplify_video/2076526024506880000/vid/avc1/1280x720/9SKzigp46SP0LAyp.mp4?tag=28)
+[打开视频播放页](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-13.html)
 
 类型: Evaluation | 日期: 2026-07-13
 
@@ -308,9 +308,9 @@
 - 实际流程：先准备源声音并在 Seed Audio 中生成旁白，锁定目标时长，再按这段旁白长度设计分镜，补齐文本和图形动作，渲染视频后把旁白、音乐、音效和字幕一起混到最终成片。
 - 注意事项：这条帖子证明了工作流形态和所用工具链，但没有公开具体 prompt 或节点配置。适合把它当成可迁移的生产模式，而不是 prompt 复现案例。
 
-[![案例 14 video preview](../../media/cases/case-14.jpg)](https://video.twimg.com/amplify_video/2077648505322250241/vid/avc1/720x1280/Eboc6THzRiFRUNP7.mp4?tag=29)
+[![案例 14 video preview](../../media/cases/case-14.jpg)](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-14.html)
 
-[打开视频播放页](https://video.twimg.com/amplify_video/2077648505322250241/vid/avc1/720x1280/Eboc6THzRiFRUNP7.mp4?tag=29)
+[打开视频播放页](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-14.html)
 
 类型: Tutorial | 日期: 2026-07-16
 
@@ -326,9 +326,9 @@
 - 实际流程：先把源视频交给 agent，要求它改写语气；让 agent 理解视频内容并生成新脚本；再用 Seed Audio 产出替代旁白，随后重建或扩展画面，并把节奏与配乐单独复核。
 - 注意事项：作者明确指出节奏和速度仍需人工打磨，图像质感仍受模型选择限制，而且 ElevenLabs 的配乐尝试失败了。因此它更适合作为评估型流程，而不是无监督成片方案。
 
-[![案例 15 video preview](../../media/cases/case-15.jpg)](https://video.twimg.com/amplify_video/2077137526414852096/vid/avc1/1920x1080/ErkJ2iCaiWebW1m0.mp4?tag=28)
+[![案例 15 video preview](../../media/cases/case-15.jpg)](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-15.html)
 
-[打开视频播放页](https://video.twimg.com/amplify_video/2077137526414852096/vid/avc1/1920x1080/ErkJ2iCaiWebW1m0.mp4?tag=28)
+[打开视频播放页](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-15.html)
 
 类型: Evaluation | 日期: 2026-07-14
 
@@ -360,9 +360,9 @@
 - 实际流程：先做 4K 角色设定图，把每个镜头先生成静帧再送进 Seedance，把视频 prompt 写成 camera-action-light 的分拍结构，按音乐时间点对齐最终剪辑，再用 Seed Audio 补旁白空档和重点音效。
 - 注意事项：这个线程公开了 prompt 结构和流程顺序，但没有放出可直接复用的 Seed Audio prompt，也没有提供与其他音频栈的受控对比。
 
-[![案例 17 video preview](../../media/cases/case-17.jpg)](https://video.twimg.com/amplify_video/2078145998799736832/vid/avc1/1678x720/wS5VkrQilZpJtQZ7.mp4?tag=14)
+[![案例 17 video preview](../../media/cases/case-17.jpg)](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-17.html)
 
-[打开视频播放页](https://video.twimg.com/amplify_video/2078145998799736832/vid/avc1/1678x720/wS5VkrQilZpJtQZ7.mp4?tag=14)
+[打开视频播放页](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-17.html)
 
 类型: Tutorial | 日期: 2026-07-17
 
@@ -378,9 +378,9 @@
 - 实际流程：先在 Krea 2 里设计关键图，把它当作 Seedance 的视觉锚点生成短动画镜头，保持 text prompting 轻量，再让 Seed Audio 提供配乐，并在 CapCut 里完成节奏和收尾。
 - 注意事项：这个帖子证明了“两张图也能做完整动画短片”的模式，但没有公开精确 prompt，也没有说明镜头之间是否还做过额外清理。
 
-[![案例 18 video preview](../../media/cases/case-18.jpg)](https://video.twimg.com/amplify_video/2077822023544475648/vid/avc1/1920x1080/zYt1XR4ZsRe5ieSG.mp4?tag=29)
+[![案例 18 video preview](../../media/cases/case-18.jpg)](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-18.html)
 
-[打开视频播放页](https://video.twimg.com/amplify_video/2077822023544475648/vid/avc1/1920x1080/zYt1XR4ZsRe5ieSG.mp4?tag=29)
+[打开视频播放页](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-18.html)
 
 类型: Demo | 日期: 2026-07-16
 
@@ -396,9 +396,9 @@
 - 实际流程：先导出一段完成版视频，保留一版基线音频，再用 Seed Audio 重做第二版音轨，只比较两版在情绪、口音和声音身份泄漏上的差别。
 - 注意事项：这是单一创作者的定性评测，没有公开 prompt、参考音频或量化基准。应把它当作比较方法，不是最终排行榜结论。
 
-[![案例 19 video preview](../../media/cases/case-19.jpg)](https://video.twimg.com/amplify_video/2079027590048960513/vid/avc1/720x1280/vh1wwExZuBJmjJoX.mp4?tag=14)
+[![案例 19 video preview](../../media/cases/case-19.jpg)](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-19.html)
 
-[打开视频播放页](https://video.twimg.com/amplify_video/2079027590048960513/vid/avc1/720x1280/vh1wwExZuBJmjJoX.mp4?tag=14)
+[打开视频播放页](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-19.html)
 
 类型: Evaluation | 日期: 2026-07-20
 
@@ -414,9 +414,9 @@
 - 实际流程：先写一段涵盖房间音、环境声、角色行为和对白的紧凑场景描述，先生成完整音频表演，再把这段完成音频和角色图片或剧照配在一起，最后再交给视频模型去动起来。
 - 注意事项：后续公开讨论里，作者补充自己把 private voice library 接到自建工作室中。因此公开可保留的是音频优先工作流本身，不应假设同一套私有声音堆栈或 lip-sync 质量能普遍复制。
 
-[![案例 20 video preview](../../media/cases/case-20.jpg)](https://video.twimg.com/amplify_video/2079351558567796736/vid/avc1/1280x720/FCBrBhR_459ueAqq.mp4?tag=29)
+[![案例 20 video preview](../../media/cases/case-20.jpg)](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-20.html)
 
-[打开视频播放页](https://video.twimg.com/amplify_video/2079351558567796736/vid/avc1/1280x720/FCBrBhR_459ueAqq.mp4?tag=29)
+[打开视频播放页](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-20.html)
 
 类型: Tutorial | 日期: 2026-07-20
 
@@ -432,9 +432,9 @@
 - 实际流程：在搭更长的阿拉伯语流程前，先跑一次短对白或 voiceover 测试，确认生成语音是否真的可理解；如果结果一开始就崩掉，就应该及早停止，而不是把时间继续花在后面的视频或剪辑工作上。
 - 注意事项：公开讨论额外给出的只有一条精确 prompt 示例和一段结果视频，因此应只保留这个可见限制和 prompt 边界，不要外推成更广的阿拉伯语 benchmark 或隐藏设置。
 
-[![案例 21 video preview](../../media/cases/case-21.jpg)](https://video.twimg.com/amplify_video/2079632239579525120/vid/avc1/4094x2160/-GICMjVu_TdSal1c.mp4?tag=29)
+[![案例 21 video preview](../../media/cases/case-21.jpg)](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-21.html)
 
-[打开视频播放页](https://video.twimg.com/amplify_video/2079632239579525120/vid/avc1/4094x2160/-GICMjVu_TdSal1c.mp4?tag=29)
+[打开视频播放页](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-21.html)
 
 类型: Limit | 日期: 2026-07-21
 

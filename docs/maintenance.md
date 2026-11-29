@@ -22,7 +22,7 @@ python3 scripts/validate_repo.py
 git diff --check
 ```
 
-Review desktop and narrow rendering, verify source links and media playback, and check [media rights](../MEDIA_RIGHTS.md) before publishing. The historical Pages players use the original source media for playback and the repository's existing thumbnails for previews.
+Review desktop and narrow rendering, verify source links and media playback, and check [media rights](../MEDIA_RIGHTS.md) before publishing. The historical archive links to the Pages players. They serve the repository's existing thumbnails and load the original media without a referrer because the source rejects cross-site requests with a referrer. The return links open the rendered case on GitHub.
 
 ## GitHub About
 

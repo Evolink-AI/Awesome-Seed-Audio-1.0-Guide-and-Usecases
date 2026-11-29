@@ -22,6 +22,8 @@ VOICE_SOURCES = VOICE_DATA["voices"]
 VOICE_DOCS_URL = VOICE_DATA["metadata"]["source_doc_url"]
 CAMPAIGN = "awesome-seed-audio-1.0-usecases"
 MODEL_DETAIL_BASE = "https://evolink.ai/seed-audio-1-0"
+REPOSITORY_URL = "https://github.com/Evolink-AI/Awesome-Seed-Audio-1.0-Guide-and-Usecases"
+PAGES_PLAYER_BASE = "https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player"
 def utm_url(base_url: str, medium: str, content: str) -> str:
     separator = "&" if "?" in base_url else "?"
     return f"{base_url}{separator}utm_source=github&utm_medium={medium}&utm_campaign={CAMPAIGN}&utm_content={content}"
@@ -691,13 +693,13 @@ def build_case_details(locale: str) -> list[str]:
         )
         media = case.get("media") or {}
         if media.get("type") == "video" and media.get("thumbnail_path") and media.get("download_url"):
-            video_url = media["download_url"]
+            player_url = f"{PAGES_PLAYER_BASE}/case-{case['number']:02d}.html"
             poster_url = media["thumbnail_path"]
             lines.extend(
                 [
-                    f"[![{tr(locale, 'case')} {case['number']} video preview]({poster_url})]({video_url})",
+                    f"[![{tr(locale, 'case')} {case['number']} video preview]({poster_url})]({player_url})",
                     "",
-                    f"[{tr(locale, 'open_video')}]({video_url})",
+                    f"[{tr(locale, 'open_video')}]({player_url})",
                     "",
                 ]
             )
@@ -788,11 +790,13 @@ def build_player_page(case: dict) -> str:
     author_url = html.escape(case["author_url"], quote=True)
     video_src = html.escape(media["download_url"], quote=True)
     poster_src = html.escape(f"../../{media['thumbnail_path']}", quote=True)
+    case_url = f"{REPOSITORY_URL}/blob/main/{HISTORY}/README.md#case-{number}"
     return f"""<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
   <title>Case {number}: {title} | Seed-Audio 1.0</title>
   <style>
     :root {{
@@ -861,7 +865,7 @@ def build_player_page(case: dict) -> str:
       </video>
     </div>
     <p class="links">
-      <a href="../seed-audio-1.0/README.md#case-{number}">Back to the Seed Audio 1.0 case</a>
+      <a href="{case_url}">Back to the Seed Audio 1.0 case</a>
       <a href="{video_src}">Open MP4 file</a>
     </p>
   </main>

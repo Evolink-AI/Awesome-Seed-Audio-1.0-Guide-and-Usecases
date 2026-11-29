@@ -78,9 +78,9 @@ Bu Türkçe README kaynak bağlantılarını, atıfları ve ankrajları korur; k
 - Pratik iş akışı: Önce çok konuşmacılı ses yatağını üretin, ardından uyumlu silüet ve atmosfere sahip ana görseli oluşturun, sonra sesi ve görsel bağlamı Seedance'e verin.
 - Dikkat noktaları: Kanıt, workflow tasarımını ve prompt yapısını destekler; uzun sahnelerde kusursuz konuşmacı ayrımı kanıtlamaz. Prodüksiyon diyaloğundan önce karakter kimliği ve zamanlamayı test edin.
 
-[![Vaka 1 video preview](../../media/cases/case-01.jpg)](https://video.twimg.com/amplify_video/2070427848414744576/vid/avc1/1280x720/dGkKE_H5iHVsvdxR.mp4)
+[![Vaka 1 video preview](../../media/cases/case-01.jpg)](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-01.html)
 
-[Video oynatma sayfasını aç](https://video.twimg.com/amplify_video/2070427848414744576/vid/avc1/1280x720/dGkKE_H5iHVsvdxR.mp4)
+[Video oynatma sayfasını aç](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-01.html)
 
 Tür: Tutorial | Tarih: 2026-06-26
 
@@ -96,9 +96,9 @@ Tür: Tutorial | Tarih: 2026-06-26
 - Pratik iş akışı: Videonun bağlamını agente verin, sahne sahne ses planı isteyin, müzik veya efekt katmanını üretin ve sonucu tüm dakika yerine klip bazında karşılaştırın.
 - Dikkat noktaları: Aynı kaynak bazı efektlerin ekrandaki eylemle hâlâ tam örtüşmediğini söylüyor. Bu yüzden Tutorial değil Evaluation: yararlı bir test yöntemi verir ve uyumsuzluk riskini saklar.
 
-[![Vaka 2 video preview](../../media/cases/case-02.jpg)](https://video.twimg.com/amplify_video/2070245820671365120/vid/avc1/1280x720/yPIHRpNeILkgd_dz.mp4)
+[![Vaka 2 video preview](../../media/cases/case-02.jpg)](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-02.html)
 
-[Video oynatma sayfasını aç](https://video.twimg.com/amplify_video/2070245820671365120/vid/avc1/1280x720/yPIHRpNeILkgd_dz.mp4)
+[Video oynatma sayfasını aç](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-02.html)
 
 Tür: Evaluation | Tarih: 2026-06-25
 
@@ -114,9 +114,9 @@ Tür: Evaluation | Tarih: 2026-06-25
 - Pratik iş akışı: Duygusal ritmi önce ses promptunda belirleyin, sahneye uygun bir görsel seçin veya üretin, sonra video modeline aynı anda zaman ve görsel yön veren iki referansı sağlayın.
 - Dikkat noktaları: Bu resmi bir workflow kalıbı, bağımsız benchmark değil. Başlangıç reçetesi olarak yararlı olsa da lip-sync, kesim zamanlaması ve videonun ses ipuçlarını ne kadar izlediği ayrıca test edilmeli.
 
-[![Vaka 3 video preview](../../media/cases/case-03.jpg)](https://video.twimg.com/amplify_video/2070428838451179520/vid/avc1/1920x1080/s9tJ7bOOwIbqg6xv.mp4)
+[![Vaka 3 video preview](../../media/cases/case-03.jpg)](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-03.html)
 
-[Video oynatma sayfasını aç](https://video.twimg.com/amplify_video/2070428838451179520/vid/avc1/1920x1080/s9tJ7bOOwIbqg6xv.mp4)
+[Video oynatma sayfasını aç](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-03.html)
 
 Tür: Tutorial | Tarih: 2026-06-27
 
@@ -132,9 +132,9 @@ Tür: Tutorial | Tarih: 2026-06-27
 - Pratik iş akışı: Sahneyi kısa senaryo olarak hazırlayın, her replik yönlendirmesini birkaç kelimeyle sınırlayın, kalıcı arka plan sesi ekleyin ve modelin duygu ile tempoyu takip edip etmediğini dinleyin.
 - Dikkat noktaları: Kaynak sonucun promptu iyi izlediğini söylüyor, fakat uzun biçim tutarlılığı hâlâ kontrol gerektirir. Prodüksiyonda duygu veya müzik kayıyorsa sahneyi küçük beat'lere bölün.
 
-[![Vaka 4 video preview](../../media/cases/case-04.jpg)](https://video.twimg.com/amplify_video/2071252034599387136/vid/avc1/1920x1080/B6dFMCBSu9XTy1kI.mp4)
+[![Vaka 4 video preview](../../media/cases/case-04.jpg)](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-04.html)
 
-[Video oynatma sayfasını aç](https://video.twimg.com/amplify_video/2071252034599387136/vid/avc1/1920x1080/B6dFMCBSu9XTy1kI.mp4)
+[Video oynatma sayfasını aç](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-04.html)
 
 Tür: Tutorial | Tarih: 2026-06-28
 
@@ -150,9 +150,9 @@ Tür: Tutorial | Tarih: 2026-06-28
 - Pratik iş akışı: Modele rolleri, açıklanacak kavramı ve konuşma ilişkisini verin; sonra konuşmanın doğal olup olmadığını ve açıklamanın doğru kalıp kalmadığını değerlendirin.
 - Dikkat noktaları: Bu bir Demo; sahne düzeyi dil akıl yürütmesi ve doğal performans gösterir, ama tekrarlanabilir benchmark sunmaz. Eğitimde kullanıyorsanız olguları kontrol edin.
 
-[![Vaka 5 video preview](../../media/cases/case-05.jpg)](https://video.twimg.com/amplify_video/2070922637551759361/vid/avc1/1280x720/yV5DFaF9BXwgAYwG.mp4)
+[![Vaka 5 video preview](../../media/cases/case-05.jpg)](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-05.html)
 
-[Video oynatma sayfasını aç](https://video.twimg.com/amplify_video/2070922637551759361/vid/avc1/1280x720/yV5DFaF9BXwgAYwG.mp4)
+[Video oynatma sayfasını aç](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-05.html)
 
 Tür: Demo | Tarih: 2026-06-27
 
@@ -168,9 +168,9 @@ Tür: Demo | Tarih: 2026-06-27
 - Pratik iş akışı: Daha uzun ve temiz bir ses örneği üretin, kısa parçalara kesin, bu parçaları video referansı olarak kullanın ve video geçişinden sonra oluşan drift'i düzenleyin.
 - Dikkat noktaları: Yazar, sesin Seedance ile videoya dönüştüğünde biraz değiştiğini açıkça söylüyor. Bu merkezi uyarıdır: workflow kurma Tutorial'ıdır, sabit ses kimliği garantisi değildir.
 
-[![Vaka 6 video preview](../../media/cases/case-06.jpg)](https://video.twimg.com/amplify_video/2070840680382119936/vid/avc1/1280x720/kn4Q0ypgFARyGLLL.mp4)
+[![Vaka 6 video preview](../../media/cases/case-06.jpg)](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-06.html)
 
-[Video oynatma sayfasını aç](https://video.twimg.com/amplify_video/2070840680382119936/vid/avc1/1280x720/kn4Q0ypgFARyGLLL.mp4)
+[Video oynatma sayfasını aç](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-06.html)
 
 Tür: Tutorial | Tarih: 2026-06-27
 
@@ -186,9 +186,9 @@ Tür: Tutorial | Tarih: 2026-06-27
 - Pratik iş akışı: Claude içinde kısa bir voiceover veya çok dilli ses isteğiyle başlayın, MCP rotasından üretin ve çıktının hedef dile, ses kimliğine ve medya workflowuna uyup uymadığını inceleyin.
 - Dikkat noktaları: Bu Integration, kalite değerlendirmesi değil. Gönderi erişilebilirliği ve workflow yüzeyini kanıtlar, fakat 50+ dilde kaliteyi bağımsız doğrulamaz.
 
-[![Vaka 7 video preview](../../media/cases/case-07.jpg)](https://video.twimg.com/amplify_video/2070916180701790210/vid/avc1/1920x1080/ZbbVXCjQ1t3UIZm-.mp4)
+[![Vaka 7 video preview](../../media/cases/case-07.jpg)](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-07.html)
 
-[Video oynatma sayfasını aç](https://video.twimg.com/amplify_video/2070916180701790210/vid/avc1/1920x1080/ZbbVXCjQ1t3UIZm-.mp4)
+[Video oynatma sayfasını aç](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-07.html)
 
 Tür: Integration | Tarih: 2026-06-27
 
@@ -204,9 +204,9 @@ Tür: Integration | Tarih: 2026-06-27
 - Pratik iş akışı: Normal ve yüksek ses çizgilerinde kısa klipler üretin, referans sesle karşılaştırın ve görsel yönlendirmeli akışları ayrı test edin; kaynak ses ve görsel referansın birleşmediğini söylüyor.
 - Dikkat noktaları: Bu Evaluation, çünkü ana değeri sınır haritasıdır. Ders “Seed-Audio her zaman daha iyi” değil; nerede iyi çalıştığı ve nerede hâlâ test gerektiğidir.
 
-[![Vaka 8 video preview](../../media/cases/case-08.jpg)](https://video.twimg.com/amplify_video/2070428838451179520/vid/avc1/1920x1080/s9tJ7bOOwIbqg6xv.mp4)
+[![Vaka 8 video preview](../../media/cases/case-08.jpg)](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-08.html)
 
-[Video oynatma sayfasını aç](https://video.twimg.com/amplify_video/2070428838451179520/vid/avc1/1920x1080/s9tJ7bOOwIbqg6xv.mp4)
+[Video oynatma sayfasını aç](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-08.html)
 
 Tür: Evaluation | Tarih: 2026-06-26
 
@@ -222,9 +222,9 @@ Tür: Evaluation | Tarih: 2026-06-26
 - Pratik iş akışı: Açık bir metin hikâyesi seçin, anlatım bölümlerine uyarlayın, sesi üretin, basit görseller veya altyazılarla eşleştirin ve formatın tekrarlanabilir içerik hattı olup olmadığını ölçün.
 - Dikkat noktaları: Bu Demo; haklar veya büyüme garantisi değil. Hikâye içeriği için izin ya da doğru kaynak yönetimi ve “ölçeklenebilir kanal” demeden önce izleyici testi gerekir.
 
-[![Vaka 9 video preview](../../media/cases/case-09.jpg)](https://video.twimg.com/amplify_video/2071484888499531776/vid/avc1/1920x1080/LxcuOZA6E0g50PPq.mp4)
+[![Vaka 9 video preview](../../media/cases/case-09.jpg)](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-09.html)
 
-[Video oynatma sayfasını aç](https://video.twimg.com/amplify_video/2071484888499531776/vid/avc1/1920x1080/LxcuOZA6E0g50PPq.mp4)
+[Video oynatma sayfasını aç](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-09.html)
 
 Tür: Demo | Tarih: 2026-06-29
 
@@ -256,9 +256,9 @@ Tür: Evaluation | Tarih: 2026-06-26
 - Pratik iş akışı: Önce 10-15 saniyelik kısa ses testleri üretin, video modelinin yerel sesiyle karşılaştırın ve ancak ses yönü yeterince güçlüyse sonraki video aşamasına geçin.
 - Dikkat noktaları: Yorumlar referans ses dönüşümü ve üretilen sesi Seedance lip-sync ile kullanma konusunda açık sorunlar ekliyor. Bu hâlâ Evaluation: düşük maliyetli test rolünü doğrular, tam final pipeline değil.
 
-[![Vaka 11 video preview](../../media/cases/case-11.jpg)](https://video.twimg.com/amplify_video/2070286932232294400/vid/avc1/1280x720/5AP7aNntuIP4Wqf1.mp4)
+[![Vaka 11 video preview](../../media/cases/case-11.jpg)](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-11.html)
 
-[Video oynatma sayfasını aç](https://video.twimg.com/amplify_video/2070286932232294400/vid/avc1/1280x720/5AP7aNntuIP4Wqf1.mp4)
+[Video oynatma sayfasını aç](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-11.html)
 
 Tür: Evaluation | Tarih: 2026-06-25
 
@@ -290,9 +290,9 @@ Tür: Tutorial | Tarih: 2026-07-12
 - Pratik iş akışı: Karakterleri ve ringi Midjourney'de oluşturun, birden çok Seedance dövüş geçişi üretin, en güçlü anları kurgulayın, son sesi çıkarın, GPT-5.6'ya klibe göre anlatım yazdırın ve ardından süre, ses tonu, ambiyans, zaman çizgisi cue'ları ve negative kısıtları içeren bir Seed Audio promptu kurun.
 - Dikkat noktaları: Kaynağa göre yaklaşık on denemeden sonra bile zamanlama tam oturmuyor. Bu yüzden bunu Tutorial değil Evaluation olarak ele alın; ek prompt iyileştirmesi veya manuel senkron bekleyin.
 
-[![Vaka 13 video preview](../../media/cases/case-13.jpg)](https://video.twimg.com/amplify_video/2076526024506880000/vid/avc1/1280x720/9SKzigp46SP0LAyp.mp4?tag=28)
+[![Vaka 13 video preview](../../media/cases/case-13.jpg)](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-13.html)
 
-[Video oynatma sayfasını aç](https://video.twimg.com/amplify_video/2076526024506880000/vid/avc1/1280x720/9SKzigp46SP0LAyp.mp4?tag=28)
+[Video oynatma sayfasını aç](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-13.html)
 
 Tür: Evaluation | Tarih: 2026-07-13
 
@@ -308,9 +308,9 @@ Tür: Evaluation | Tarih: 2026-07-13
 - Pratik iş akışı: kaynak sesi hazırlayın, Seed Audio içinde anlatımı üretin, hedef süreyi sabitleyin, storyboard'u bu sürenin etrafında kurun, destekleyici metin ve grafik hareketlerini üretin, videoyu render edin ve sonrasında anlatım, müzik, efekt ve altyazıları final çıktıda birleştirin.
 - Dikkat noktaları: Bu gönderi iş akışının şeklini ve araç zincirini kanıtlıyor, ancak tam promptları veya node ayarlarını açıklamıyor. Bunu prompt çoğaltma örneği değil, taşınabilir bir üretim kalıbı olarak kullanın.
 
-[![Vaka 14 video preview](../../media/cases/case-14.jpg)](https://video.twimg.com/amplify_video/2077648505322250241/vid/avc1/720x1280/Eboc6THzRiFRUNP7.mp4?tag=29)
+[![Vaka 14 video preview](../../media/cases/case-14.jpg)](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-14.html)
 
-[Video oynatma sayfasını aç](https://video.twimg.com/amplify_video/2077648505322250241/vid/avc1/720x1280/Eboc6THzRiFRUNP7.mp4?tag=29)
+[Video oynatma sayfasını aç](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-14.html)
 
 Tür: Tutorial | Tarih: 2026-07-16
 
@@ -326,9 +326,9 @@ Tür: Tutorial | Tarih: 2026-07-16
 - Pratik iş akışı: kaynak videoyu ajana verin, ton değişimi isteyin, klibi analiz edip yeni senaryoyu yazmasını sağlayın, Seed Audio ile yedek seslendirmeyi üretin, görselleri yeniden kurun veya genişletin ve ardından pacing ile müziği ayrı ayrı gözden geçirin.
 - Dikkat noktaları: Yazar pacing ve temponun hâlâ çalışma istediğini, görsel dokunun model seçimine bağlı kaldığını ve ElevenLabs içindeki müzik denemesinin başarısız olduğunu açıkça söylüyor. Bunu manuel kontrol gerektiren bir değerlendirme iş akışı olarak ele alın.
 
-[![Vaka 15 video preview](../../media/cases/case-15.jpg)](https://video.twimg.com/amplify_video/2077137526414852096/vid/avc1/1920x1080/ErkJ2iCaiWebW1m0.mp4?tag=28)
+[![Vaka 15 video preview](../../media/cases/case-15.jpg)](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-15.html)
 
-[Video oynatma sayfasını aç](https://video.twimg.com/amplify_video/2077137526414852096/vid/avc1/1920x1080/ErkJ2iCaiWebW1m0.mp4?tag=28)
+[Video oynatma sayfasını aç](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-15.html)
 
 Tür: Evaluation | Tarih: 2026-07-14
 
@@ -360,9 +360,9 @@ Tür: Integration | Tarih: 2026-07-17
 - Pratik iş akışı: 4K character sheet'ler oluşturun, her shot'u önce still olarak üretip Seedance'de canlandırın, clip promptlarını camera-action-light beatleri olarak yazın, final kurguyu müzik zaman damgalarına hizalayın ve ardından Seed Audio ile anlatım boşluklarını ve vurgu efektlerini ekleyin.
 - Dikkat noktaları: thread prompt yapısını ve sırasını yayımlıyor, ancak yeniden kullanılabilir bir Seed Audio promptu veya diğer ses yığınlarıyla kontrollü karşılaştırma paylaşmıyor.
 
-[![Vaka 17 video preview](../../media/cases/case-17.jpg)](https://video.twimg.com/amplify_video/2078145998799736832/vid/avc1/1678x720/wS5VkrQilZpJtQZ7.mp4?tag=14)
+[![Vaka 17 video preview](../../media/cases/case-17.jpg)](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-17.html)
 
-[Video oynatma sayfasını aç](https://video.twimg.com/amplify_video/2078145998799736832/vid/avc1/1678x720/wS5VkrQilZpJtQZ7.mp4?tag=14)
+[Video oynatma sayfasını aç](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-17.html)
 
 Tür: Tutorial | Tarih: 2026-07-17
 
@@ -378,9 +378,9 @@ Tür: Tutorial | Tarih: 2026-07-17
 - Pratik iş akışı: Krea 2'de bir ana görsel tasarlayın, bunu Seedance için görsel çapa olarak kullanarak kısa animasyon klipleri üretin, text prompting'i hafif tutun, müziği Seed Audio'ya bırakın ve ritmi CapCut'ta tamamlayın.
 - Dikkat noktaları: post kompakt iki görselli bir üretim kalıbını kanıtlıyor, ancak tam promptları veya çekimler arasında ek temizlik yapılıp yapılmadığını paylaşmıyor.
 
-[![Vaka 18 video preview](../../media/cases/case-18.jpg)](https://video.twimg.com/amplify_video/2077822023544475648/vid/avc1/1920x1080/zYt1XR4ZsRe5ieSG.mp4?tag=29)
+[![Vaka 18 video preview](../../media/cases/case-18.jpg)](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-18.html)
 
-[Video oynatma sayfasını aç](https://video.twimg.com/amplify_video/2077822023544475648/vid/avc1/1920x1080/zYt1XR4ZsRe5ieSG.mp4?tag=29)
+[Video oynatma sayfasını aç](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-18.html)
 
 Tür: Demo | Tarih: 2026-07-16
 
@@ -396,9 +396,9 @@ Tür: Demo | Tarih: 2026-07-16
 - Pratik iş akışı: bitmiş bir klibi dışa aktarın, temel ses sürümünü saklayın, ikinci geçişte yalnızca ses parçasını Seed Audio ile değiştirin ve iki sürümü ifade gücü, aksan ve özgün oyuncuya fazla benzeme açısından karşılaştırın.
 - Dikkat noktaları: bu, tek bir üreticinin yaptığı niteliksel bir değerlendirmedir; herkese açık prompt, referans ses veya sayısal benchmark yoktur. Bunu nihai sıralama değil, karşılaştırma yöntemi olarak ele alın.
 
-[![Vaka 19 video preview](../../media/cases/case-19.jpg)](https://video.twimg.com/amplify_video/2079027590048960513/vid/avc1/720x1280/vh1wwExZuBJmjJoX.mp4?tag=14)
+[![Vaka 19 video preview](../../media/cases/case-19.jpg)](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-19.html)
 
-[Video oynatma sayfasını aç](https://video.twimg.com/amplify_video/2079027590048960513/vid/avc1/720x1280/vh1wwExZuBJmjJoX.mp4?tag=14)
+[Video oynatma sayfasını aç](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-19.html)
 
 Tür: Evaluation | Tarih: 2026-07-20
 
@@ -414,9 +414,9 @@ Tür: Evaluation | Tarih: 2026-07-20
 - Pratik iş akışı: oda tonu, ambiyans, karakter davranışı ve diyaloğu kapsayan kısa bir sahne tanımı yazın, önce tam ses performansını üretin, sonra bu tamamlanmış sesi karakter görselleri veya stillerle eşleyip en son video modeline sahneyi canlandırmasını isteyin.
 - Dikkat noktaları: üretici daha sonra herkese açık thread içinde kendi stüdyosuna private voice library bağladığını söylüyor. Bu yüzden sadece kamuya açık audio-first kalıbını koruyun; aynı özel ses yığınının veya aynı lip-sync kalitesinin genel olarak erişilebilir olduğunu varsaymayın.
 
-[![Vaka 20 video preview](../../media/cases/case-20.jpg)](https://video.twimg.com/amplify_video/2079351558567796736/vid/avc1/1280x720/FCBrBhR_459ueAqq.mp4?tag=29)
+[![Vaka 20 video preview](../../media/cases/case-20.jpg)](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-20.html)
 
-[Video oynatma sayfasını aç](https://video.twimg.com/amplify_video/2079351558567796736/vid/avc1/1280x720/FCBrBhR_459ueAqq.mp4?tag=29)
+[Video oynatma sayfasını aç](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-20.html)
 
 Tür: Tutorial | Tarih: 2026-07-20
 
@@ -432,9 +432,9 @@ Tür: Tutorial | Tarih: 2026-07-20
 - Pratik iş akışı: daha uzun bir Arapça akış kurmadan önce tek bir kısa diyalog ya da voiceover testi yapın, üretilen konuşmanın gerçekten anlaşılır olup olmadığını kontrol edin ve sonuç çöküyorsa aşağı akıştaki video veya kurgu işlerine zaman harcamadan erken durun.
 - Dikkat noktaları: herkese açık thread yalnızca tek bir tam prompt örneği ve tek bir sonuç videosu ekliyor. Bu yüzden sadece görünür sınırı ve prompt sınırını koruyun; bundan daha geniş bir Arapça benchmark ya da gizli kurulum ayrıntısı çıkarmayın.
 
-[![Vaka 21 video preview](../../media/cases/case-21.jpg)](https://video.twimg.com/amplify_video/2079632239579525120/vid/avc1/4094x2160/-GICMjVu_TdSal1c.mp4?tag=29)
+[![Vaka 21 video preview](../../media/cases/case-21.jpg)](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-21.html)
 
-[Video oynatma sayfasını aç](https://video.twimg.com/amplify_video/2079632239579525120/vid/avc1/4094x2160/-GICMjVu_TdSal1c.mp4?tag=29)
+[Video oynatma sayfasını aç](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-21.html)
 
 Tür: Limit | Tarih: 2026-07-21
 
