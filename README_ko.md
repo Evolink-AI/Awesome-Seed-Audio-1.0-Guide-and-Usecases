@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://evolink.ai/seed-audio-1-5?utm_source=github&amp;utm_medium=banner&amp;utm_campaign=awesome-seed-audio-1-5-usecases&amp;utm_content=readme_banner"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.5/cover.png" alt="Seed Audio 1.5" width="760"></a>
+<a href="https://evolink.ai/seed-audio-1-5?utm_source=github&amp;utm_medium=banner&amp;utm_campaign=awesome-seed-audio-1-5-usecases&amp;utm_content=readme_banner"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.5/cover-5x2-33c002fa9521889d.png" alt="Seed Audio 1.5" width="760"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](LICENSE)
 
@@ -12,40 +12,91 @@
 
 > **Seed Audio 1.5 사용 방법**
 >
-> 1. ComfyUI에서 BytePlus ModelArk 노드 팩을 설치하거나 업데이트합니다. 노드 가이드에 따라 ModelArk 계정을 싱가포르 리전으로 설정합니다.
-> 2. **BytePlus Seed Audio 1.5**를 추가하고 **text to audio**를 선택한 뒤 짧은 대사를 입력합니다. 말투와 전달 방식을 정하고 필요한 경우 배경음, 효과음, 음악을 설명합니다.
-> 3. **audio**를 **Preview Audio** 또는 **Save Audio**에 연결하고 실행합니다. 입력을 더하기 전에 결과를 들어 봅니다.
+> 1. EvoLink 문서에서 준비한 소재에 맞는 작업 방식을 고릅니다.
+> 2. EvoLink MCP를 에이전트에 연결합니다. Seed Audio 1.5를 찾아 모델 접근 권한, 필수 입력, 예상 비용을 확인하도록 요청합니다.
+> 3. 짧은 대사나 클립으로 시작합니다. 화면에 맞춰야 할 소리에는 시간을 지정합니다.
+>
+> [EvoLink 문서 열기](https://evolink.ai/docs/en/api-manual/audio-series/seed-audio-1.5/seed-audio-1.5?utm_source=github&utm_medium=readme&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=first_use_docs) · [EvoLink MCP 연결하기](https://evolink.ai/mcp?utm_source=github&utm_medium=readme&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=first_use_mcp)
 
 ## 🍌 소개
 
-Seed Audio 1.5를 사용하면 대사, 배경음, 효과음, 음악을 한 장면 안에서 연출할 수 있습니다. 첫 실행, 참조 입력, 더빙과 공개 사례를 정리했습니다.
+EvoLink 문서와 MCP를 이용해 첫 작업을 준비합니다. 한 줄의 대사를 오디오 대본으로 발전시키는 방법과 더빙 또는 트랙 분리를 선택할 때를 소개합니다.
 
 ## 📊 개요
 
-- **3 개의 Seed Audio 1.5 사례**
-- 첫 생성, 장면의 사운드 연출, 더빙, 타임코드 제어를 다룹니다.
-- 각 사례에는 출처, 제작자, 적용 방법, 근거 유형과 날짜가 있습니다.
-- 첫 오디오를 생성하고 예시를 비교해 가지고 있는 소재에 맞는 워크플로를 선택합니다.
+Seed Audio 1.5는 대사, 환경음, 효과음, 음악을 한 장면에 담습니다. 보유한 소재와 필요한 결과에 맞춰 작업 방식을 고릅니다.
+
+| 워크플로 | 입력 | 출력 |
+|---|---|---|
+| [텍스트로 장면 오디오 생성](https://evolink.ai/docs/en/api-manual/audio-series/seed-audio-1.5/seed-audio-1.5?utm_source=github&utm_medium=readme&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=overview_scene) | 정확한 대사를 담은 대본. 선택적으로 이미지 한 장 또는 사용 권한이 있는 참조 음성 | 장면 오디오 믹스 |
+| [영상에 오디오 추가](https://evolink.ai/docs/en/api-manual/audio-series/seed-audio-1.5/seed-audio-1.5-video-to-audio?utm_source=github&utm_medium=readme&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=overview_video_to_audio) | 영상과 새 대사 및 효과음 대본 | 영상에 맞춘 음원과 선택적 영상 및 자막 |
+| [영상 더빙](https://evolink.ai/docs/en/api-manual/audio-series/seed-audio-1.5/seed-audio-1.5-video-dubbing?utm_source=github&utm_medium=readme&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=overview_video_dubbing) | 중국어 또는 영어 대사가 있는 영상과 대상 언어. 용어집이나 승인된 번역 SRT로 표현을 지정 | 더빙된 영상과 선택적 자막 |
+| [오디오 트랙 분리](https://evolink.ai/docs/en/api-manual/audio-series/seed-audio-1.5/seed-audio-1.5-audio-separation?utm_source=github&utm_medium=readme&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=overview_separation) | 믹스 파일과 필요한 트랙 설명 | 대사, 효과음, 음악이 분리된 트랙 |
+
+**3 개의 Seed Audio 1.5 사례.** 각 사례에는 출처, 제작자, 적용 방법, 근거 유형과 날짜가 있습니다.
 
 > [!NOTE]
 > 실행 가능한 연동 워크플로와 이미 녹음된 공개 예시의 근거를 구분했습니다.
 
-[EvoLink의 Seed Audio 1.5 소개 보기](https://evolink.ai/seed-audio-1-5?utm_source=github&utm_medium=readme&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=landing_overview)
+[프롬프트 작성법](#how-to-write-prompts) · [EvoLink의 Seed Audio 1.5 소개 보기](https://evolink.ai/seed-audio-1-5?utm_source=github&utm_medium=readme&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=landing_overview)
 
 <a id="quick-start"></a>
 ## ⚡ 빠른 시작
 
-[BytePlus 노드 가이드 열기](https://byteplus-sa.github.io/ComfyUI-BytePlus-ModelArk/nodes/seed-audio-1-5/) · [Seed Audio 1.0 사례 21개 모두 보기](docs/seed-audio-1.0/README_ko.md)
+아래 예시로 시작해 보세요. EvoLink MCP로 연결된 에이전트에 권한과 비용을 먼저 확인하게 하고, 승인한 뒤 작업을 제출합니다. 에이전트에 작업을 추적해 결과를 돌려달라고 요청하세요.
+
+[EvoLink 첫 작업 튜토리얼 읽기](https://evolink.ai/blog/how-to-use-seed-audio-1-5?utm_source=github&utm_medium=quickstart&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=first_task_guide) · [Seed Audio 1.0 사례 21개 모두 보기](docs/seed-audio-1.0/README_ko.md)
 
 **이 프롬프트로 시작하기:**
 
 ```
-A warm English voice says: "Welcome to creative sound." Speak naturally and clearly, with no background music.
+A warm English-speaking narrator says: "The rain has finally stopped." Read only that line, slowly and clearly, with no music.
 ```
 
-- 사용 권한이 있는 참조 오디오를 첨부하고 `@audio1`, `@audio2`처럼 지정합니다. 이미지를 참고하려면 인물 이미지 한 장을 첨부하고 말하는 방식을 설명합니다.
-- 기존 영상에 새 사운드트랙을 만들려면 **video to audio**, 다른 언어로 더빙하려면 **video translation**을 선택합니다. 믹스에서 개별 트랙을 얻으려면 **stem separation**을 사용합니다.
-- 더빙할 때는 대상 언어를 선택하고 필요하면 자막을 요청합니다. 스템 분리에는 믹스와 추출할 트랙을 지정합니다.
+<a id="how-to-write-prompts"></a>
+## ✍️ 프롬프트 작성법
+
+필요한 제어 수준을 고르세요. 세 예시는 같은 녹음실 장면을 사용합니다.
+
+**1. 짧은 묘사**
+
+한 명이 말할 때는 화자와 대사, 중요한 소리 조건을 적습니다.
+
+```
+A calm English-speaking host says: "The studio is ready." Speak at a relaxed pace over quiet room tone. No music.
+```
+
+**2. 오디오 대본**
+
+대화 순서, 음색, 말의 속도, 배경으로 남길 소리를 정합니다.
+
+```
+Setting: a quiet recording studio.
+Host, low and steady: "The studio is ready."
+Guest, brighter and slightly quicker: "Let’s do one more take."
+A chair scrapes between the lines. Keep the dialogue clear over the room tone.
+```
+
+**3. 시간표가 있는 대본**
+
+[시작:끝]으로 소리와 페이드 시점을 표시하고 화면과 대조합니다.
+
+```
+[0.0:5.0] Quiet indoor room tone.
+[0.3:0.7] A short latch click near the listener.
+[1.0:2.8] A calm host says in English: "The studio is ready."
+[2.0:5.0] Soft piano enters below the voice and fades out at the end. Read only the quoted dialogue.
+```
+
+**지정할 소리 요소**
+
+- 목소리와 말투. 언어, 나이 느낌, 음색, 감정, 속도를 쓰고 참조 음성을 인물에 연결합니다.
+- 대사와 비언어적 소리. 실제로 말할 부분만 따옴표에 넣고 호흡, 웃음, 멈춤은 별도로 지시합니다.
+- 환경음과 효과음. 장소, 음원, 거리, 크기, 변화 조건을 적습니다.
+- 배경 음악. 악기와 분위기, 등장과 종료 시점을 적고 대사보다 작게 섞습니다.
+- 트랙 분리. 트랙 수와 각 트랙에 남겨야 할 소리를 적습니다.
+
+[트랙 분리 프롬프트 가이드 읽기](https://evolink.ai/blog/seed-audio-1-5-audio-separation-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=prompt_separation_guide)
 
 ## 📑 목차
 
@@ -54,32 +105,32 @@ A warm English voice says: "Welcome to creative sound." Speak naturally and clea
 | [ComfyUI에서 첫 오디오 클립 만들기](#case-22) | 장면 오디오 워크플로 | 노드를 오디오 미리보기에 연결해 한 줄의 대사를 생성합니다. | Integration |
 | [Pippit에서 해안의 소리 연출하기](#case-23) | 장면 오디오 워크플로 | 하나의 지시에서 파도, 바람, 음악의 우선순위를 정합니다. | Demo |
 | [더빙과 타임코드 광고 들어 보기](#case-24) | 장면 오디오 워크플로 | 두 예시에서 대사, 효과음과 음악이 각각 언제 들어오는지 비교합니다. | Demo |
-| [6명 음성으로 Seedance 영상 유도](#case-1) | Seed Audio 1.0 보관함 | 다중 화자 대화와 배경 효과가 이후 비디오 생성을 안내하는 오디오 우선 비디오 워크플로우를 구축합니다. | Tutorial |
-| [멀티클립 스토리 영상의 오디오 설계](#case-2) | Seed Audio 1.0 보관함 | Seed-Audio 1.0이 다중 클립 비디오 스토리의 타이밍 및 일관성 문제를 줄일 수 있는지 테스트합니다. | Evaluation |
-| [오디오 우선 Seedance 참조 워크플로](#case-3) | Seed Audio 1.0 보관함 | 3단계 작업 흐름을 구성합니다. 즉, 오디오를 생성하고 주요 시각적 요소를 만든 다음 두 가지를 모두 Seedance 참조로 사용합니다. | Tutorial |
-| [환경음이 포함된 2분 대화](#case-4) | Seed Audio 1.0 보관함 | 다양한 목소리, 분위기, 배경 음악이 포함된 컴팩트한 오디오 드라마 장면을 위해 Seed-Audio 1.0을 평가해 보세요. | Tutorial |
-| [박물관 안내 장면 대화](#case-5) | Seed Audio 1.0 보관함 | Seed-Audio가 대화, 전달 및 고유한 캐릭터 음성을 생성하는 장면 수준 언어 추론을 테스트합니다. | Demo |
-| [참조 음성 MC 워크플로](#case-6) | Seed Audio 1.0 보관함 | 다운스트림 비디오 생성 전에 반복되는 MC 또는 시리즈 내레이션에 대한 참조 음성 워크플로를 평가합니다. | Tutorial |
-| [Claude MCP 보이스오버 및 다국어 더빙 통합](#case-7) | Seed Audio 1.0 보관함 | 음성 해설, 음성 복제 및 더빙을 위한 보조 네이티브 창의적 작업 공간의 일부로 Seed-Audio 1.0을 평가해 보세요. | Integration |
-| [참조 오디오 품질과 높은 음역 제한](#case-8) | Seed Audio 1.0 보관함 | 일본어 음성, 감정 추종, 참조 오디오 정밀도 및 고음 합성음 위험을 평가합니다. | Evaluation |
-| [소셜 스토리 내레이션 엔진](#case-9) | Seed Audio 1.0 보관함 | 텍스트 게시물이 오디오 우선 엔터테인먼트가 되는 사회 이야기 내레이션 형식을 테스트합니다. | Demo |
-| [이미지 기반 캐릭터 음성 탐색](#case-10) | Seed Audio 1.0 보관함 | 참조 이미지 오디오를 최종 음성 잠금 제작이 아닌 초기 캐릭터 음성 캐스팅으로 평가합니다. | Evaluation |
-| [음성 연기와 폴리의 저비용 테스트](#case-11) | Seed Audio 1.0 보관함 | 비디오 생성을 시작하기 전에 성우 및 폴리를 위한 저비용 반복 레이어로 Seed-Audio 1.0을 평가해 보세요. | Evaluation |
-| [Claude로 음악과 효과음을 Premiere에 조립](#case-12) | Seed Audio 1.0 보관함 | 음악, 효과음, 음성을 별도 패스로 생성한 뒤 Claude가 Premiere에서 조립하게 하고 타이밍과 페이드는 수동으로 제어하세요. | Tutorial |
-| [참조 오디오 기반 격투 해설 타이밍 검증](#case-13) | Seed Audio 1.0 보관함 | 완성된 Seedance 편집본을 Seed Audio의 참조 입력으로 쓰고, 화면 액션에 맞춘 타임코드 해설을 만든 뒤, 타이밍 정합을 핵심 평가 리스크로 다루세요. | Evaluation |
-| [클론 내레이션으로 구동하는 모션그래픽 스킬 워크플로](#case-14) | Seed Audio 1.0 보관함 | Seed Audio로 자신의 목소리를 복제한 뒤, 그 내레이션을 시간축의 뼈대로 삼아 텍스트, 도형 애니메이션, BGM, 자막이 들어가는 모션그래픽 영상을 구성합니다. | Tutorial |
-| [에이전트가 긍정 버전으로 다시 쓰는 보이스오버 테스트](#case-15) | Seed Audio 1.0 보관함 | 기존 영상을 agent에게 넘겨 새로운 톤으로 스크립트를 다시 쓰게 하고, Seed Audio로 맞는 새 보이스오버를 만든 뒤 화면을 다시 구성합니다. | Evaluation |
-| [한 장 사진으로 만드는 Scenario MCP 모험 예고편](#case-16) | Seed Audio 1.0 보관함 | 한 장의 portrait와 하나의 orchestration prompt만으로 Codex/GPT MCP workflow가 여러 Seedance 장면, Seed Audio 내레이션, 음악, 최종 패키징까지 한 번에 만들게 할 수 있습니다. | Integration |
-| [비트 싱크 예고편 사운드 디자인](#case-17) | Seed Audio 1.0 보관함 | 먼저 캐릭터와 스틸을 고정한 뒤 트레일러 컷을 음악 타임스탬프에 맞추고, 내레이션이나 강조 사운드가 정확히 떨어져야 하는 지점에만 Seed Audio를 사용하세요. | Tutorial |
-| [Seed Audio로 완성한 두 장 이미지 애니메이션 숏](#case-18) | Seed Audio 1.0 보관함 | 한두 장의 참조 이미지를 시각 고정축으로 두고 Seed Audio가 음악을 맡게 한 뒤, Seedance로 짧은 영상을 완성된 애니메이션 클립으로 확장합니다. | Demo |
-| [같은 영상 오디오 교체 TTS 품질 비교](#case-19) | Seed Audio 1.0 보관함 | 최종 TTS 스택을 고르기 전에 완성된 클립의 화면은 그대로 두고 오디오만 바꿔서, Seed Audio와 다른 TTS의 감정 표현, 억양, 원음 누출을 빠르게 비교합니다. | Evaluation |
-| [사운드스테이지 오디오 우선 퍼포먼스 레퍼런스](#case-20) | Seed Audio 1.0 보관함 | 방의 소리, 배경음, 캐릭터 행동, 대사를 Seed Audio에서 하나의 장면으로 만들고, 완성된 오디오를 캐릭터 이미지와 함께 후속 영상 모델의 퍼포먼스 레퍼런스로 다시 사용합니다. | Tutorial |
-| [아랍어 대화 지원 한계 테스트](#case-21) | Seed Audio 1.0 보관함 | 지원되지 않는 언어 파이프라인에서 Seed Audio를 전제로 잡기 전에 짧은 아랍어 대화나 voiceover 테스트를 먼저 돌리세요. 현재 버전은 지원 언어에서 괜찮아 보여도 비지원 언어에서는 바로 무너질 수 있습니다. | Limit |
+| [6명 음성으로 Seedance 영상 유도](#case-1) | Seed Audio 1.0 사례 | 다중 화자 대화와 배경 효과가 이후 비디오 생성을 안내하는 오디오 우선 비디오 워크플로우를 구축합니다. | Tutorial |
+| [멀티클립 스토리 영상의 오디오 설계](#case-2) | Seed Audio 1.0 사례 | Seed-Audio 1.0이 다중 클립 비디오 스토리의 타이밍 및 일관성 문제를 줄일 수 있는지 테스트합니다. | Evaluation |
+| [오디오 우선 Seedance 참조 워크플로](#case-3) | Seed Audio 1.0 사례 | 3단계 작업 흐름을 구성합니다. 즉, 오디오를 생성하고 주요 시각적 요소를 만든 다음 두 가지를 모두 Seedance 참조로 사용합니다. | Tutorial |
+| [환경음이 포함된 2분 대화](#case-4) | Seed Audio 1.0 사례 | 다양한 목소리, 분위기, 배경 음악이 포함된 컴팩트한 오디오 드라마 장면을 위해 Seed-Audio 1.0을 평가해 보세요. | Tutorial |
+| [박물관 안내 장면 대화](#case-5) | Seed Audio 1.0 사례 | Seed-Audio가 대화, 전달 및 고유한 캐릭터 음성을 생성하는 장면 수준 언어 추론을 테스트합니다. | Demo |
+| [참조 음성 MC 워크플로](#case-6) | Seed Audio 1.0 사례 | 다운스트림 비디오 생성 전에 반복되는 MC 또는 시리즈 내레이션에 대한 참조 음성 워크플로를 평가합니다. | Tutorial |
+| [Claude MCP 보이스오버 및 다국어 더빙 통합](#case-7) | Seed Audio 1.0 사례 | 음성 해설, 음성 복제 및 더빙을 위한 보조 네이티브 창의적 작업 공간의 일부로 Seed-Audio 1.0을 평가해 보세요. | Integration |
+| [참조 오디오 품질과 높은 음역 제한](#case-8) | Seed Audio 1.0 사례 | 일본어 음성, 감정 추종, 참조 오디오 정밀도 및 고음 합성음 위험을 평가합니다. | Evaluation |
+| [소셜 스토리 내레이션 엔진](#case-9) | Seed Audio 1.0 사례 | 텍스트 게시물이 오디오 우선 엔터테인먼트가 되는 사회 이야기 내레이션 형식을 테스트합니다. | Demo |
+| [이미지 기반 캐릭터 음성 탐색](#case-10) | Seed Audio 1.0 사례 | 참조 이미지 오디오를 최종 음성 잠금 제작이 아닌 초기 캐릭터 음성 캐스팅으로 평가합니다. | Evaluation |
+| [음성 연기와 폴리의 저비용 테스트](#case-11) | Seed Audio 1.0 사례 | 비디오 생성을 시작하기 전에 성우 및 폴리를 위한 저비용 반복 레이어로 Seed-Audio 1.0을 평가해 보세요. | Evaluation |
+| [Claude로 음악과 효과음을 Premiere에 조립](#case-12) | Seed Audio 1.0 사례 | 음악, 효과음, 음성을 별도 패스로 생성한 뒤 Claude가 Premiere에서 조립하게 하고 타이밍과 페이드는 수동으로 제어하세요. | Tutorial |
+| [참조 오디오 기반 격투 해설 타이밍 검증](#case-13) | Seed Audio 1.0 사례 | 완성된 Seedance 편집본을 Seed Audio의 참조 입력으로 쓰고, 화면 액션에 맞춘 타임코드 해설을 만든 뒤, 타이밍 정합을 핵심 평가 리스크로 다루세요. | Evaluation |
+| [클론 내레이션으로 구동하는 모션그래픽 스킬 워크플로](#case-14) | Seed Audio 1.0 사례 | Seed Audio로 자신의 목소리를 복제한 뒤, 그 내레이션을 시간축의 뼈대로 삼아 텍스트, 도형 애니메이션, BGM, 자막이 들어가는 모션그래픽 영상을 구성합니다. | Tutorial |
+| [에이전트가 긍정 버전으로 다시 쓰는 보이스오버 테스트](#case-15) | Seed Audio 1.0 사례 | 기존 영상을 agent에게 넘겨 새로운 톤으로 스크립트를 다시 쓰게 하고, Seed Audio로 맞는 새 보이스오버를 만든 뒤 화면을 다시 구성합니다. | Evaluation |
+| [한 장 사진으로 만드는 Scenario MCP 모험 예고편](#case-16) | Seed Audio 1.0 사례 | 한 장의 portrait와 하나의 orchestration prompt만으로 Codex/GPT MCP workflow가 여러 Seedance 장면, Seed Audio 내레이션, 음악, 최종 패키징까지 한 번에 만들게 할 수 있습니다. | Integration |
+| [비트 싱크 예고편 사운드 디자인](#case-17) | Seed Audio 1.0 사례 | 먼저 캐릭터와 스틸을 고정한 뒤 트레일러 컷을 음악 타임스탬프에 맞추고, 내레이션이나 강조 사운드가 정확히 떨어져야 하는 지점에만 Seed Audio를 사용하세요. | Tutorial |
+| [Seed Audio로 완성한 두 장 이미지 애니메이션 숏](#case-18) | Seed Audio 1.0 사례 | 한두 장의 참조 이미지를 시각 고정축으로 두고 Seed Audio가 음악을 맡게 한 뒤, Seedance로 짧은 영상을 완성된 애니메이션 클립으로 확장합니다. | Demo |
+| [같은 영상 오디오 교체 TTS 품질 비교](#case-19) | Seed Audio 1.0 사례 | 최종 TTS 스택을 고르기 전에 완성된 클립의 화면은 그대로 두고 오디오만 바꿔서, Seed Audio와 다른 TTS의 감정 표현, 억양, 원음 누출을 빠르게 비교합니다. | Evaluation |
+| [사운드스테이지 오디오 우선 퍼포먼스 레퍼런스](#case-20) | Seed Audio 1.0 사례 | 방의 소리, 배경음, 캐릭터 행동, 대사를 Seed Audio에서 하나의 장면으로 만들고, 완성된 오디오를 캐릭터 이미지와 함께 후속 영상 모델의 퍼포먼스 레퍼런스로 다시 사용합니다. | Tutorial |
+| [아랍어 대화 지원 한계 테스트](#case-21) | Seed Audio 1.0 사례 | 지원되지 않는 언어 파이프라인에서 Seed Audio를 전제로 잡기 전에 짧은 아랍어 대화나 voiceover 테스트를 먼저 돌리세요. 현재 버전은 지원 언어에서 괜찮아 보여도 비지원 언어에서는 바로 무너질 수 있습니다. | Limit |
 
 | 섹션 | 목적 |
 |---|---|
-| [빠른 시작](#quick-start) | 첫 생성을 설정하고 시작 프롬프트를 시도합니다. |
-| [관련 저장소](#related-repositories) | BytePlus 노드 저장소와 설명서를 엽니다. |
+| [빠른 시작](#quick-start) | EvoLink 튜토리얼로 짧은 프롬프트를 시험합니다. |
+| [관련 저장소](#related-repositories) | EvoLink MCP 저장소를 확인합니다. |
 | [감사의 말](#acknowledge) | 출처를 확인하고 정정 사항을 알려 줍니다. |
 
 ## 🔊 장면 오디오 워크플로
@@ -134,7 +185,7 @@ Popcraft의 더빙 영상에는 음원 구성 표시가 있고, 광고는 여러
 ---
 
 
-## 🗂 Seed Audio 1.0 보관함
+## 🗂 Seed Audio 1.0 사례
 <a id="seed-audio-1-0"></a>
 
 [Seed Audio 1.0 사례 21개 모두 보기](docs/seed-audio-1.0/README_ko.md)
@@ -144,7 +195,7 @@ Popcraft의 더빙 영상에는 음원 구성 표시가 있고, 광고는 여러
 
 **다중 화자 대화와 배경 효과가 이후 비디오 생성을 안내하는 오디오 우선 비디오 워크플로우를 구축합니다.**
 
-[보관된 사례 전문 읽기](docs/seed-audio-1.0/README_ko.md#case-1)
+[Seed Audio 1.0 사례](docs/seed-audio-1.0/README_ko.md#case-1)
 
 유형: Tutorial | 날짜: 2026-06-26
 
@@ -155,7 +206,7 @@ Popcraft의 더빙 영상에는 음원 구성 표시가 있고, 광고는 여러
 
 **Seed-Audio 1.0이 다중 클립 비디오 스토리의 타이밍 및 일관성 문제를 줄일 수 있는지 테스트합니다.**
 
-[보관된 사례 전문 읽기](docs/seed-audio-1.0/README_ko.md#case-2)
+[Seed Audio 1.0 사례](docs/seed-audio-1.0/README_ko.md#case-2)
 
 유형: Evaluation | 날짜: 2026-06-25
 
@@ -166,7 +217,7 @@ Popcraft의 더빙 영상에는 음원 구성 표시가 있고, 광고는 여러
 
 **3단계 작업 흐름을 구성합니다. 즉, 오디오를 생성하고 주요 시각적 요소를 만든 다음 두 가지를 모두 Seedance 참조로 사용합니다.**
 
-[보관된 사례 전문 읽기](docs/seed-audio-1.0/README_ko.md#case-3)
+[Seed Audio 1.0 사례](docs/seed-audio-1.0/README_ko.md#case-3)
 
 유형: Tutorial | 날짜: 2026-06-27
 
@@ -177,7 +228,7 @@ Popcraft의 더빙 영상에는 음원 구성 표시가 있고, 광고는 여러
 
 **다양한 목소리, 분위기, 배경 음악이 포함된 컴팩트한 오디오 드라마 장면을 위해 Seed-Audio 1.0을 평가해 보세요.**
 
-[보관된 사례 전문 읽기](docs/seed-audio-1.0/README_ko.md#case-4)
+[Seed Audio 1.0 사례](docs/seed-audio-1.0/README_ko.md#case-4)
 
 유형: Tutorial | 날짜: 2026-06-28
 
@@ -188,7 +239,7 @@ Popcraft의 더빙 영상에는 음원 구성 표시가 있고, 광고는 여러
 
 **Seed-Audio가 대화, 전달 및 고유한 캐릭터 음성을 생성하는 장면 수준 언어 추론을 테스트합니다.**
 
-[보관된 사례 전문 읽기](docs/seed-audio-1.0/README_ko.md#case-5)
+[Seed Audio 1.0 사례](docs/seed-audio-1.0/README_ko.md#case-5)
 
 유형: Demo | 날짜: 2026-06-27
 
@@ -199,7 +250,7 @@ Popcraft의 더빙 영상에는 음원 구성 표시가 있고, 광고는 여러
 
 **다운스트림 비디오 생성 전에 반복되는 MC 또는 시리즈 내레이션에 대한 참조 음성 워크플로를 평가합니다.**
 
-[보관된 사례 전문 읽기](docs/seed-audio-1.0/README_ko.md#case-6)
+[Seed Audio 1.0 사례](docs/seed-audio-1.0/README_ko.md#case-6)
 
 유형: Tutorial | 날짜: 2026-06-27
 
@@ -210,7 +261,7 @@ Popcraft의 더빙 영상에는 음원 구성 표시가 있고, 광고는 여러
 
 **음성 해설, 음성 복제 및 더빙을 위한 보조 네이티브 창의적 작업 공간의 일부로 Seed-Audio 1.0을 평가해 보세요.**
 
-[보관된 사례 전문 읽기](docs/seed-audio-1.0/README_ko.md#case-7)
+[Seed Audio 1.0 사례](docs/seed-audio-1.0/README_ko.md#case-7)
 
 유형: Integration | 날짜: 2026-06-27
 
@@ -221,7 +272,7 @@ Popcraft의 더빙 영상에는 음원 구성 표시가 있고, 광고는 여러
 
 **일본어 음성, 감정 추종, 참조 오디오 정밀도 및 고음 합성음 위험을 평가합니다.**
 
-[보관된 사례 전문 읽기](docs/seed-audio-1.0/README_ko.md#case-8)
+[Seed Audio 1.0 사례](docs/seed-audio-1.0/README_ko.md#case-8)
 
 유형: Evaluation | 날짜: 2026-06-26
 
@@ -232,7 +283,7 @@ Popcraft의 더빙 영상에는 음원 구성 표시가 있고, 광고는 여러
 
 **텍스트 게시물이 오디오 우선 엔터테인먼트가 되는 사회 이야기 내레이션 형식을 테스트합니다.**
 
-[보관된 사례 전문 읽기](docs/seed-audio-1.0/README_ko.md#case-9)
+[Seed Audio 1.0 사례](docs/seed-audio-1.0/README_ko.md#case-9)
 
 유형: Demo | 날짜: 2026-06-29
 
@@ -243,7 +294,7 @@ Popcraft의 더빙 영상에는 음원 구성 표시가 있고, 광고는 여러
 
 **참조 이미지 오디오를 최종 음성 잠금 제작이 아닌 초기 캐릭터 음성 캐스팅으로 평가합니다.**
 
-[보관된 사례 전문 읽기](docs/seed-audio-1.0/README_ko.md#case-10)
+[Seed Audio 1.0 사례](docs/seed-audio-1.0/README_ko.md#case-10)
 
 유형: Evaluation | 날짜: 2026-06-26
 
@@ -254,7 +305,7 @@ Popcraft의 더빙 영상에는 음원 구성 표시가 있고, 광고는 여러
 
 **비디오 생성을 시작하기 전에 성우 및 폴리를 위한 저비용 반복 레이어로 Seed-Audio 1.0을 평가해 보세요.**
 
-[보관된 사례 전문 읽기](docs/seed-audio-1.0/README_ko.md#case-11)
+[Seed Audio 1.0 사례](docs/seed-audio-1.0/README_ko.md#case-11)
 
 유형: Evaluation | 날짜: 2026-06-25
 
@@ -265,7 +316,7 @@ Popcraft의 더빙 영상에는 음원 구성 표시가 있고, 광고는 여러
 
 **음악, 효과음, 음성을 별도 패스로 생성한 뒤 Claude가 Premiere에서 조립하게 하고 타이밍과 페이드는 수동으로 제어하세요.**
 
-[보관된 사례 전문 읽기](docs/seed-audio-1.0/README_ko.md#case-12)
+[Seed Audio 1.0 사례](docs/seed-audio-1.0/README_ko.md#case-12)
 
 유형: Tutorial | 날짜: 2026-07-12
 
@@ -276,7 +327,7 @@ Popcraft의 더빙 영상에는 음원 구성 표시가 있고, 광고는 여러
 
 **완성된 Seedance 편집본을 Seed Audio의 참조 입력으로 쓰고, 화면 액션에 맞춘 타임코드 해설을 만든 뒤, 타이밍 정합을 핵심 평가 리스크로 다루세요.**
 
-[보관된 사례 전문 읽기](docs/seed-audio-1.0/README_ko.md#case-13)
+[Seed Audio 1.0 사례](docs/seed-audio-1.0/README_ko.md#case-13)
 
 유형: Evaluation | 날짜: 2026-07-13
 
@@ -287,7 +338,7 @@ Popcraft의 더빙 영상에는 음원 구성 표시가 있고, 광고는 여러
 
 **Seed Audio로 자신의 목소리를 복제한 뒤, 그 내레이션을 시간축의 뼈대로 삼아 텍스트, 도형 애니메이션, BGM, 자막이 들어가는 모션그래픽 영상을 구성합니다.**
 
-[보관된 사례 전문 읽기](docs/seed-audio-1.0/README_ko.md#case-14)
+[Seed Audio 1.0 사례](docs/seed-audio-1.0/README_ko.md#case-14)
 
 유형: Tutorial | 날짜: 2026-07-16
 
@@ -298,7 +349,7 @@ Popcraft의 더빙 영상에는 음원 구성 표시가 있고, 광고는 여러
 
 **기존 영상을 agent에게 넘겨 새로운 톤으로 스크립트를 다시 쓰게 하고, Seed Audio로 맞는 새 보이스오버를 만든 뒤 화면을 다시 구성합니다.**
 
-[보관된 사례 전문 읽기](docs/seed-audio-1.0/README_ko.md#case-15)
+[Seed Audio 1.0 사례](docs/seed-audio-1.0/README_ko.md#case-15)
 
 유형: Evaluation | 날짜: 2026-07-14
 
@@ -309,7 +360,7 @@ Popcraft의 더빙 영상에는 음원 구성 표시가 있고, 광고는 여러
 
 **한 장의 portrait와 하나의 orchestration prompt만으로 Codex/GPT MCP workflow가 여러 Seedance 장면, Seed Audio 내레이션, 음악, 최종 패키징까지 한 번에 만들게 할 수 있습니다.**
 
-[보관된 사례 전문 읽기](docs/seed-audio-1.0/README_ko.md#case-16)
+[Seed Audio 1.0 사례](docs/seed-audio-1.0/README_ko.md#case-16)
 
 유형: Integration | 날짜: 2026-07-17
 
@@ -320,7 +371,7 @@ Popcraft의 더빙 영상에는 음원 구성 표시가 있고, 광고는 여러
 
 **먼저 캐릭터와 스틸을 고정한 뒤 트레일러 컷을 음악 타임스탬프에 맞추고, 내레이션이나 강조 사운드가 정확히 떨어져야 하는 지점에만 Seed Audio를 사용하세요.**
 
-[보관된 사례 전문 읽기](docs/seed-audio-1.0/README_ko.md#case-17)
+[Seed Audio 1.0 사례](docs/seed-audio-1.0/README_ko.md#case-17)
 
 유형: Tutorial | 날짜: 2026-07-17
 
@@ -331,7 +382,7 @@ Popcraft의 더빙 영상에는 음원 구성 표시가 있고, 광고는 여러
 
 **한두 장의 참조 이미지를 시각 고정축으로 두고 Seed Audio가 음악을 맡게 한 뒤, Seedance로 짧은 영상을 완성된 애니메이션 클립으로 확장합니다.**
 
-[보관된 사례 전문 읽기](docs/seed-audio-1.0/README_ko.md#case-18)
+[Seed Audio 1.0 사례](docs/seed-audio-1.0/README_ko.md#case-18)
 
 유형: Demo | 날짜: 2026-07-16
 
@@ -342,7 +393,7 @@ Popcraft의 더빙 영상에는 음원 구성 표시가 있고, 광고는 여러
 
 **최종 TTS 스택을 고르기 전에 완성된 클립의 화면은 그대로 두고 오디오만 바꿔서, Seed Audio와 다른 TTS의 감정 표현, 억양, 원음 누출을 빠르게 비교합니다.**
 
-[보관된 사례 전문 읽기](docs/seed-audio-1.0/README_ko.md#case-19)
+[Seed Audio 1.0 사례](docs/seed-audio-1.0/README_ko.md#case-19)
 
 유형: Evaluation | 날짜: 2026-07-20
 
@@ -353,7 +404,7 @@ Popcraft의 더빙 영상에는 음원 구성 표시가 있고, 광고는 여러
 
 **방의 소리, 배경음, 캐릭터 행동, 대사를 Seed Audio에서 하나의 장면으로 만들고, 완성된 오디오를 캐릭터 이미지와 함께 후속 영상 모델의 퍼포먼스 레퍼런스로 다시 사용합니다.**
 
-[보관된 사례 전문 읽기](docs/seed-audio-1.0/README_ko.md#case-20)
+[Seed Audio 1.0 사례](docs/seed-audio-1.0/README_ko.md#case-20)
 
 유형: Tutorial | 날짜: 2026-07-20
 
@@ -364,7 +415,7 @@ Popcraft의 더빙 영상에는 음원 구성 표시가 있고, 광고는 여러
 
 **지원되지 않는 언어 파이프라인에서 Seed Audio를 전제로 잡기 전에 짧은 아랍어 대화나 voiceover 테스트를 먼저 돌리세요. 현재 버전은 지원 언어에서 괜찮아 보여도 비지원 언어에서는 바로 무너질 수 있습니다.**
 
-[보관된 사례 전문 읽기](docs/seed-audio-1.0/README_ko.md#case-21)
+[Seed Audio 1.0 사례](docs/seed-audio-1.0/README_ko.md#case-21)
 
 유형: Limit | 날짜: 2026-07-21
 
@@ -373,7 +424,7 @@ Popcraft의 더빙 영상에는 음원 구성 표시가 있고, 광고는 여러
 <a id="related-repositories"></a>
 ## 관련 저장소
 
-[ComfyUI BytePlus ModelArk](https://github.com/byteplus-sa/ComfyUI-BytePlus-ModelArk)
+[EvoLink MCP Plugin](https://github.com/Evolink-AI/mcp-plugin)
 
 <a id="acknowledge"></a>
 ## 🙏 감사의 말
