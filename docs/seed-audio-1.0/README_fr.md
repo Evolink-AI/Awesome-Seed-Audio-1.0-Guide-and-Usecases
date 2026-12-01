@@ -80,7 +80,7 @@ Ce README français conserve les liens de source, l'attribution et les ancres, t
 
 [![Cas 1 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-01-frame.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-01.mp4)
 
-[Ouvrir la page de lecture vidéo](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-01.html)
+[Ouvrir la page de lecture vidéo](https://evolink-ai.github.io/Awesome-Seed-Audio-1.5-Guide-and-Usecases/docs/player/case-01.html)
 
 Type: Tutorial | Date: 2026-06-26
 
@@ -98,7 +98,7 @@ Type: Tutorial | Date: 2026-06-26
 
 [![Cas 2 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-02-frame.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-02.mp4)
 
-[Ouvrir la page de lecture vidéo](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-02.html)
+[Ouvrir la page de lecture vidéo](https://evolink-ai.github.io/Awesome-Seed-Audio-1.5-Guide-and-Usecases/docs/player/case-02.html)
 
 Type: Evaluation | Date: 2026-06-25
 
@@ -116,7 +116,7 @@ Type: Evaluation | Date: 2026-06-25
 
 [![Cas 3 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-03-frame.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-03.mp4)
 
-[Ouvrir la page de lecture vidéo](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-03.html)
+[Ouvrir la page de lecture vidéo](https://evolink-ai.github.io/Awesome-Seed-Audio-1.5-Guide-and-Usecases/docs/player/case-03.html)
 
 Type: Tutorial | Date: 2026-06-27
 
@@ -134,7 +134,7 @@ Type: Tutorial | Date: 2026-06-27
 
 [![Cas 4 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-04-frame.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-04.mp4)
 
-[Ouvrir la page de lecture vidéo](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-04.html)
+[Ouvrir la page de lecture vidéo](https://evolink-ai.github.io/Awesome-Seed-Audio-1.5-Guide-and-Usecases/docs/player/case-04.html)
 
 Type: Tutorial | Date: 2026-06-28
 
@@ -152,7 +152,7 @@ Type: Tutorial | Date: 2026-06-28
 
 [![Cas 5 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-05-frame.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-05.mp4)
 
-[Ouvrir la page de lecture vidéo](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-05.html)
+[Ouvrir la page de lecture vidéo](https://evolink-ai.github.io/Awesome-Seed-Audio-1.5-Guide-and-Usecases/docs/player/case-05.html)
 
 Type: Demo | Date: 2026-06-27
 
@@ -170,7 +170,7 @@ Type: Demo | Date: 2026-06-27
 
 [![Cas 6 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-06-frame.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-06.mp4)
 
-[Ouvrir la page de lecture vidéo](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-06.html)
+[Ouvrir la page de lecture vidéo](https://evolink-ai.github.io/Awesome-Seed-Audio-1.5-Guide-and-Usecases/docs/player/case-06.html)
 
 Type: Tutorial | Date: 2026-06-27
 
@@ -188,7 +188,7 @@ Type: Tutorial | Date: 2026-06-27
 
 [![Cas 7 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-07-frame.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-07.mp4)
 
-[Ouvrir la page de lecture vidéo](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-07.html)
+[Ouvrir la page de lecture vidéo](https://evolink-ai.github.io/Awesome-Seed-Audio-1.5-Guide-and-Usecases/docs/player/case-07.html)
 
 Type: Integration | Date: 2026-06-27
 
@@ -206,7 +206,7 @@ Type: Integration | Date: 2026-06-27
 
 [![Cas 8 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-08-frame.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-08.mp4)
 
-[Ouvrir la page de lecture vidéo](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-08.html)
+[Ouvrir la page de lecture vidéo](https://evolink-ai.github.io/Awesome-Seed-Audio-1.5-Guide-and-Usecases/docs/player/case-08.html)
 
 Type: Evaluation | Date: 2026-06-26
 
@@ -224,7 +224,7 @@ Type: Evaluation | Date: 2026-06-26
 
 [![Cas 9 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-09-frame.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-09.mp4)
 
-[Ouvrir la page de lecture vidéo](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-09.html)
+[Ouvrir la page de lecture vidéo](https://evolink-ai.github.io/Awesome-Seed-Audio-1.5-Guide-and-Usecases/docs/player/case-09.html)
 
 Type: Demo | Date: 2026-06-29
 
@@ -258,7 +258,7 @@ Type: Evaluation | Date: 2026-06-26
 
 [![Cas 11 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-11-frame.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-11.mp4)
 
-[Ouvrir la page de lecture vidéo](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-11.html)
+[Ouvrir la page de lecture vidéo](https://evolink-ai.github.io/Awesome-Seed-Audio-1.5-Guide-and-Usecases/docs/player/case-11.html)
 
 Type: Evaluation | Date: 2026-06-25
 
@@ -292,7 +292,7 @@ Type: Tutorial | Date: 2026-07-12
 
 [![Cas 13 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-13-frame.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-13-timing-fixed.mp4)
 
-[Ouvrir la page de lecture vidéo](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-13.html)
+[Ouvrir la page de lecture vidéo](https://evolink-ai.github.io/Awesome-Seed-Audio-1.5-Guide-and-Usecases/docs/player/case-13.html)
 
 Type: Evaluation | Date: 2026-07-13
 
@@ -310,7 +310,7 @@ Type: Evaluation | Date: 2026-07-13
 
 [![Cas 14 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-14-frame.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-14.mp4)
 
-[Ouvrir la page de lecture vidéo](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-14.html)
+[Ouvrir la page de lecture vidéo](https://evolink-ai.github.io/Awesome-Seed-Audio-1.5-Guide-and-Usecases/docs/player/case-14.html)
 
 Type: Tutorial | Date: 2026-07-16
 
@@ -328,7 +328,7 @@ Type: Tutorial | Date: 2026-07-16
 
 [![Cas 15 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-15-frame.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-15.mp4)
 
-[Ouvrir la page de lecture vidéo](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-15.html)
+[Ouvrir la page de lecture vidéo](https://evolink-ai.github.io/Awesome-Seed-Audio-1.5-Guide-and-Usecases/docs/player/case-15.html)
 
 Type: Evaluation | Date: 2026-07-14
 
@@ -362,7 +362,7 @@ Type: Integration | Date: 2026-07-17
 
 [![Cas 17 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-17-frame.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-17.mp4)
 
-[Ouvrir la page de lecture vidéo](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-17.html)
+[Ouvrir la page de lecture vidéo](https://evolink-ai.github.io/Awesome-Seed-Audio-1.5-Guide-and-Usecases/docs/player/case-17.html)
 
 Type: Tutorial | Date: 2026-07-17
 
@@ -380,7 +380,7 @@ Type: Tutorial | Date: 2026-07-17
 
 [![Cas 18 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-18-frame.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-18.mp4)
 
-[Ouvrir la page de lecture vidéo](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-18.html)
+[Ouvrir la page de lecture vidéo](https://evolink-ai.github.io/Awesome-Seed-Audio-1.5-Guide-and-Usecases/docs/player/case-18.html)
 
 Type: Demo | Date: 2026-07-16
 
@@ -398,7 +398,7 @@ Type: Demo | Date: 2026-07-16
 
 [![Cas 19 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-19-frame.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-19.mp4)
 
-[Ouvrir la page de lecture vidéo](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-19.html)
+[Ouvrir la page de lecture vidéo](https://evolink-ai.github.io/Awesome-Seed-Audio-1.5-Guide-and-Usecases/docs/player/case-19.html)
 
 Type: Evaluation | Date: 2026-07-20
 
@@ -416,7 +416,7 @@ Type: Evaluation | Date: 2026-07-20
 
 [![Cas 20 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-20-frame.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-20.mp4)
 
-[Ouvrir la page de lecture vidéo](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-20.html)
+[Ouvrir la page de lecture vidéo](https://evolink-ai.github.io/Awesome-Seed-Audio-1.5-Guide-and-Usecases/docs/player/case-20.html)
 
 Type: Tutorial | Date: 2026-07-20
 
@@ -434,7 +434,7 @@ Type: Tutorial | Date: 2026-07-20
 
 [![Cas 21 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-21-frame.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-21.mp4)
 
-[Ouvrir la page de lecture vidéo](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-21.html)
+[Ouvrir la page de lecture vidéo](https://evolink-ai.github.io/Awesome-Seed-Audio-1.5-Guide-and-Usecases/docs/player/case-21.html)
 
 Type: Limit | Date: 2026-07-21
 

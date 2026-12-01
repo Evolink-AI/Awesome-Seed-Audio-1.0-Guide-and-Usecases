@@ -4,6 +4,8 @@
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](LICENSE)
 
+[![Playgroundで試す](https://img.shields.io/badge/Playground%E3%81%A7%E8%A9%A6%E3%81%99-3e64ff)](https://evolink.ai/seed-audio-1-5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=model_try#playground)
+
 [![English](https://img.shields.io/badge/English-111111)](README.md) [![Español](https://img.shields.io/badge/Espa%C3%B1ol-ffb703)](README_es.md) [![Português](https://img.shields.io/badge/Portugu%C3%AAs-2a9d8f)](README_pt.md) [![日本語](https://img.shields.io/badge/%E6%97%A5%E6%9C%AC%E8%AA%9E-52b788)](README_ja.md) [![한국어](https://img.shields.io/badge/%ED%95%9C%EA%B5%AD%EC%96%B4-4ea8de)](README_ko.md) [![Deutsch](https://img.shields.io/badge/Deutsch-f4a261)](README_de.md) [![Français](https://img.shields.io/badge/Fran%C3%A7ais-e76f51)](README_fr.md) [![Türkçe](https://img.shields.io/badge/T%C3%BCrk%C3%A7e-d62828)](README_tr.md) [![繁體中文](https://img.shields.io/badge/%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-8338ec)](README_zh-TW.md) [![简体中文](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-ef476f)](README_zh-CN.md) [![Русский](https://img.shields.io/badge/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-577590)](README_ru.md)
 
 </div>
@@ -12,16 +14,18 @@
 
 > **Seed Audio 1.5 の使い方**
 >
-> 1. EvoLink のドキュメントを読み、手元の素材に合うワークフローを選びます。
-> 2. EvoLink MCP をエージェントに接続します。Seed Audio 1.5 を検索し、利用権限、必須の入力、見積もりを確認するよう依頼します。
-> 3. 短いセリフやクリップから始めます。映像に合わせるときは、音が鳴る時刻を指定します。
+> 1. EvoLink Playgroundを開き、素材に合うワークフローを選びます。
+> 2. 初めて音声を生成するときは、クイックスタートの短いセリフを貼り付け、生成結果を聴きます。
+> 3. APIやMCPを使う場合は、以下のEvoLinkの設定手順とリクエスト例に従います。
 >
-> [EvoLink のドキュメントを開く](https://evolink.ai/docs/en/api-manual/audio-series/seed-audio-1.5/seed-audio-1.5?utm_source=github&utm_medium=readme&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=first_use_docs) · [EvoLink MCP を接続する](https://evolink.ai/mcp?utm_source=github&utm_medium=readme&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=first_use_mcp)
+> [クイックスタート](#quick-start) · [APIキーを取得](https://evolink.ai/dashboard/keys?utm_source=github&utm_medium=readme&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=first_use_key)
 
+<a id="introduction"></a>
 ## 🍌 はじめに
 
 EvoLink のドキュメントと MCP から最初のタスクを準備します。一言のセリフから音声台本を書く方法と、吹き替えや音声分離に切り替える目安を紹介します。
 
+<a id="overview"></a>
 ## 📊 概要
 
 Seed Audio 1.5 ではセリフ、環境音、効果音、音楽を一つのシーンにまとめられます。手元の素材と必要な出力に合わせてモードを選びます。
@@ -43,15 +47,44 @@ Seed Audio 1.5 ではセリフ、環境音、効果音、音楽を一つのシ�
 <a id="quick-start"></a>
 ## ⚡ クイックスタート
 
-下の例文から始められます。EvoLink MCP で接続したエージェントに利用権限と見積もりを確認させ、承認してから実行します。送信後は処理を追跡して結果を返すよう依頼できます。
+EvoLink Playgroundで短いナレーションを試します。下のAPI例では、既存のミックスをトラックに分離します。
 
-[EvoLink の初回チュートリアルを読む](https://evolink.ai/blog/how-to-use-seed-audio-1-5?utm_source=github&utm_medium=quickstart&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=first_task_guide) · [Seed Audio 1.0 の全21事例を見る](docs/seed-audio-1.0/README_ja.md)
+[Playgroundで試す](https://evolink.ai/seed-audio-1-5?utm_source=github&utm_medium=quickstart&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=quickstart_playground#playground) · [APIキーを取得](https://evolink.ai/dashboard/keys?utm_source=github&utm_medium=quickstart&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=api_key)
 
 **最初に試すプロンプト:**
 
 ```
 A warm English-speaking narrator says: "The rain has finally stopped." Read only that line, slowly and clearly, with no music.
 ```
+
+APIでトラックを分離する例です。`EVOLINK_API_KEY` を設定し、サンプルURLを自分のWAVまたはMP3の公開HTTPS URLに置き換えます。
+
+```bash
+curl --fail-with-body --request POST https://api.evolink.ai/v1/audios/generations \
+  -H "Authorization: Bearer $EVOLINK_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{
+  "model": "seed-audio-1.5-audio-separation",
+  "audio_urls": [
+    "https://example.com/your-audio.wav"
+  ],
+  "prompt": "Separate the spoken voice, music, and other sounds. Keep all tracks time-aligned.",
+  "format": "wav",
+  "sample_rate": 44100
+}'
+```
+
+`POST https://api.evolink.ai/v1/audios/generations`
+
+レスポンスのタスク `id` を `TASK_ID` に設定します。タスクが完了するまで状態を確認し、`results` の音声URLを開きます。
+
+```bash
+TASK_ID='paste-task-id-here'
+curl --fail-with-body "https://api.evolink.ai/v1/tasks/$TASK_ID" \
+  -H "Authorization: Bearer $EVOLINK_API_KEY"
+```
+
+[EvoLink のドキュメントを開く](https://evolink.ai/docs/en/api-manual/audio-series/seed-audio-1.5/seed-audio-1.5?utm_source=github&utm_medium=quickstart&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=quickstart_docs) · [EvoLink MCP を接続する](https://evolink.ai/mcp?utm_source=github&utm_medium=quickstart&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=quickstart_mcp) · [EvoLink の初回チュートリアルを読む](https://evolink.ai/blog/how-to-use-seed-audio-1-5?utm_source=github&utm_medium=quickstart&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=first_task_guide)
 
 <a id="how-to-write-prompts"></a>
 ## ✍️ プロンプトの書き方
@@ -98,6 +131,8 @@ A chair scrapes between the lines. Keep the dialogue clear over the room tone.
 
 [音声分離のプロンプトガイドを読む](https://evolink.ai/blog/seed-audio-1-5-audio-separation-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=prompt_separation_guide)
 
+[はじめに](#introduction) · [概要](#overview) · [プロンプトの書き方](#how-to-write-prompts) · [シーン音声のワークフロー](#scene-audio) · [Seed Audio 1.0 の事例](#seed-audio-1-0)
+
 ## 📑 目次
 
 | ケース | カテゴリ | 確認できること | タイプ |
@@ -129,7 +164,7 @@ A chair scrapes between the lines. Keep the dialogue clear over the room tone.
 
 | セクション | 目的 |
 |---|---|
-| [クイックスタート](#quick-start) | EvoLink のチュートリアルで短いプロンプトを試します。 |
+| [クイックスタート](#quick-start) | 短いセリフを試すか、APIリクエストを送ります。 |
 | [関連リポジトリ](#related-repositories) | EvoLink MCP のリポジトリを確認します。 |
 | [謝辞](#acknowledge) | クレジットを確認し、訂正を依頼します。 |
 
@@ -159,6 +194,12 @@ BytePlus はテキストからの生成と、参照入力、動画翻訳、ス�
 Pippit では、波を前面に出した作例を、対応するプロンプトとともに公開しています。
 
 [![海岸の音を再生](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.5/posters/coast.png)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.5/outputs/coast.mp4)
+
+**Pippitの公開プロンプト:**
+
+```
+Waves break against the rocks. Wind rises, then softens. Keep the sea in front of a restrained musical backdrop.
+```
 
 *確認日。参照元に公開日の記載はありません。*
 
@@ -431,4 +472,4 @@ Popcraft は、音の層を画面に示す吹き替えと、複数の声や効�
 
 [@gokayfem](https://x.com/gokayfem), [@gavinpurcell](https://x.com/gavinpurcell), [@EvoLinkAi](https://x.com/EvoLinkAi), [@tarumainfo](https://x.com/tarumainfo), [@TomLikesRobots](https://x.com/TomLikesRobots), [@JPAI_HEAVEN](https://x.com/JPAI_HEAVEN), [@higgsfield](https://x.com/higgsfield), [@genel_ai](https://x.com/genel_ai), [@deepwhitman](https://x.com/deepwhitman), [@tc50501](https://x.com/tc50501), [@mattworkman](https://x.com/mattworkman), [@aimikoda](https://x.com/aimikoda), [@akiyoshisan](https://x.com/akiyoshisan), [@fabianstelzer](https://x.com/fabianstelzer), [@emmanuel_2m](https://x.com/emmanuel_2m), [@maxescu](https://x.com/maxescu), [@Dani__oros](https://x.com/Dani__oros), [@takareinhard](https://x.com/takareinhard), [@WriterMcG](https://x.com/WriterMcG), [@tawleefai](https://x.com/tawleefai), [@byteplus-sa](https://github.com/byteplus-sa), [@Pippit](https://www.pippit.ai/), [@Popcraft](https://popcraft.ai/)
 
-*リンク切れ、誤ったクレジット、権利に関する連絡先は [GitHub Issues](https://github.com/Evolink-AI/Awesome-Seed-Audio-1.0-Guide-and-Usecases/issues/new/choose).*
+*リンク切れ、誤ったクレジット、権利に関する連絡先は [GitHub Issues](https://github.com/Evolink-AI/Awesome-Seed-Audio-1.5-Guide-and-Usecases/issues/new/choose).*

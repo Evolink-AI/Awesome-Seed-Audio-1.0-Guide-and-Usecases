@@ -37,19 +37,22 @@
       "prompt_tips": "What to specify",
       "workflow": "Workflow",
       "material": "What to provide",
-      "result": "What you get"
+      "result": "What you get",
+      "get_key": "Get API Key",
+      "source_prompt": "Public prompt from Pippit",
+      "try": "Try in Playground"
     },
     "steps": [
-      "Use EvoLink’s docs to pick the workflow for your source material.",
-      "Connect EvoLink MCP to your agent and ask it to find Seed Audio 1.5 and check model access, required inputs, and the cost estimate.",
-      "Start with a short spoken line or a source clip. For edits that must match a shot, mark when each sound should enter."
+      "Open EvoLink Playground and select the workflow that matches your input.",
+      "For your first voice generation, paste the short line in Quick Start. Generate it and listen to the result.",
+      "For API or MCP use, follow the EvoLink setup and request example below."
     ],
     "intro": "Use the EvoLink docs and MCP instructions to prepare your first task. The examples below show how to turn a spoken line into a sound script, and when to switch to video dubbing or stem separation.",
     "overview": "Seed Audio 1.5 brings spoken lines, ambience, effects, and music together. Choose a workflow based on whether you have a script, a video, or an existing mix.",
     "corrections": "Report broken links, incorrect attribution, or rights concerns through",
     "cases": {},
     "navigation_purposes": {
-      "quick": "Follow the EvoLink first-task tutorial and test a short prompt.",
+      "quick": "Try a spoken line or submit an API request.",
       "related": "Find the EvoLink MCP integration and its source.",
       "ack": "Review credits and report corrections."
     },
@@ -75,7 +78,7 @@
         "Separate dialogue, effects, and music tracks"
       ]
     ],
-    "quick_start": "Start with the prompt below. In your MCP client, ask your agent to check access and show you the expected cost before you approve the task. After submission, have the agent track the task and return the output.",
+    "quick_start": "Start in EvoLink Playground with the short narration prompt. For API use, the example below separates an existing mix.",
     "prompt_intro": "Choose how much control the scene needs. The three examples use the same recording-studio setting.",
     "prompt_levels": [
       [
@@ -99,7 +102,9 @@
       "Stem separation. Give the number of tracks and describe the material that belongs in each one."
     ],
     "fields": "Each case names its source and creator, a practical takeaway, the evidence type, and the relevant date.",
-    "note": "Sources distinguish runnable integrations from prerecorded showcases. The latter demonstrate an output and its creative direction."
+    "note": "Sources distinguish runnable integrations from prerecorded showcases. The latter demonstrate an output and its creative direction.",
+    "api_input": "API example for audio separation. Set `EVOLINK_API_KEY` and replace the sample URL with a public HTTPS URL for your WAV or MP3.",
+    "api_result": "Copy the returned task `id` into `TASK_ID`. Query the task until it completes, then open the audio URLs in `results`."
   },
   "zh-CN": {
     "headings": {
@@ -139,12 +144,15 @@
       "prompt_tips": "写清哪些声音信息",
       "workflow": "模式",
       "material": "输入",
-      "result": "输出"
+      "result": "输出",
+      "get_key": "获取 API Key",
+      "source_prompt": "Pippit 公开提示词",
+      "try": "在 Playground 试用"
     },
     "steps": [
-      "先打开 EvoLink 文档，根据手头的剧本、视频或混音选择工作流。",
-      "把 EvoLink MCP 接入 Agent，请它查找 Seed Audio 1.5，核对账号权限、必填参数和预估费用。",
-      "从一句台词或一段短片开始。需要贴画面时，标出每个声音的起止时间。"
+      "打开 EvoLink Playground，按手头的素材选择工作流。",
+      "第一次生成语音时，粘贴快速开始里的短句，生成后试听。",
+      "使用 API 或 MCP 时，按下方的 EvoLink 配置和请求示例操作。"
     ],
     "intro": "从 EvoLink 文档和 MCP 准备第一条任务。下面会把一句台词逐步写成声音脚本，再说明什么时候该用视频翻配或音频分轨。",
     "overview": "Seed Audio 1.5 可以把对白、环境声、音效和配乐编排在一个场景里。按手头素材和想要的结果选模式。",
@@ -167,7 +175,7 @@
       ]
     },
     "navigation_purposes": {
-      "quick": "按 EvoLink 教程跑一条短提示词。",
+      "quick": "试用一段台词，或提交 API 请求。",
       "related": "查看 EvoLink MCP 的项目仓库。",
       "ack": "查看署名并报告需要纠正的问题。"
     },
@@ -193,7 +201,7 @@
         "独立的对白、音效和音乐轨"
       ]
     ],
-    "quick_start": "可以从下面这句开始。让通过 EvoLink MCP 连接的 Agent 先查权限和费用，确认后提交。提交后请它跟踪任务并返回结果。",
+    "quick_start": "先在 EvoLink Playground 试一段短旁白。下方 API 示例用来把现有混音拆成多条音轨。",
     "prompt_intro": "按想要的控制精度选写法。下面三个例子用了同一个录音棚场景。",
     "prompt_levels": [
       [
@@ -217,7 +225,9 @@
       "分轨。说明需要几轨，并让每一轨只保留指定的声音。"
     ],
     "fields": "各案例附原始来源、作者、可操作的要点、证据类型及日期。",
-    "note": "案例分别呈现可以搭建的工作流和供试听的公开成品。"
+    "note": "案例分别呈现可以搭建的工作流和供试听的公开成品。",
+    "api_input": "音轨分离 API 示例。设置 `EVOLINK_API_KEY`，并把示例地址换成可公开下载的 WAV 或 MP3 HTTPS 地址。",
+    "api_result": "把返回的任务 `id` 填入 `TASK_ID`。查询直到任务完成，再打开 `results` 里的音频链接。"
   },
   "zh-TW": {
     "headings": {
@@ -257,12 +267,15 @@
       "prompt_tips": "寫清楚哪些聲音資訊",
       "workflow": "模式",
       "material": "輸入",
-      "result": "輸出"
+      "result": "輸出",
+      "get_key": "取得 API 金鑰",
+      "source_prompt": "Pippit 公開提示詞",
+      "try": "在 Playground 試用"
     },
     "steps": [
-      "先看 EvoLink 文件，依手邊的劇本、影片或混音選擇工作流程。",
-      "將 EvoLink MCP 接到 Agent，請它搜尋 Seed Audio 1.5 並核對帳戶權限、必要欄位和預估費用。",
-      "從一句台詞或一支短片開始。需要配合畫面時，為每個聲音標示起訖時間。"
+      "開啟 EvoLink Playground，依手上的素材選擇工作流程。",
+      "第一次生成語音時，貼上快速開始中的短句，生成後試聽。",
+      "使用 API 或 MCP 時，依下方 EvoLink 設定及請求範例操作。"
     ],
     "intro": "用 EvoLink 文件和 MCP 準備第一個任務。下方示範如何把一句台詞寫成聲音腳本，以及何時改用翻譯配音或音訊分軌。",
     "overview": "Seed Audio 1.5 能在同一場景中安排對白、環境聲、音效和配樂。按照素材與所需成品選擇模式。",
@@ -285,7 +298,7 @@
       ]
     },
     "navigation_purposes": {
-      "quick": "用 EvoLink 教學測試一條短提示詞。",
+      "quick": "試用一段台詞，或送出 API 請求。",
       "related": "查看 EvoLink MCP 專案。",
       "ack": "查看署名並回報需要更正的問題。"
     },
@@ -311,7 +324,7 @@
         "獨立的對白、音效和音樂軌"
       ]
     ],
-    "quick_start": "先從下方例句開始。請透過 EvoLink MCP 連線的 Agent 確認權限和費用，核准後提交，再請它追蹤任務並傳回結果。",
+    "quick_start": "先在 EvoLink Playground 試一段短旁白。下方 API 範例示範如何將現有混音拆成多條音軌。",
     "prompt_intro": "依場景需要選擇控制精度。三個例句使用同一個錄音室場景。",
     "prompt_levels": [
       [
@@ -335,7 +348,9 @@
       "分軌。寫清需要幾軌，並描述各軌應包含的聲音。"
     ],
     "fields": "每個案例附原始來源、作者、操作重點、證據類型及日期。",
-    "note": "案例涵蓋可搭建的工作流程和可試聽的公開成品。"
+    "note": "案例涵蓋可搭建的工作流程和可試聽的公開成品。",
+    "api_input": "音軌分離 API 範例。設定 `EVOLINK_API_KEY`，並把範例網址換成可公開下載的 WAV 或 MP3 HTTPS 網址。",
+    "api_result": "將回傳的任務 `id` 填入 `TASK_ID`。查詢直到任務完成，再開啟 `results` 內的音檔網址。"
   },
   "es": {
     "headings": {
@@ -375,12 +390,15 @@
       "prompt_tips": "Qué especificar",
       "workflow": "Flujo",
       "material": "Entrada",
-      "result": "Resultado"
+      "result": "Resultado",
+      "get_key": "Obtener clave API",
+      "source_prompt": "Prompt público de Pippit",
+      "try": "Probar en Playground"
     },
     "steps": [
-      "Consulta la documentación de EvoLink y elige el flujo según el material de partida.",
-      "Conecta EvoLink MCP a tu agente y pídele que busque Seed Audio 1.5 y compruebe el acceso, los datos requeridos y el coste estimado.",
-      "Empieza con una frase o un clip corto. Marca cuándo debe entrar cada sonido si tiene que coincidir con la imagen."
+      "Abre EvoLink Playground y elige el flujo que corresponda a tu material.",
+      "Para generar tu primera voz, pega la frase de Inicio rápido, genera el audio y escucha el resultado.",
+      "Para usar la API o MCP, sigue la configuración de EvoLink y el ejemplo de solicitud de abajo."
     ],
     "intro": "Prepara tu primera tarea con la documentación y el MCP de EvoLink. Los ejemplos muestran cómo convertir una frase en un guion sonoro y cuándo pasar al doblaje o a la separación de pistas.",
     "overview": "Seed Audio 1.5 reúne diálogos, ambiente, efectos y música en una escena. Elige el modo según lo que tengas y quieras obtener.",
@@ -403,7 +421,7 @@
       ]
     },
     "navigation_purposes": {
-      "quick": "Prueba un prompt corto con el tutorial de EvoLink.",
+      "quick": "Prueba una frase o envía una solicitud a la API.",
       "related": "Consulta el repositorio de EvoLink MCP.",
       "ack": "Consultar los créditos y proponer correcciones."
     },
@@ -429,7 +447,7 @@
         "Pistas separadas de diálogo, efectos y música"
       ]
     ],
-    "quick_start": "Empieza con el ejemplo. Pide al agente conectado mediante EvoLink MCP que compruebe el acceso y el coste antes de autorizar la tarea. Después puede seguirla y devolverte el resultado.",
+    "quick_start": "Prueba la frase de narración en EvoLink Playground. El ejemplo de la API separa las pistas de una mezcla existente.",
     "prompt_intro": "Elige el nivel de control. Los tres ejemplos se sitúan en el mismo estudio de grabación.",
     "prompt_levels": [
       [
@@ -453,7 +471,9 @@
       "Separación. Indica cuántas pistas necesitas y qué contiene cada una."
     ],
     "fields": "Cada caso identifica la fuente, la autoría, una acción útil, el tipo de prueba y su fecha.",
-    "note": "La selección distingue las integraciones reproducibles de los ejemplos ya grabados."
+    "note": "La selección distingue las integraciones reproducibles de los ejemplos ya grabados.",
+    "api_input": "Ejemplo de separación por API. Configura `EVOLINK_API_KEY` y sustituye la URL de ejemplo por una URL HTTPS pública de tu archivo WAV o MP3.",
+    "api_result": "Copia el `id` de la tarea en `TASK_ID`. Consulta la tarea hasta que termine y abre los enlaces de audio de `results`."
   },
   "pt": {
     "headings": {
@@ -493,12 +513,15 @@
       "prompt_tips": "O que especificar",
       "workflow": "Fluxo",
       "material": "Entrada",
-      "result": "Resultado"
+      "result": "Resultado",
+      "get_key": "Obter chave de API",
+      "source_prompt": "Prompt público do Pippit",
+      "try": "Testar no Playground"
     },
     "steps": [
-      "Consulte a documentação da EvoLink e escolha o fluxo de acordo com o material disponível.",
-      "Conecte o EvoLink MCP ao agente e peça a ele que busque Seed Audio 1.5 e confira acesso, campos obrigatórios e custo estimado.",
-      "Comece com uma fala curta ou um clipe. Marque o momento de cada som quando precisar sincronizar com a imagem."
+      "Abra o EvoLink Playground e escolha o fluxo adequado ao seu material.",
+      "Para gerar a primeira voz, cole a frase do Início rápido, gere o áudio e ouça o resultado.",
+      "Para usar a API ou o MCP, siga a configuração da EvoLink e o exemplo de solicitação abaixo."
     ],
     "intro": "Prepare sua primeira tarefa com a documentação e o MCP da EvoLink. Os exemplos mostram como transformar uma fala em roteiro sonoro e quando escolher dublagem ou separação de faixas.",
     "overview": "O Seed Audio 1.5 reúne diálogo, som ambiente, efeitos e música em uma cena. Escolha o modo de acordo com o material de entrada e a entrega desejada.",
@@ -521,7 +544,7 @@
       ]
     },
     "navigation_purposes": {
-      "quick": "Teste um prompt curto com o tutorial da EvoLink.",
+      "quick": "Teste uma fala ou envie uma solicitação à API.",
       "related": "Confira o repositório do EvoLink MCP.",
       "ack": "Consultar os créditos e enviar correções."
     },
@@ -547,7 +570,7 @@
         "Faixas separadas para diálogo, efeitos e música"
       ]
     ],
-    "quick_start": "Comece com o exemplo abaixo. Peça ao agente conectado pelo EvoLink MCP que confira o acesso e o custo antes de autorizar a tarefa. Depois, peça que acompanhe o processamento e retorne o resultado.",
+    "quick_start": "Teste a frase de narração no EvoLink Playground. O exemplo da API separa as faixas de uma mixagem existente.",
     "prompt_intro": "Escolha o nível de controle. Os três exemplos usam o mesmo estúdio de gravação.",
     "prompt_levels": [
       [
@@ -571,7 +594,9 @@
       "Separação. Informe o número de faixas e descreva o que deve ficar em cada uma."
     ],
     "fields": "Cada caso informa fonte, autoria, ação prática, tipo de evidência e data.",
-    "note": "Os casos incluem integrações reproduzíveis e demonstrações gravadas para escuta."
+    "note": "Os casos incluem integrações reproduzíveis e demonstrações gravadas para escuta.",
+    "api_input": "Exemplo de separação pela API. Defina `EVOLINK_API_KEY` e substitua a URL de exemplo por uma URL HTTPS pública do seu arquivo WAV ou MP3.",
+    "api_result": "Copie o `id` retornado para `TASK_ID`. Consulte a tarefa até que seja concluída e abra os links de áudio em `results`."
   },
   "ja": {
     "headings": {
@@ -611,12 +636,15 @@
       "prompt_tips": "指定する要素",
       "workflow": "ワークフロー",
       "material": "入力",
-      "result": "出力"
+      "result": "出力",
+      "get_key": "APIキーを取得",
+      "source_prompt": "Pippitの公開プロンプト",
+      "try": "Playgroundで試す"
     },
     "steps": [
-      "EvoLink のドキュメントを読み、手元の素材に合うワークフローを選びます。",
-      "EvoLink MCP をエージェントに接続します。Seed Audio 1.5 を検索し、利用権限、必須の入力、見積もりを確認するよう依頼します。",
-      "短いセリフやクリップから始めます。映像に合わせるときは、音が鳴る時刻を指定します。"
+      "EvoLink Playgroundを開き、素材に合うワークフローを選びます。",
+      "初めて音声を生成するときは、クイックスタートの短いセリフを貼り付け、生成結果を聴きます。",
+      "APIやMCPを使う場合は、以下のEvoLinkの設定手順とリクエスト例に従います。"
     ],
     "intro": "EvoLink のドキュメントと MCP から最初のタスクを準備します。一言のセリフから音声台本を書く方法と、吹き替えや音声分離に切り替える目安を紹介します。",
     "overview": "Seed Audio 1.5 ではセリフ、環境音、効果音、音楽を一つのシーンにまとめられます。手元の素材と必要な出力に合わせてモードを選びます。",
@@ -639,7 +667,7 @@
       ]
     },
     "navigation_purposes": {
-      "quick": "EvoLink のチュートリアルで短いプロンプトを試します。",
+      "quick": "短いセリフを試すか、APIリクエストを送ります。",
       "related": "EvoLink MCP のリポジトリを確認します。",
       "ack": "クレジットを確認し、訂正を依頼します。"
     },
@@ -665,7 +693,7 @@
         "セリフ、効果音、音楽の個別トラック"
       ]
     ],
-    "quick_start": "下の例文から始められます。EvoLink MCP で接続したエージェントに利用権限と見積もりを確認させ、承認してから実行します。送信後は処理を追跡して結果を返すよう依頼できます。",
+    "quick_start": "EvoLink Playgroundで短いナレーションを試します。下のAPI例では、既存のミックスをトラックに分離します。",
     "prompt_intro": "必要な制御の細かさで書き方を選びます。三つの例は同じ録音スタジオを題材にしています。",
     "prompt_levels": [
       [
@@ -689,7 +717,9 @@
       "音声分離。必要なトラック数と、各トラックに含める音を指定します。"
     ],
     "fields": "各ケースに出典、作者、試し方、根拠の種類と日付を記載しています。",
-    "note": "実行手順が公開された連携事例と、音を確認できる作例を掲載しています。"
+    "note": "実行手順が公開された連携事例と、音を確認できる作例を掲載しています。",
+    "api_input": "APIでトラックを分離する例です。`EVOLINK_API_KEY` を設定し、サンプルURLを自分のWAVまたはMP3の公開HTTPS URLに置き換えます。",
+    "api_result": "レスポンスのタスク `id` を `TASK_ID` に設定します。タスクが完了するまで状態を確認し、`results` の音声URLを開きます。"
   },
   "ko": {
     "headings": {
@@ -719,7 +749,7 @@
       "date": "날짜",
       "section": "섹션",
       "purpose": "목적",
-      "landing": "EvoLink의 Seed Audio 1.5 소개 보기",
+      "landing": "EvoLink Seed Audio 1.5 소개",
       "archive_case": "Seed Audio 1.0 사례",
       "first_clip": "텍스트 오디오 모드의 Seed Audio 1.5 노드",
       "mcp": "EvoLink MCP 연결하기",
@@ -729,12 +759,15 @@
       "prompt_tips": "지정할 소리 요소",
       "workflow": "워크플로",
       "material": "입력",
-      "result": "출력"
+      "result": "출력",
+      "get_key": "API 키 받기",
+      "source_prompt": "Pippit 공개 프롬프트",
+      "try": "Playground에서 사용해 보기"
     },
     "steps": [
-      "EvoLink 문서에서 준비한 소재에 맞는 작업 방식을 고릅니다.",
-      "EvoLink MCP를 에이전트에 연결합니다. Seed Audio 1.5를 찾아 모델 접근 권한, 필수 입력, 예상 비용을 확인하도록 요청합니다.",
-      "짧은 대사나 클립으로 시작합니다. 화면에 맞춰야 할 소리에는 시간을 지정합니다."
+      "EvoLink Playground를 열고 입력 자료에 맞는 작업을 선택하세요.",
+      "첫 음성은 빠른 시작의 짧은 대사를 붙여 넣고 생성한 뒤 들어 보세요.",
+      "API나 MCP로 사용하려면 아래의 EvoLink 설정과 요청 예시를 따르세요."
     ],
     "intro": "EvoLink 문서와 MCP를 이용해 첫 작업을 준비합니다. 한 줄의 대사를 오디오 대본으로 발전시키는 방법과 더빙 또는 트랙 분리를 선택할 때를 소개합니다.",
     "overview": "Seed Audio 1.5는 대사, 환경음, 효과음, 음악을 한 장면에 담습니다. 보유한 소재와 필요한 결과에 맞춰 작업 방식을 고릅니다.",
@@ -757,7 +790,7 @@
       ]
     },
     "navigation_purposes": {
-      "quick": "EvoLink 튜토리얼로 짧은 프롬프트를 시험합니다.",
+      "quick": "짧은 대사를 시험하거나 API 요청을 보내세요.",
       "related": "EvoLink MCP 저장소를 확인합니다.",
       "ack": "출처를 확인하고 정정 사항을 알려 줍니다."
     },
@@ -783,7 +816,7 @@
         "대사, 효과음, 음악이 분리된 트랙"
       ]
     ],
-    "quick_start": "아래 예시로 시작해 보세요. EvoLink MCP로 연결된 에이전트에 권한과 비용을 먼저 확인하게 하고, 승인한 뒤 작업을 제출합니다. 에이전트에 작업을 추적해 결과를 돌려달라고 요청하세요.",
+    "quick_start": "EvoLink Playground에서 짧은 내레이션을 생성해 보세요. 아래 API 예시는 기존 믹스의 트랙을 분리합니다.",
     "prompt_intro": "필요한 제어 수준을 고르세요. 세 예시는 같은 녹음실 장면을 사용합니다.",
     "prompt_levels": [
       [
@@ -807,7 +840,9 @@
       "트랙 분리. 트랙 수와 각 트랙에 남겨야 할 소리를 적습니다."
     ],
     "fields": "각 사례에는 출처, 제작자, 적용 방법, 근거 유형과 날짜가 있습니다.",
-    "note": "실행 가능한 연동 워크플로와 이미 녹음된 공개 예시의 근거를 구분했습니다."
+    "note": "실행 가능한 연동 워크플로와 이미 녹음된 공개 예시의 근거를 구분했습니다.",
+    "api_input": "API 오디오 분리 예시입니다. `EVOLINK_API_KEY`를 설정하고 예시 URL을 내 WAV 또는 MP3 파일의 공개 HTTPS URL로 바꾸세요.",
+    "api_result": "응답의 작업 `id`를 `TASK_ID`에 입력하세요. 작업이 완료될 때까지 조회한 다음 `results`의 오디오 URL을 여세요."
   },
   "de": {
     "headings": {
@@ -847,12 +882,15 @@
       "prompt_tips": "Was der Prompt festlegt",
       "workflow": "Workflow",
       "material": "Eingabe",
-      "result": "Ergebnis"
+      "result": "Ergebnis",
+      "get_key": "API-Schlüssel abrufen",
+      "source_prompt": "Öffentlicher Prompt von Pippit",
+      "try": "Im Playground ausprobieren"
     },
     "steps": [
-      "Wähle in der EvoLink-Dokumentation den Workflow für dein Ausgangsmaterial.",
-      "Verbinde EvoLink MCP mit deinem Agenten. Lass ihn Seed Audio 1.5 suchen und Zugriff, Pflichtangaben und Kostenschätzung prüfen.",
-      "Beginne mit einem kurzen Satz oder Clip. Lege bei bildgenauem Ton fest, wann jedes Geräusch einsetzt."
+      "Öffne den EvoLink Playground und wähle den passenden Ablauf für dein Material.",
+      "Füge für den ersten Sprachtest den kurzen Satz aus dem Schnellstart ein. Erzeuge den Ton und höre ihn dir an.",
+      "Für API oder MCP findest du unten die EvoLink-Einrichtung und eine Beispielanfrage."
     ],
     "intro": "Bereite deine erste Aufgabe mit der EvoLink-Dokumentation und MCP vor. Die Beispiele zeigen, wie aus einer Zeile ein Tonskript wird und wann Synchronisation oder Spurtrennung passt.",
     "overview": "Seed Audio 1.5 verbindet Dialog, Atmosphäre, Effekte und Musik in einer Szene. Die Wahl des Workflows hängt von deinem Material und dem gewünschten Ergebnis ab.",
@@ -875,7 +913,7 @@
       ]
     },
     "navigation_purposes": {
-      "quick": "Teste einen kurzen Prompt mit EvoLinks Anleitung.",
+      "quick": "Teste einen Satz oder sende eine API-Anfrage.",
       "related": "Sieh dir das Repository zu EvoLink MCP an.",
       "ack": "Quellenangaben prüfen und Korrekturen melden."
     },
@@ -901,7 +939,7 @@
         "Separate Spuren für Dialog, Effekte und Musik"
       ]
     ],
-    "quick_start": "Beginne mit dem Beispiel unten. Lass den über EvoLink MCP verbundenen Agenten zuerst Zugriff und Kosten prüfen. Genehmige danach den Auftrag und lass dir das Ergebnis nach der Verarbeitung zurückgeben.",
+    "quick_start": "Teste den kurzen Sprechertext im EvoLink Playground. Das API-Beispiel unten trennt die Spuren einer vorhandenen Mischung.",
     "prompt_intro": "Wähle die Detailtiefe nach deinem Bedarf. Alle drei Beispiele spielen im selben Aufnahmestudio.",
     "prompt_levels": [
       [
@@ -925,7 +963,9 @@
       "Spurtrennung. Nenne die Spuranzahl und beschreibe den Inhalt jeder Spur."
     ],
     "fields": "Zu jedem Fall finden Sie Quelle, Urheber, Handlungshinweis, Belegart und Datum.",
-    "note": "Die Sammlung unterscheidet nachvollziehbare Integrationen und vorproduzierte Hörbeispiele."
+    "note": "Die Sammlung unterscheidet nachvollziehbare Integrationen und vorproduzierte Hörbeispiele.",
+    "api_input": "API-Beispiel für die Audiotrennung. Setze `EVOLINK_API_KEY` und ersetze die Beispiel-URL durch eine öffentliche HTTPS-URL zu deiner WAV- oder MP3-Datei.",
+    "api_result": "Übernimm die zurückgegebene Aufgaben-`id` in `TASK_ID`. Frage den Status bis zum Abschluss ab und öffne dann die Audio-URLs unter `results`."
   },
   "fr": {
     "headings": {
@@ -965,12 +1005,15 @@
       "prompt_tips": "Les éléments à préciser",
       "workflow": "Flux",
       "material": "Entrée",
-      "result": "Résultat"
+      "result": "Résultat",
+      "get_key": "Obtenir une clé API",
+      "source_prompt": "Prompt public de Pippit",
+      "try": "Essayer dans le Playground"
     },
     "steps": [
-      "Choisissez le flux adapté à votre contenu dans la documentation EvoLink.",
-      "Connectez EvoLink MCP à votre agent. Demandez-lui de rechercher Seed Audio 1.5 et de vérifier l’accès, les champs requis et le coût estimé.",
-      "Commencez par une réplique ou un extrait court. Si le son doit suivre l’image, indiquez les moments où il doit intervenir."
+      "Ouvrez le Playground d’EvoLink et choisissez le mode adapté à votre contenu.",
+      "Pour votre premier essai vocal, copiez la courte phrase du démarrage rapide, générez l’audio et écoutez le résultat.",
+      "Pour utiliser l’API ou MCP, suivez la configuration EvoLink et l’exemple de requête ci-dessous."
     ],
     "intro": "Préparez votre première tâche avec la documentation et le MCP d’EvoLink. Les exemples montrent comment développer une réplique en scénario sonore et quand choisir le doublage ou la séparation de pistes.",
     "overview": "Seed Audio 1.5 assemble dialogues, ambiance, bruitages et musique dans une même scène. Le choix du mode dépend de votre point de départ et du livrable attendu.",
@@ -993,7 +1036,7 @@
       ]
     },
     "navigation_purposes": {
-      "quick": "Essayez un prompt court avec le tutoriel EvoLink.",
+      "quick": "Essayez une phrase ou envoyez une requête API.",
       "related": "Consultez le dépôt EvoLink MCP.",
       "ack": "Consulter les crédits et signaler une correction."
     },
@@ -1019,7 +1062,7 @@
         "Des pistes distinctes pour les dialogues, les bruitages et la musique"
       ]
     ],
-    "quick_start": "Partez de l’exemple ci-dessous. Demandez à votre agent connecté via EvoLink MCP de vérifier l’accès et le coût avant de valider la tâche. Il peut suivre le traitement et vous remettre le résultat.",
+    "quick_start": "Essayez la courte narration dans le Playground d’EvoLink. L’exemple d’API ci-dessous sépare les pistes d’un mix existant.",
     "prompt_intro": "Choisissez le niveau de contrôle souhaité. Les trois exemples mettent en scène le même studio d’enregistrement.",
     "prompt_levels": [
       [
@@ -1043,7 +1086,9 @@
       "Séparation. Donnez le nombre de pistes et le contenu à isoler sur chacune."
     ],
     "fields": "Chaque cas indique la source, l’auteur, une action à reproduire, le type de preuve et la date.",
-    "note": "La collection distingue les intégrations documentées des extraits déjà produits à écouter."
+    "note": "La collection distingue les intégrations documentées des extraits déjà produits à écouter.",
+    "api_input": "Exemple de séparation audio par API. Définissez `EVOLINK_API_KEY` et remplacez l’URL d’exemple par l’URL HTTPS publique de votre WAV ou MP3.",
+    "api_result": "Copiez l’`id` renvoyé dans `TASK_ID`. Interrogez la tâche jusqu’à son achèvement, puis ouvrez les URL audio de `results`."
   },
   "tr": {
     "headings": {
@@ -1083,12 +1128,15 @@
       "prompt_tips": "Belirtilecek ses özellikleri",
       "workflow": "İş akışı",
       "material": "Girdi",
-      "result": "Çıktı"
+      "result": "Çıktı",
+      "get_key": "API anahtarı al",
+      "source_prompt": "Pippit’in herkese açık istemi",
+      "try": "Playground’da dene"
     },
     "steps": [
-      "EvoLink belgelerinden elindeki malzemeye uygun iş akışını seç.",
-      "EvoLink MCP’yi aracına bağla. Seed Audio 1.5’i bulup erişimi, zorunlu girdileri ve tahmini maliyeti kontrol etmesini iste.",
-      "Kısa bir replik veya kliple başla. Görüntüye uyması gereken seslerin zamanını belirt."
+      "EvoLink Playground’u aç ve girdine uygun iş akışını seç.",
+      "İlk ses denemesi için Hızlı Başlangıç’taki kısa repliği yapıştır, sesi oluştur ve sonucu dinle.",
+      "API veya MCP için aşağıdaki EvoLink kurulumunu ve istek örneğini kullan."
     ],
     "intro": "EvoLink belgeleri ve MCP ile ilk görevini hazırla. Örnekler bir repliğin nasıl ses senaryosuna dönüşeceğini ve dublaj ya da kanal ayırmanın ne zaman seçileceğini gösterir.",
     "overview": "Seed Audio 1.5 diyalog, ortam sesi, efekt ve müziği tek sahnede birleştirir. Girdine ve istediğin çıktıya göre modeli kullanma biçimini seç.",
@@ -1111,7 +1159,7 @@
       ]
     },
     "navigation_purposes": {
-      "quick": "EvoLink kılavuzuyla kısa bir istemi dene.",
+      "quick": "Kısa bir replik dene veya API isteği gönder.",
       "related": "EvoLink MCP deposunu incele.",
       "ack": "Kaynakları inceleyin ve düzeltmeleri bildirin."
     },
@@ -1137,7 +1185,7 @@
         "Ayrı diyalog, efekt ve müzik kanalları"
       ]
     ],
-    "quick_start": "Aşağıdaki örnekle başla. EvoLink MCP bağlı aracına, görevi onaylamadan önce erişimi ve maliyeti kontrol ettir. Görev gönderildikten sonra sonucu takip edip getirmesini iste.",
+    "quick_start": "Kısa anlatımı EvoLink Playground’da dene. Aşağıdaki API örneği mevcut bir miksin ses kanallarını ayırır.",
     "prompt_intro": "Gereken kontrol düzeyini seç. Üç örnek de aynı kayıt stüdyosunda geçiyor.",
     "prompt_levels": [
       [
@@ -1161,7 +1209,9 @@
       "Kanal ayırma. Kanal sayısını ve her kanalda kalacak sesleri tarif et."
     ],
     "fields": "Her vaka kaynak, yapımcı, uygulanabilir öneri, kanıt türü ve tarih içerir.",
-    "note": "Belgelenmiş entegrasyonlar ve önceden kaydedilmiş dinleme örnekleri ayrı kanıt türleridir."
+    "note": "Belgelenmiş entegrasyonlar ve önceden kaydedilmiş dinleme örnekleri ayrı kanıt türleridir.",
+    "api_input": "API ile ses ayırma örneği. `EVOLINK_API_KEY` değişkenini ayarla ve örnek URL’yi WAV veya MP3 dosyan için herkese açık bir HTTPS adresiyle değiştir.",
+    "api_result": "Dönen görev `id` değerini `TASK_ID` değişkenine yaz. Görev tamamlanana kadar durumu sorgula ve `results` içindeki ses bağlantılarını aç."
   },
   "ru": {
     "headings": {
@@ -1194,19 +1244,22 @@
       "landing": "Открыть обзор Seed Audio 1.5 на EvoLink",
       "archive_case": "Пример Seed Audio 1.0",
       "first_clip": "Узел Seed Audio 1.5 в режиме синтеза звука из текста",
-      "mcp": "Подключить EvoLink MCP",
+      "mcp": "Настроить EvoLink MCP",
       "prompts": "Как писать промпты",
       "tutorial": "Прочитать руководство EvoLink по первой задаче",
       "separation_guide": "Прочитать руководство по промптам для разделения дорожек",
       "prompt_tips": "Что указать в промпте",
       "workflow": "Сценарий",
       "material": "Входные данные",
-      "result": "Результат"
+      "result": "Результат",
+      "get_key": "Получить ключ API",
+      "source_prompt": "Публичный промпт Pippit",
+      "try": "Попробовать в Playground"
     },
     "steps": [
-      "Выберите в документации EvoLink сценарий под ваш исходный материал.",
-      "Подключите EvoLink MCP к агенту. Попросите его найти Seed Audio 1.5 и проверить доступ, обязательные поля и оценку стоимости.",
-      "Начните с короткой реплики или фрагмента. Если звук должен совпасть с кадром, задайте время его появления."
+      "Откройте EvoLink Playground и выберите режим по типу исходного материала.",
+      "Для первой генерации речи вставьте короткую фразу из раздела «Быстрый старт», создайте аудио и прослушайте результат.",
+      "Для работы через API или MCP используйте настройки EvoLink и пример запроса ниже."
     ],
     "intro": "Подготовьте первую задачу с документацией EvoLink и MCP. Примеры показывают, как превратить реплику в звуковой сценарий и когда выбрать дубляж или разделение дорожек.",
     "overview": "Seed Audio 1.5 собирает реплики, фон, звуковые эффекты и музыку в одной сцене. Выберите режим по исходным материалам и нужному результату.",
@@ -1229,7 +1282,7 @@
       ]
     },
     "navigation_purposes": {
-      "quick": "Проверьте короткий промпт по руководству EvoLink.",
+      "quick": "Попробуйте фразу или отправьте запрос к API.",
       "related": "Посмотрите репозиторий EvoLink MCP.",
       "ack": "Проверить авторство и сообщить об ошибках."
     },
@@ -1255,7 +1308,7 @@
         "Отдельные дорожки диалога, эффектов и музыки"
       ]
     ],
-    "quick_start": "Начните с примера ниже. Пусть подключённый через EvoLink MCP агент проверит доступ и оценку затрат до утверждения задачи. После отправки попросите его отследить обработку и вернуть результат.",
+    "quick_start": "Попробуйте короткую фразу в EvoLink Playground. В примере API ниже готовый микс разделяется на отдельные дорожки.",
     "prompt_intro": "Выберите нужную степень детализации. Действие всех трёх примеров происходит в одной студии звукозаписи.",
     "prompt_levels": [
       [
@@ -1279,6 +1332,8 @@
       "Разделение. Задайте число дорожек и перечислите, что должно остаться в каждой."
     ],
     "fields": "В каждом примере указаны источник, автор, практический приём, тип материала и дата.",
-    "note": "Материалы включают интеграции с описанием запуска и готовые образцы для прослушивания."
+    "note": "Материалы включают интеграции с описанием запуска и готовые образцы для прослушивания.",
+    "api_input": "Пример разделения дорожек через API. Задайте `EVOLINK_API_KEY` и замените адрес в примере на общедоступную HTTPS-ссылку на свой WAV или MP3.",
+    "api_result": "Скопируйте полученный `id` задачи в `TASK_ID`. Проверяйте состояние до завершения и откройте ссылки на аудио из `results`."
   }
 }

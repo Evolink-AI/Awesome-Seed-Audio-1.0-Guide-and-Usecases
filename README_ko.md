@@ -4,6 +4,8 @@
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](LICENSE)
 
+[![Playground에서 사용해 보기](https://img.shields.io/badge/Playground%EC%97%90%EC%84%9C%20%EC%82%AC%EC%9A%A9%ED%95%B4%20%EB%B3%B4%EA%B8%B0-3e64ff)](https://evolink.ai/seed-audio-1-5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=model_try#playground)
+
 [![English](https://img.shields.io/badge/English-111111)](README.md) [![Español](https://img.shields.io/badge/Espa%C3%B1ol-ffb703)](README_es.md) [![Português](https://img.shields.io/badge/Portugu%C3%AAs-2a9d8f)](README_pt.md) [![日本語](https://img.shields.io/badge/%E6%97%A5%E6%9C%AC%E8%AA%9E-52b788)](README_ja.md) [![한국어](https://img.shields.io/badge/%ED%95%9C%EA%B5%AD%EC%96%B4-4ea8de)](README_ko.md) [![Deutsch](https://img.shields.io/badge/Deutsch-f4a261)](README_de.md) [![Français](https://img.shields.io/badge/Fran%C3%A7ais-e76f51)](README_fr.md) [![Türkçe](https://img.shields.io/badge/T%C3%BCrk%C3%A7e-d62828)](README_tr.md) [![繁體中文](https://img.shields.io/badge/%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-8338ec)](README_zh-TW.md) [![简体中文](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-ef476f)](README_zh-CN.md) [![Русский](https://img.shields.io/badge/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-577590)](README_ru.md)
 
 </div>
@@ -12,16 +14,18 @@
 
 > **Seed Audio 1.5 사용 방법**
 >
-> 1. EvoLink 문서에서 준비한 소재에 맞는 작업 방식을 고릅니다.
-> 2. EvoLink MCP를 에이전트에 연결합니다. Seed Audio 1.5를 찾아 모델 접근 권한, 필수 입력, 예상 비용을 확인하도록 요청합니다.
-> 3. 짧은 대사나 클립으로 시작합니다. 화면에 맞춰야 할 소리에는 시간을 지정합니다.
+> 1. EvoLink Playground를 열고 입력 자료에 맞는 작업을 선택하세요.
+> 2. 첫 음성은 빠른 시작의 짧은 대사를 붙여 넣고 생성한 뒤 들어 보세요.
+> 3. API나 MCP로 사용하려면 아래의 EvoLink 설정과 요청 예시를 따르세요.
 >
-> [EvoLink 문서 열기](https://evolink.ai/docs/en/api-manual/audio-series/seed-audio-1.5/seed-audio-1.5?utm_source=github&utm_medium=readme&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=first_use_docs) · [EvoLink MCP 연결하기](https://evolink.ai/mcp?utm_source=github&utm_medium=readme&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=first_use_mcp)
+> [빠른 시작](#quick-start) · [API 키 받기](https://evolink.ai/dashboard/keys?utm_source=github&utm_medium=readme&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=first_use_key)
 
+<a id="introduction"></a>
 ## 🍌 소개
 
 EvoLink 문서와 MCP를 이용해 첫 작업을 준비합니다. 한 줄의 대사를 오디오 대본으로 발전시키는 방법과 더빙 또는 트랙 분리를 선택할 때를 소개합니다.
 
+<a id="overview"></a>
 ## 📊 개요
 
 Seed Audio 1.5는 대사, 환경음, 효과음, 음악을 한 장면에 담습니다. 보유한 소재와 필요한 결과에 맞춰 작업 방식을 고릅니다.
@@ -38,20 +42,49 @@ Seed Audio 1.5는 대사, 환경음, 효과음, 음악을 한 장면에 담습�
 > [!NOTE]
 > 실행 가능한 연동 워크플로와 이미 녹음된 공개 예시의 근거를 구분했습니다.
 
-[프롬프트 작성법](#how-to-write-prompts) · [EvoLink의 Seed Audio 1.5 소개 보기](https://evolink.ai/seed-audio-1-5?utm_source=github&utm_medium=readme&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=landing_overview)
+[프롬프트 작성법](#how-to-write-prompts) · [EvoLink Seed Audio 1.5 소개](https://evolink.ai/seed-audio-1-5?utm_source=github&utm_medium=readme&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=landing_overview)
 
 <a id="quick-start"></a>
 ## ⚡ 빠른 시작
 
-아래 예시로 시작해 보세요. EvoLink MCP로 연결된 에이전트에 권한과 비용을 먼저 확인하게 하고, 승인한 뒤 작업을 제출합니다. 에이전트에 작업을 추적해 결과를 돌려달라고 요청하세요.
+EvoLink Playground에서 짧은 내레이션을 생성해 보세요. 아래 API 예시는 기존 믹스의 트랙을 분리합니다.
 
-[EvoLink 첫 작업 튜토리얼 읽기](https://evolink.ai/blog/how-to-use-seed-audio-1-5?utm_source=github&utm_medium=quickstart&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=first_task_guide) · [Seed Audio 1.0 사례 21개 모두 보기](docs/seed-audio-1.0/README_ko.md)
+[Playground에서 사용해 보기](https://evolink.ai/seed-audio-1-5?utm_source=github&utm_medium=quickstart&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=quickstart_playground#playground) · [API 키 받기](https://evolink.ai/dashboard/keys?utm_source=github&utm_medium=quickstart&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=api_key)
 
 **이 프롬프트로 시작하기:**
 
 ```
 A warm English-speaking narrator says: "The rain has finally stopped." Read only that line, slowly and clearly, with no music.
 ```
+
+API 오디오 분리 예시입니다. `EVOLINK_API_KEY`를 설정하고 예시 URL을 내 WAV 또는 MP3 파일의 공개 HTTPS URL로 바꾸세요.
+
+```bash
+curl --fail-with-body --request POST https://api.evolink.ai/v1/audios/generations \
+  -H "Authorization: Bearer $EVOLINK_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{
+  "model": "seed-audio-1.5-audio-separation",
+  "audio_urls": [
+    "https://example.com/your-audio.wav"
+  ],
+  "prompt": "Separate the spoken voice, music, and other sounds. Keep all tracks time-aligned.",
+  "format": "wav",
+  "sample_rate": 44100
+}'
+```
+
+`POST https://api.evolink.ai/v1/audios/generations`
+
+응답의 작업 `id`를 `TASK_ID`에 입력하세요. 작업이 완료될 때까지 조회한 다음 `results`의 오디오 URL을 여세요.
+
+```bash
+TASK_ID='paste-task-id-here'
+curl --fail-with-body "https://api.evolink.ai/v1/tasks/$TASK_ID" \
+  -H "Authorization: Bearer $EVOLINK_API_KEY"
+```
+
+[EvoLink 문서 열기](https://evolink.ai/docs/en/api-manual/audio-series/seed-audio-1.5/seed-audio-1.5?utm_source=github&utm_medium=quickstart&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=quickstart_docs) · [EvoLink MCP 연결하기](https://evolink.ai/mcp?utm_source=github&utm_medium=quickstart&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=quickstart_mcp) · [EvoLink 첫 작업 튜토리얼 읽기](https://evolink.ai/blog/how-to-use-seed-audio-1-5?utm_source=github&utm_medium=quickstart&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=first_task_guide)
 
 <a id="how-to-write-prompts"></a>
 ## ✍️ 프롬프트 작성법
@@ -98,6 +131,8 @@ A chair scrapes between the lines. Keep the dialogue clear over the room tone.
 
 [트랙 분리 프롬프트 가이드 읽기](https://evolink.ai/blog/seed-audio-1-5-audio-separation-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=prompt_separation_guide)
 
+[소개](#introduction) · [개요](#overview) · [프롬프트 작성법](#how-to-write-prompts) · [장면 오디오 워크플로](#scene-audio) · [Seed Audio 1.0 사례](#seed-audio-1-0)
+
 ## 📑 목차
 
 | 사례 | 분류 | 보여주는 점 | 유형 |
@@ -129,7 +164,7 @@ A chair scrapes between the lines. Keep the dialogue clear over the room tone.
 
 | 섹션 | 목적 |
 |---|---|
-| [빠른 시작](#quick-start) | EvoLink 튜토리얼로 짧은 프롬프트를 시험합니다. |
+| [빠른 시작](#quick-start) | 짧은 대사를 시험하거나 API 요청을 보내세요. |
 | [관련 저장소](#related-repositories) | EvoLink MCP 저장소를 확인합니다. |
 | [감사의 말](#acknowledge) | 출처를 확인하고 정정 사항을 알려 줍니다. |
 
@@ -159,6 +194,12 @@ BytePlus 문서는 텍스트 생성과 참조 입력, 영상 번역, 스템 분�
 Pippit은 파도 소리를 전면에 둔 재생 가능한 예시와 프롬프트를 제공합니다.
 
 [![해안 장면 재생](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.5/posters/coast.png)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.5/outputs/coast.mp4)
+
+**Pippit 공개 프롬프트:**
+
+```
+Waves break against the rocks. Wind rises, then softens. Keep the sea in front of a restrained musical backdrop.
+```
 
 *확인 날짜입니다. 출처에 게시일이 표시되지 않습니다.*
 
@@ -431,4 +472,4 @@ Popcraft의 더빙 영상에는 음원 구성 표시가 있고, 광고는 여러
 
 [@gokayfem](https://x.com/gokayfem), [@gavinpurcell](https://x.com/gavinpurcell), [@EvoLinkAi](https://x.com/EvoLinkAi), [@tarumainfo](https://x.com/tarumainfo), [@TomLikesRobots](https://x.com/TomLikesRobots), [@JPAI_HEAVEN](https://x.com/JPAI_HEAVEN), [@higgsfield](https://x.com/higgsfield), [@genel_ai](https://x.com/genel_ai), [@deepwhitman](https://x.com/deepwhitman), [@tc50501](https://x.com/tc50501), [@mattworkman](https://x.com/mattworkman), [@aimikoda](https://x.com/aimikoda), [@akiyoshisan](https://x.com/akiyoshisan), [@fabianstelzer](https://x.com/fabianstelzer), [@emmanuel_2m](https://x.com/emmanuel_2m), [@maxescu](https://x.com/maxescu), [@Dani__oros](https://x.com/Dani__oros), [@takareinhard](https://x.com/takareinhard), [@WriterMcG](https://x.com/WriterMcG), [@tawleefai](https://x.com/tawleefai), [@byteplus-sa](https://github.com/byteplus-sa), [@Pippit](https://www.pippit.ai/), [@Popcraft](https://popcraft.ai/)
 
-*깨진 링크, 잘못된 출처 표기 또는 권리 문제는 다음에 알려 주세요 [GitHub Issues](https://github.com/Evolink-AI/Awesome-Seed-Audio-1.0-Guide-and-Usecases/issues/new/choose).*
+*깨진 링크, 잘못된 출처 표기 또는 권리 문제는 다음에 알려 주세요 [GitHub Issues](https://github.com/Evolink-AI/Awesome-Seed-Audio-1.5-Guide-and-Usecases/issues/new/choose).*

@@ -11,7 +11,16 @@ from pathlib import Path
 from urllib.parse import quote
 
 sys.dont_write_bytecode = True
-from build_seed_audio_1_5 import HISTORY, catalog_rows, load_data, render_archive, render_homepage
+from build_seed_audio_1_5 import (
+    HISTORY,
+    REPOSITORY_SLUG,
+    REPOSITORY_URL,
+    catalog_rows,
+    load_data,
+    render_archive,
+    render_curated_index,
+    render_homepage,
+)
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -23,8 +32,7 @@ VOICE_SOURCES = VOICE_DATA["voices"]
 VOICE_DOCS_URL = VOICE_DATA["metadata"]["source_doc_url"]
 CAMPAIGN = "awesome-seed-audio-1.0-usecases"
 MODEL_DETAIL_BASE = "https://evolink.ai/seed-audio-1-0"
-REPOSITORY_URL = "https://github.com/Evolink-AI/Awesome-Seed-Audio-1.0-Guide-and-Usecases"
-PAGES_PLAYER_BASE = "https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player"
+PAGES_PLAYER_BASE = f"https://evolink-ai.github.io/{REPOSITORY_SLUG}/docs/player"
 def utm_url(base_url: str, medium: str, content: str) -> str:
     separator = "&" if "?" in base_url else "?"
     return f"{base_url}{separator}utm_source=github&utm_medium={medium}&utm_campaign={CAMPAIGN}&utm_content={content}"
@@ -920,6 +928,7 @@ def main() -> int:
     fields = ("number", "title", "takeaway", "category", "source_url", "author", "author_url", "type", "date", "model_version")
     index = {"cases": [{field: case[field] for field in fields} for case in catalog]}
     (ROOT / "data/usecase-catalog.json").write_text(json.dumps(index, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    (ROOT / "data/usecase-catalog.md").write_text(render_curated_index(catalog), encoding="utf-8")
     for key, loc in LOCALES.items():
         path = ROOT / loc["file"]
         copy = current_copy[key]

@@ -7,13 +7,28 @@ from collections import Counter
 from datetime import date
 from pathlib import Path
 from urllib.parse import urlsplit
+import os
 import re
 import struct
 import sys
 
 sys.dont_write_bytecode = True
-from build_readmes import DATA, LOCALES, ROOT, badge, build_player_page, build_readme, homepage_cases
-from build_seed_audio_1_5 import CASE_ANCHOR, CURRENT_ALIAS, HISTORY, catalog_rows, load_data, render_archive, render_homepage
+from build_readmes import DATA, LOCALES, PAGES_PLAYER_BASE, ROOT, badge, build_player_page, build_readme, homepage_cases
+from build_seed_audio_1_5 import (
+    CASE_ANCHOR,
+    CURRENT_ALIAS,
+    EVOLINK_API,
+    EVOLINK_KEYS,
+    EVOLINK_PLAYGROUND,
+    HISTORY,
+    REPOSITORY_URL,
+    catalog_rows,
+    load_data,
+    render_archive,
+    render_curated_index,
+    render_homepage,
+    tracked_url,
+)
 
 
 COMMUNITY_FILES = (
@@ -76,18 +91,57 @@ def check_case_data(current: list[dict], historical: list[dict], errors: list[st
     for case in current:
         for asset in case["source_media"]:
             fields = ("image_url",) if asset["type"] == "image" else ("poster_url", "playback_url")
+            if "source_sha256" in asset and not re.fullmatch(r"[0-9a-f]{64}", asset["source_sha256"]):
+                errors.append(f"Seed Audio 1.5 case {case['number']} has an invalid source media checksum")
+            if "source_poster_url" in asset and urlsplit(asset["source_poster_url"]).scheme != "https":
+                errors.append(f"Seed Audio 1.5 case {case['number']} has an invalid publisher poster URL")
             if any(".r2.dev/github-repo-media/" not in asset.get(key, "") for key in fields):
                 errors.append(f"Seed Audio 1.5 case {case['number']} has an unconfigured media asset")
 
 
+def check_navigation(filename: str, homepage: str, archive: str, historical: list[dict], errors: list[str]) -> None:
+    anchors = set(re.findall(r'^<a id="([^"]+)"></a>', homepage, re.MULTILINE))
+    links = set(re.findall(r'\]\(#([^()]+)\)', homepage))
+    shortcut_targets = {"introduction", "overview", "quick-start", "how-to-write-prompts", "scene-audio", "seed-audio-1-0"}
+    if links - anchors or not shortcut_targets <= links:
+        errors.append(f"{filename} contains missing or unresolved guide or case links")
+
+    header = homepage.split("</div>", 1)[0]
+    playground = tracked_url(EVOLINK_PLAYGROUND, "badge", "model_try")
+    if not (0 <= header.find("](LICENSE)") < header.find(playground) < header.find("](README_es.md)")):
+        errors.append(f"{filename} must show the Playground badge between License and language badges")
+
+    quick_start = homepage.partition('<a id="quick-start"></a>')[2].partition('<a id="how-to-write-prompts"></a>')[0]
+    required = (
+        tracked_url(EVOLINK_PLAYGROUND, "quickstart", "quickstart_playground"),
+        tracked_url(EVOLINK_KEYS, "quickstart", "api_key"),
+        f"--request POST {EVOLINK_API}/v1/audios/generations",
+        f"{EVOLINK_API}/v1/tasks/$TASK_ID",
+    )
+    if not all(target in quick_start for target in required):
+        errors.append(f"{filename} is missing the Playground, key or API task flow")
+
+    expected_players = Counter(
+        f"{PAGES_PLAYER_BASE}/case-{case['number']:02d}.html"
+        for case in historical if case["media"]["type"] == "video"
+    )
+    actual_players = Counter(re.findall(r'https://[^/\s]+\.github\.io/[^\s)]+/docs/player/case-\d+\.html', archive))
+    if actual_players != expected_players:
+        errors.append(f"{filename} archive player links must use the current Pages site exactly once per video")
+
+
 def main() -> int:
     errors: list[str] = []
+    repository = os.environ.get("GITHUB_REPOSITORY", "")
+    if repository.lower().startswith("evolink-ai/") and repository.lower() != REPOSITORY_URL.removeprefix("https://github.com/").lower():
+        errors.append("GitHub's repository name differs from the generated GitHub and Pages routes")
     historical = DATA["cases"]
     current = load_data("use-cases-1.5.json")["cases"]
     localized = load_data("seed-audio-1.5-locales.json")
     config = load_data("usecase-update-config.json")
     catalog = catalog_rows(current, historical)
     check_case_data(current, historical, errors)
+    check_generated(ROOT / "data/usecase-catalog.md", render_curated_index(catalog), errors)
     indexed_cases = load_data(config["structured_data"]["path"].removeprefix("data/"))["cases"]
     index_fields = ("number", "title", "takeaway", "category", "source_url", "author", "author_url", "type", "date", "model_version")
     if indexed_cases != [{field: case[field] for field in index_fields} for case in catalog]:
@@ -125,6 +179,7 @@ def main() -> int:
             render_archive(build_readme(locale), filename, copy["headings"]["quick"]),
             errors,
         )
+        check_navigation(filename, root, archive, historical, errors)
         headings = re.findall(r"^## (.+)$", root, re.MULTILINE)
         section_order = (("🍌", "intro"), ("📊", "overview"), ("⚡", "quick"), ("✍️", "prompts"), ("📑", "menu"))
         expected = [f"{icon} {copy['headings'][key]}" for icon, key in section_order]

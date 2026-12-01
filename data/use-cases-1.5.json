@@ -40,9 +40,13 @@
           "url": "https://p16-seeyou-useast5.capcutcdn-us.com/tos-useast5-i-2zwwjm3azk-tx/c13196fe2d6e48f38ff14acc609e0ad8~tplv-2zwwjm3azk-image.image",
           "type": "video",
           "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.5/posters/coast.png",
-          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.5/outputs/coast.mp4"
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.5/outputs/coast.mp4",
+          "source_mime_type": "video/mp4",
+          "source_poster_url": "https://p16-seeyou-useast5.capcutcdn-us.com/tos-useast5-i-2zwwjm3azk-tx/eaff298dcee048eaa00de4251d20754b~tplv-2zwwjm3azk-compress:q75.image",
+          "source_sha256": "4764a73f26ef1cdd7694df742c89b8abac55e2e4a519160d1abf3802e6bc7908"
         }
-      ]
+      ],
+      "prompt": "Waves break against the rocks. Wind rises, then softens. Keep the sea in front of a restrained musical backdrop."
     },
     {
       "number": 3,
