@@ -4,6 +4,8 @@
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](LICENSE)
 
+[![Попробовать в Playground](https://img.shields.io/badge/%D0%9F%D0%BE%D0%BF%D1%80%D0%BE%D0%B1%D0%BE%D0%B2%D0%B0%D1%82%D1%8C%20%D0%B2%20Playground-3e64ff)](https://evolink.ai/seed-audio-1-5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=model_try#playground)
+
 [![English](https://img.shields.io/badge/English-111111)](README.md) [![Español](https://img.shields.io/badge/Espa%C3%B1ol-ffb703)](README_es.md) [![Português](https://img.shields.io/badge/Portugu%C3%AAs-2a9d8f)](README_pt.md) [![日本語](https://img.shields.io/badge/%E6%97%A5%E6%9C%AC%E8%AA%9E-52b788)](README_ja.md) [![한국어](https://img.shields.io/badge/%ED%95%9C%EA%B5%AD%EC%96%B4-4ea8de)](README_ko.md) [![Deutsch](https://img.shields.io/badge/Deutsch-f4a261)](README_de.md) [![Français](https://img.shields.io/badge/Fran%C3%A7ais-e76f51)](README_fr.md) [![Türkçe](https://img.shields.io/badge/T%C3%BCrk%C3%A7e-d62828)](README_tr.md) [![繁體中文](https://img.shields.io/badge/%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-8338ec)](README_zh-TW.md) [![简体中文](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-ef476f)](README_zh-CN.md) [![Русский](https://img.shields.io/badge/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-577590)](README_ru.md)
 
 </div>
@@ -12,16 +14,18 @@
 
 > **Как пользоваться Seed Audio 1.5**
 >
-> 1. Выберите в документации EvoLink сценарий под ваш исходный материал.
-> 2. Подключите EvoLink MCP к агенту. Попросите его найти Seed Audio 1.5 и проверить доступ, обязательные поля и оценку стоимости.
-> 3. Начните с короткой реплики или фрагмента. Если звук должен совпасть с кадром, задайте время его появления.
+> 1. Откройте EvoLink Playground и выберите режим по типу исходного материала.
+> 2. Для первой генерации речи вставьте короткую фразу из раздела «Быстрый старт», создайте аудио и прослушайте результат.
+> 3. Для работы через API или MCP используйте настройки EvoLink и пример запроса ниже.
 >
-> [Открыть документацию EvoLink](https://evolink.ai/docs/en/api-manual/audio-series/seed-audio-1.5/seed-audio-1.5?utm_source=github&utm_medium=readme&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=first_use_docs) · [Подключить EvoLink MCP](https://evolink.ai/mcp?utm_source=github&utm_medium=readme&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=first_use_mcp)
+> [Быстрый старт](#quick-start) · [Получить ключ API](https://evolink.ai/dashboard/keys?utm_source=github&utm_medium=readme&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=first_use_key)
 
+<a id="introduction"></a>
 ## 🍌 Введение
 
 Подготовьте первую задачу с документацией EvoLink и MCP. Примеры показывают, как превратить реплику в звуковой сценарий и когда выбрать дубляж или разделение дорожек.
 
+<a id="overview"></a>
 ## 📊 Обзор
 
 Seed Audio 1.5 собирает реплики, фон, звуковые эффекты и музыку в одной сцене. Выберите режим по исходным материалам и нужному результату.
@@ -43,15 +47,44 @@ Seed Audio 1.5 собирает реплики, фон, звуковые эфф�
 <a id="quick-start"></a>
 ## ⚡ Быстрый старт
 
-Начните с примера ниже. Пусть подключённый через EvoLink MCP агент проверит доступ и оценку затрат до утверждения задачи. После отправки попросите его отследить обработку и вернуть результат.
+Попробуйте короткую фразу в EvoLink Playground. В примере API ниже готовый микс разделяется на отдельные дорожки.
 
-[Прочитать руководство EvoLink по первой задаче](https://evolink.ai/blog/how-to-use-seed-audio-1-5?utm_source=github&utm_medium=quickstart&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=first_task_guide) · [Посмотреть все 21 пример Seed Audio 1.0](docs/seed-audio-1.0/README_ru.md)
+[Попробовать в Playground](https://evolink.ai/seed-audio-1-5?utm_source=github&utm_medium=quickstart&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=quickstart_playground#playground) · [Получить ключ API](https://evolink.ai/dashboard/keys?utm_source=github&utm_medium=quickstart&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=api_key)
 
 **Скопировать стартовый запрос:**
 
 ```
 A warm English-speaking narrator says: "The rain has finally stopped." Read only that line, slowly and clearly, with no music.
 ```
+
+Пример разделения дорожек через API. Задайте `EVOLINK_API_KEY` и замените адрес в примере на общедоступную HTTPS-ссылку на свой WAV или MP3.
+
+```bash
+curl --fail-with-body --request POST https://api.evolink.ai/v1/audios/generations \
+  -H "Authorization: Bearer $EVOLINK_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{
+  "model": "seed-audio-1.5-audio-separation",
+  "audio_urls": [
+    "https://example.com/your-audio.wav"
+  ],
+  "prompt": "Separate the spoken voice, music, and other sounds. Keep all tracks time-aligned.",
+  "format": "wav",
+  "sample_rate": 44100
+}'
+```
+
+`POST https://api.evolink.ai/v1/audios/generations`
+
+Скопируйте полученный `id` задачи в `TASK_ID`. Проверяйте состояние до завершения и откройте ссылки на аудио из `results`.
+
+```bash
+TASK_ID='paste-task-id-here'
+curl --fail-with-body "https://api.evolink.ai/v1/tasks/$TASK_ID" \
+  -H "Authorization: Bearer $EVOLINK_API_KEY"
+```
+
+[Открыть документацию EvoLink](https://evolink.ai/docs/en/api-manual/audio-series/seed-audio-1.5/seed-audio-1.5?utm_source=github&utm_medium=quickstart&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=quickstart_docs) · [Настроить EvoLink MCP](https://evolink.ai/mcp?utm_source=github&utm_medium=quickstart&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=quickstart_mcp) · [Прочитать руководство EvoLink по первой задаче](https://evolink.ai/blog/how-to-use-seed-audio-1-5?utm_source=github&utm_medium=quickstart&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=first_task_guide)
 
 <a id="how-to-write-prompts"></a>
 ## ✍️ Как писать промпты
@@ -98,6 +131,8 @@ A chair scrapes between the lines. Keep the dialogue clear over the room tone.
 
 [Прочитать руководство по промптам для разделения дорожек](https://evolink.ai/blog/seed-audio-1-5-audio-separation-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=prompt_separation_guide)
 
+[Введение](#introduction) · [Обзор](#overview) · [Как писать промпты](#how-to-write-prompts) · [Создание звука для сцен](#scene-audio) · [Примеры Seed Audio 1.0](#seed-audio-1-0)
+
 ## 📑 Содержание
 
 | Пример | Категория | Что показывает пример | Тип |
@@ -129,7 +164,7 @@ A chair scrapes between the lines. Keep the dialogue clear over the room tone.
 
 | Раздел | Назначение |
 |---|---|
-| [Быстрый старт](#quick-start) | Проверьте короткий промпт по руководству EvoLink. |
+| [Быстрый старт](#quick-start) | Попробуйте фразу или отправьте запрос к API. |
 | [Связанные репозитории](#related-repositories) | Посмотрите репозиторий EvoLink MCP. |
 | [Благодарности](#acknowledge) | Проверить авторство и сообщить об ошибках. |
 
@@ -159,6 +194,12 @@ BytePlus описывает генерацию из текста и перекл
 Pippit публикует пример для прослушивания и запрос, выводящий волны на передний план.
 
 [![Воспроизвести сцену на побережье](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.5/posters/coast.png)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.5/outputs/coast.mp4)
+
+**Публичный промпт Pippit:**
+
+```
+Waves break against the rocks. Wind rises, then softens. Keep the sea in front of a restrained musical backdrop.
+```
 
 *Дата просмотра. Дата публикации в источнике не указана.*
 
@@ -431,4 +472,4 @@ Popcraft показывает ролик с подписями звуковых 
 
 [@gokayfem](https://x.com/gokayfem), [@gavinpurcell](https://x.com/gavinpurcell), [@EvoLinkAi](https://x.com/EvoLinkAi), [@tarumainfo](https://x.com/tarumainfo), [@TomLikesRobots](https://x.com/TomLikesRobots), [@JPAI_HEAVEN](https://x.com/JPAI_HEAVEN), [@higgsfield](https://x.com/higgsfield), [@genel_ai](https://x.com/genel_ai), [@deepwhitman](https://x.com/deepwhitman), [@tc50501](https://x.com/tc50501), [@mattworkman](https://x.com/mattworkman), [@aimikoda](https://x.com/aimikoda), [@akiyoshisan](https://x.com/akiyoshisan), [@fabianstelzer](https://x.com/fabianstelzer), [@emmanuel_2m](https://x.com/emmanuel_2m), [@maxescu](https://x.com/maxescu), [@Dani__oros](https://x.com/Dani__oros), [@takareinhard](https://x.com/takareinhard), [@WriterMcG](https://x.com/WriterMcG), [@tawleefai](https://x.com/tawleefai), [@byteplus-sa](https://github.com/byteplus-sa), [@Pippit](https://www.pippit.ai/), [@Popcraft](https://popcraft.ai/)
 
-*Сообщить о битых ссылках, ошибках в авторстве или вопросах прав можно через [GitHub Issues](https://github.com/Evolink-AI/Awesome-Seed-Audio-1.0-Guide-and-Usecases/issues/new/choose).*
+*Сообщить о битых ссылках, ошибках в авторстве или вопросах прав можно через [GitHub Issues](https://github.com/Evolink-AI/Awesome-Seed-Audio-1.5-Guide-and-Usecases/issues/new/choose).*

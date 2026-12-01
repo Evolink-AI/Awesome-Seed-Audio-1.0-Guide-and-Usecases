@@ -4,6 +4,8 @@
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](LICENSE)
 
+[![在 Playground 試用](https://img.shields.io/badge/%E5%9C%A8%20Playground%20%E8%A9%A6%E7%94%A8-3e64ff)](https://evolink.ai/seed-audio-1-5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=model_try#playground)
+
 [![English](https://img.shields.io/badge/English-111111)](README.md) [![Español](https://img.shields.io/badge/Espa%C3%B1ol-ffb703)](README_es.md) [![Português](https://img.shields.io/badge/Portugu%C3%AAs-2a9d8f)](README_pt.md) [![日本語](https://img.shields.io/badge/%E6%97%A5%E6%9C%AC%E8%AA%9E-52b788)](README_ja.md) [![한국어](https://img.shields.io/badge/%ED%95%9C%EA%B5%AD%EC%96%B4-4ea8de)](README_ko.md) [![Deutsch](https://img.shields.io/badge/Deutsch-f4a261)](README_de.md) [![Français](https://img.shields.io/badge/Fran%C3%A7ais-e76f51)](README_fr.md) [![Türkçe](https://img.shields.io/badge/T%C3%BCrk%C3%A7e-d62828)](README_tr.md) [![繁體中文](https://img.shields.io/badge/%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-8338ec)](README_zh-TW.md) [![简体中文](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-ef476f)](README_zh-CN.md) [![Русский](https://img.shields.io/badge/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-577590)](README_ru.md)
 
 </div>
@@ -12,16 +14,18 @@
 
 > **如何實際使用**
 >
-> 1. 先看 EvoLink 文件，依手邊的劇本、影片或混音選擇工作流程。
-> 2. 將 EvoLink MCP 接到 Agent，請它搜尋 Seed Audio 1.5 並核對帳戶權限、必要欄位和預估費用。
-> 3. 從一句台詞或一支短片開始。需要配合畫面時，為每個聲音標示起訖時間。
+> 1. 開啟 EvoLink Playground，依手上的素材選擇工作流程。
+> 2. 第一次生成語音時，貼上快速開始中的短句，生成後試聽。
+> 3. 使用 API 或 MCP 時，依下方 EvoLink 設定及請求範例操作。
 >
-> [開啟 EvoLink 文件](https://evolink.ai/docs/en/api-manual/audio-series/seed-audio-1.5/seed-audio-1.5?utm_source=github&utm_medium=readme&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=first_use_docs) · [連接 EvoLink MCP](https://evolink.ai/mcp?utm_source=github&utm_medium=readme&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=first_use_mcp)
+> [快速開始](#quick-start) · [取得 API 金鑰](https://evolink.ai/dashboard/keys?utm_source=github&utm_medium=readme&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=first_use_key)
 
+<a id="introduction"></a>
 ## 🍌 簡介
 
 用 EvoLink 文件和 MCP 準備第一個任務。下方示範如何把一句台詞寫成聲音腳本，以及何時改用翻譯配音或音訊分軌。
 
+<a id="overview"></a>
 ## 📊 概覽
 
 Seed Audio 1.5 能在同一場景中安排對白、環境聲、音效和配樂。按照素材與所需成品選擇模式。
@@ -43,15 +47,44 @@ Seed Audio 1.5 能在同一場景中安排對白、環境聲、音效和配樂�
 <a id="quick-start"></a>
 ## ⚡ 快速開始
 
-先從下方例句開始。請透過 EvoLink MCP 連線的 Agent 確認權限和費用，核准後提交，再請它追蹤任務並傳回結果。
+先在 EvoLink Playground 試一段短旁白。下方 API 範例示範如何將現有混音拆成多條音軌。
 
-[閱讀 EvoLink 第一次操作教學](https://evolink.ai/blog/how-to-use-seed-audio-1-5?utm_source=github&utm_medium=quickstart&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=first_task_guide) · [查看 Seed Audio 1.0 的全部 21 個案例](docs/seed-audio-1.0/README_zh-TW.md)
+[在 Playground 試用](https://evolink.ai/seed-audio-1-5?utm_source=github&utm_medium=quickstart&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=quickstart_playground#playground) · [取得 API 金鑰](https://evolink.ai/dashboard/keys?utm_source=github&utm_medium=quickstart&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=api_key)
 
 **可以先複製這段提示詞:**
 
 ```
 A warm English-speaking narrator says: "The rain has finally stopped." Read only that line, slowly and clearly, with no music.
 ```
+
+音軌分離 API 範例。設定 `EVOLINK_API_KEY`，並把範例網址換成可公開下載的 WAV 或 MP3 HTTPS 網址。
+
+```bash
+curl --fail-with-body --request POST https://api.evolink.ai/v1/audios/generations \
+  -H "Authorization: Bearer $EVOLINK_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{
+  "model": "seed-audio-1.5-audio-separation",
+  "audio_urls": [
+    "https://example.com/your-audio.wav"
+  ],
+  "prompt": "Separate the spoken voice, music, and other sounds. Keep all tracks time-aligned.",
+  "format": "wav",
+  "sample_rate": 44100
+}'
+```
+
+`POST https://api.evolink.ai/v1/audios/generations`
+
+將回傳的任務 `id` 填入 `TASK_ID`。查詢直到任務完成，再開啟 `results` 內的音檔網址。
+
+```bash
+TASK_ID='paste-task-id-here'
+curl --fail-with-body "https://api.evolink.ai/v1/tasks/$TASK_ID" \
+  -H "Authorization: Bearer $EVOLINK_API_KEY"
+```
+
+[開啟 EvoLink 文件](https://evolink.ai/docs/en/api-manual/audio-series/seed-audio-1.5/seed-audio-1.5?utm_source=github&utm_medium=quickstart&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=quickstart_docs) · [連接 EvoLink MCP](https://evolink.ai/mcp?utm_source=github&utm_medium=quickstart&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=quickstart_mcp) · [閱讀 EvoLink 第一次操作教學](https://evolink.ai/blog/how-to-use-seed-audio-1-5?utm_source=github&utm_medium=quickstart&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=first_task_guide)
 
 <a id="how-to-write-prompts"></a>
 ## ✍️ 如何撰寫提示詞
@@ -98,6 +131,8 @@ A chair scrapes between the lines. Keep the dialogue clear over the room tone.
 
 [查看分軌提示詞指南](https://evolink.ai/blog/seed-audio-1-5-audio-separation-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=prompt_separation_guide)
 
+[簡介](#introduction) · [概覽](#overview) · [如何撰寫提示詞](#how-to-write-prompts) · [場景音訊工作流程](#scene-audio) · [Seed Audio 1.0 案例](#seed-audio-1-0)
+
 ## 📑 目錄
 
 | 案例 | 分類 | 展示重點 | 類型 |
@@ -129,7 +164,7 @@ A chair scrapes between the lines. Keep the dialogue clear over the room tone.
 
 | 章節 | 用途 |
 |---|---|
-| [快速開始](#quick-start) | 用 EvoLink 教學測試一條短提示詞。 |
+| [快速開始](#quick-start) | 試用一段台詞，或送出 API 請求。 |
 | [相關儲存庫](#related-repositories) | 查看 EvoLink MCP 專案。 |
 | [致謝](#acknowledge) | 查看署名並回報需要更正的問題。 |
 
@@ -159,6 +194,12 @@ BytePlus 示範如何以文字生成音訊，也說明參考輸入、影片翻�
 Pippit 提供可播放的海岸範例及提示詞，將海浪留在前景，讓配樂輕輕襯托。
 
 [![播放海岸場景](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.5/posters/coast.png)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.5/outputs/coast.mp4)
+
+**Pippit 公開提示詞:**
+
+```
+Waves break against the rocks. Wind rises, then softens. Keep the sea in front of a restrained musical backdrop.
+```
 
 *此日期為查閱日期，來源未標註發布日期。*
 
@@ -431,4 +472,4 @@ Popcraft 展示兩段成品。配音影片標註聲音層，廣告呈現多個�
 
 [@gokayfem](https://x.com/gokayfem), [@gavinpurcell](https://x.com/gavinpurcell), [@EvoLinkAi](https://x.com/EvoLinkAi), [@tarumainfo](https://x.com/tarumainfo), [@TomLikesRobots](https://x.com/TomLikesRobots), [@JPAI_HEAVEN](https://x.com/JPAI_HEAVEN), [@higgsfield](https://x.com/higgsfield), [@genel_ai](https://x.com/genel_ai), [@deepwhitman](https://x.com/deepwhitman), [@tc50501](https://x.com/tc50501), [@mattworkman](https://x.com/mattworkman), [@aimikoda](https://x.com/aimikoda), [@akiyoshisan](https://x.com/akiyoshisan), [@fabianstelzer](https://x.com/fabianstelzer), [@emmanuel_2m](https://x.com/emmanuel_2m), [@maxescu](https://x.com/maxescu), [@Dani__oros](https://x.com/Dani__oros), [@takareinhard](https://x.com/takareinhard), [@WriterMcG](https://x.com/WriterMcG), [@tawleefai](https://x.com/tawleefai), [@byteplus-sa](https://github.com/byteplus-sa), [@Pippit](https://www.pippit.ai/), [@Popcraft](https://popcraft.ai/)
 
-*若發現連結失效、署名有誤或權利問題，請回報至 [GitHub Issues](https://github.com/Evolink-AI/Awesome-Seed-Audio-1.0-Guide-and-Usecases/issues/new/choose).*
+*若發現連結失效、署名有誤或權利問題，請回報至 [GitHub Issues](https://github.com/Evolink-AI/Awesome-Seed-Audio-1.5-Guide-and-Usecases/issues/new/choose).*

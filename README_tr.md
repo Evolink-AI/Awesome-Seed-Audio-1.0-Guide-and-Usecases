@@ -4,6 +4,8 @@
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](LICENSE)
 
+[![Playground’da dene](https://img.shields.io/badge/Playground%E2%80%99da%20dene-3e64ff)](https://evolink.ai/seed-audio-1-5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=model_try#playground)
+
 [![English](https://img.shields.io/badge/English-111111)](README.md) [![Español](https://img.shields.io/badge/Espa%C3%B1ol-ffb703)](README_es.md) [![Português](https://img.shields.io/badge/Portugu%C3%AAs-2a9d8f)](README_pt.md) [![日本語](https://img.shields.io/badge/%E6%97%A5%E6%9C%AC%E8%AA%9E-52b788)](README_ja.md) [![한국어](https://img.shields.io/badge/%ED%95%9C%EA%B5%AD%EC%96%B4-4ea8de)](README_ko.md) [![Deutsch](https://img.shields.io/badge/Deutsch-f4a261)](README_de.md) [![Français](https://img.shields.io/badge/Fran%C3%A7ais-e76f51)](README_fr.md) [![Türkçe](https://img.shields.io/badge/T%C3%BCrk%C3%A7e-d62828)](README_tr.md) [![繁體中文](https://img.shields.io/badge/%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-8338ec)](README_zh-TW.md) [![简体中文](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-ef476f)](README_zh-CN.md) [![Русский](https://img.shields.io/badge/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-577590)](README_ru.md)
 
 </div>
@@ -12,16 +14,18 @@
 
 > **Seed Audio 1.5 nasıl kullanılır**
 >
-> 1. EvoLink belgelerinden elindeki malzemeye uygun iş akışını seç.
-> 2. EvoLink MCP’yi aracına bağla. Seed Audio 1.5’i bulup erişimi, zorunlu girdileri ve tahmini maliyeti kontrol etmesini iste.
-> 3. Kısa bir replik veya kliple başla. Görüntüye uyması gereken seslerin zamanını belirt.
+> 1. EvoLink Playground’u aç ve girdine uygun iş akışını seç.
+> 2. İlk ses denemesi için Hızlı Başlangıç’taki kısa repliği yapıştır, sesi oluştur ve sonucu dinle.
+> 3. API veya MCP için aşağıdaki EvoLink kurulumunu ve istek örneğini kullan.
 >
-> [EvoLink belgelerini aç](https://evolink.ai/docs/en/api-manual/audio-series/seed-audio-1.5/seed-audio-1.5?utm_source=github&utm_medium=readme&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=first_use_docs) · [EvoLink MCP’yi bağla](https://evolink.ai/mcp?utm_source=github&utm_medium=readme&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=first_use_mcp)
+> [Hızlı başlangıç](#quick-start) · [API anahtarı al](https://evolink.ai/dashboard/keys?utm_source=github&utm_medium=readme&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=first_use_key)
 
+<a id="introduction"></a>
 ## 🍌 Giriş
 
 EvoLink belgeleri ve MCP ile ilk görevini hazırla. Örnekler bir repliğin nasıl ses senaryosuna dönüşeceğini ve dublaj ya da kanal ayırmanın ne zaman seçileceğini gösterir.
 
+<a id="overview"></a>
 ## 📊 Genel bakış
 
 Seed Audio 1.5 diyalog, ortam sesi, efekt ve müziği tek sahnede birleştirir. Girdine ve istediğin çıktıya göre modeli kullanma biçimini seç.
@@ -43,15 +47,44 @@ Seed Audio 1.5 diyalog, ortam sesi, efekt ve müziği tek sahnede birleştirir. 
 <a id="quick-start"></a>
 ## ⚡ Hızlı başlangıç
 
-Aşağıdaki örnekle başla. EvoLink MCP bağlı aracına, görevi onaylamadan önce erişimi ve maliyeti kontrol ettir. Görev gönderildikten sonra sonucu takip edip getirmesini iste.
+Kısa anlatımı EvoLink Playground’da dene. Aşağıdaki API örneği mevcut bir miksin ses kanallarını ayırır.
 
-[EvoLink ilk görev kılavuzunu oku](https://evolink.ai/blog/how-to-use-seed-audio-1-5?utm_source=github&utm_medium=quickstart&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=first_task_guide) · [Seed Audio 1.0 için 21 vakanın tümünü gör](docs/seed-audio-1.0/README_tr.md)
+[Playground’da dene](https://evolink.ai/seed-audio-1-5?utm_source=github&utm_medium=quickstart&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=quickstart_playground#playground) · [API anahtarı al](https://evolink.ai/dashboard/keys?utm_source=github&utm_medium=quickstart&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=api_key)
 
 **Başlangıç için bu istemi kopyalayın:**
 
 ```
 A warm English-speaking narrator says: "The rain has finally stopped." Read only that line, slowly and clearly, with no music.
 ```
+
+API ile ses ayırma örneği. `EVOLINK_API_KEY` değişkenini ayarla ve örnek URL’yi WAV veya MP3 dosyan için herkese açık bir HTTPS adresiyle değiştir.
+
+```bash
+curl --fail-with-body --request POST https://api.evolink.ai/v1/audios/generations \
+  -H "Authorization: Bearer $EVOLINK_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{
+  "model": "seed-audio-1.5-audio-separation",
+  "audio_urls": [
+    "https://example.com/your-audio.wav"
+  ],
+  "prompt": "Separate the spoken voice, music, and other sounds. Keep all tracks time-aligned.",
+  "format": "wav",
+  "sample_rate": 44100
+}'
+```
+
+`POST https://api.evolink.ai/v1/audios/generations`
+
+Dönen görev `id` değerini `TASK_ID` değişkenine yaz. Görev tamamlanana kadar durumu sorgula ve `results` içindeki ses bağlantılarını aç.
+
+```bash
+TASK_ID='paste-task-id-here'
+curl --fail-with-body "https://api.evolink.ai/v1/tasks/$TASK_ID" \
+  -H "Authorization: Bearer $EVOLINK_API_KEY"
+```
+
+[EvoLink belgelerini aç](https://evolink.ai/docs/en/api-manual/audio-series/seed-audio-1.5/seed-audio-1.5?utm_source=github&utm_medium=quickstart&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=quickstart_docs) · [EvoLink MCP’yi bağla](https://evolink.ai/mcp?utm_source=github&utm_medium=quickstart&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=quickstart_mcp) · [EvoLink ilk görev kılavuzunu oku](https://evolink.ai/blog/how-to-use-seed-audio-1-5?utm_source=github&utm_medium=quickstart&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=first_task_guide)
 
 <a id="how-to-write-prompts"></a>
 ## ✍️ İstem yazma rehberi
@@ -98,6 +131,8 @@ Ses girişlerini ve geçişleri [başlangıç:bitiş] aralığıyla işaretle. G
 
 [Kanal ayırma istemi kılavuzunu oku](https://evolink.ai/blog/seed-audio-1-5-audio-separation-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-seed-audio-1-5-usecases&utm_content=prompt_separation_guide)
 
+[Giriş](#introduction) · [Genel bakış](#overview) · [İstem yazma rehberi](#how-to-write-prompts) · [Sahne sesi iş akışları](#scene-audio) · [Seed Audio 1.0 Örnekleri](#seed-audio-1-0)
+
 ## 📑 İçindekiler
 
 | Örnek | Kategori | Neyi gösterir | Tür |
@@ -129,7 +164,7 @@ Ses girişlerini ve geçişleri [başlangıç:bitiş] aralığıyla işaretle. G
 
 | Bölüm | Amaç |
 |---|---|
-| [Hızlı başlangıç](#quick-start) | EvoLink kılavuzuyla kısa bir istemi dene. |
+| [Hızlı başlangıç](#quick-start) | Kısa bir replik dene veya API isteği gönder. |
 | [İlgili depolar](#related-repositories) | EvoLink MCP deposunu incele. |
 | [Teşekkür](#acknowledge) | Kaynakları inceleyin ve düzeltmeleri bildirin. |
 
@@ -159,6 +194,12 @@ Tür: Integration | Tarih: 2026-11-26
 Pippit, dalgaları öne çıkaran dinlenebilir bir sahne ve ona ait talimatı paylaşıyor.
 
 [![Kıyı sahnesini oynat](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.5/posters/coast.png)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.5/outputs/coast.mp4)
+
+**Pippit’in herkese açık istemi:**
+
+```
+Waves break against the rocks. Wind rises, then softens. Keep the sea in front of a restrained musical backdrop.
+```
 
 *İnceleme tarihi. Kaynak, yayın tarihini belirtmiyor.*
 
@@ -431,4 +472,4 @@ Tür: Limit | Tarih: 2026-07-21
 
 [@gokayfem](https://x.com/gokayfem), [@gavinpurcell](https://x.com/gavinpurcell), [@EvoLinkAi](https://x.com/EvoLinkAi), [@tarumainfo](https://x.com/tarumainfo), [@TomLikesRobots](https://x.com/TomLikesRobots), [@JPAI_HEAVEN](https://x.com/JPAI_HEAVEN), [@higgsfield](https://x.com/higgsfield), [@genel_ai](https://x.com/genel_ai), [@deepwhitman](https://x.com/deepwhitman), [@tc50501](https://x.com/tc50501), [@mattworkman](https://x.com/mattworkman), [@aimikoda](https://x.com/aimikoda), [@akiyoshisan](https://x.com/akiyoshisan), [@fabianstelzer](https://x.com/fabianstelzer), [@emmanuel_2m](https://x.com/emmanuel_2m), [@maxescu](https://x.com/maxescu), [@Dani__oros](https://x.com/Dani__oros), [@takareinhard](https://x.com/takareinhard), [@WriterMcG](https://x.com/WriterMcG), [@tawleefai](https://x.com/tawleefai), [@byteplus-sa](https://github.com/byteplus-sa), [@Pippit](https://www.pippit.ai/), [@Popcraft](https://popcraft.ai/)
 
-*Çalışmayan bağlantıları, yanlış atıfları ve hak sorunlarını şuradan bildirin [GitHub Issues](https://github.com/Evolink-AI/Awesome-Seed-Audio-1.0-Guide-and-Usecases/issues/new/choose).*
+*Çalışmayan bağlantıları, yanlış atıfları ve hak sorunlarını şuradan bildirin [GitHub Issues](https://github.com/Evolink-AI/Awesome-Seed-Audio-1.5-Guide-and-Usecases/issues/new/choose).*

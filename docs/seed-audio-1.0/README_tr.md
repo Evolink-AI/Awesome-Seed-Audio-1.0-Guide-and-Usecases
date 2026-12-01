@@ -80,7 +80,7 @@ Bu Türkçe README kaynak bağlantılarını, atıfları ve ankrajları korur; k
 
 [![Vaka 1 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-01-frame.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-01.mp4)
 
-[Video oynatma sayfasını aç](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-01.html)
+[Video oynatma sayfasını aç](https://evolink-ai.github.io/Awesome-Seed-Audio-1.5-Guide-and-Usecases/docs/player/case-01.html)
 
 Tür: Tutorial | Tarih: 2026-06-26
 
@@ -98,7 +98,7 @@ Tür: Tutorial | Tarih: 2026-06-26
 
 [![Vaka 2 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-02-frame.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-02.mp4)
 
-[Video oynatma sayfasını aç](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-02.html)
+[Video oynatma sayfasını aç](https://evolink-ai.github.io/Awesome-Seed-Audio-1.5-Guide-and-Usecases/docs/player/case-02.html)
 
 Tür: Evaluation | Tarih: 2026-06-25
 
@@ -116,7 +116,7 @@ Tür: Evaluation | Tarih: 2026-06-25
 
 [![Vaka 3 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-03-frame.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-03.mp4)
 
-[Video oynatma sayfasını aç](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-03.html)
+[Video oynatma sayfasını aç](https://evolink-ai.github.io/Awesome-Seed-Audio-1.5-Guide-and-Usecases/docs/player/case-03.html)
 
 Tür: Tutorial | Tarih: 2026-06-27
 
@@ -134,7 +134,7 @@ Tür: Tutorial | Tarih: 2026-06-27
 
 [![Vaka 4 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-04-frame.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-04.mp4)
 
-[Video oynatma sayfasını aç](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-04.html)
+[Video oynatma sayfasını aç](https://evolink-ai.github.io/Awesome-Seed-Audio-1.5-Guide-and-Usecases/docs/player/case-04.html)
 
 Tür: Tutorial | Tarih: 2026-06-28
 
@@ -152,7 +152,7 @@ Tür: Tutorial | Tarih: 2026-06-28
 
 [![Vaka 5 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-05-frame.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-05.mp4)
 
-[Video oynatma sayfasını aç](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-05.html)
+[Video oynatma sayfasını aç](https://evolink-ai.github.io/Awesome-Seed-Audio-1.5-Guide-and-Usecases/docs/player/case-05.html)
 
 Tür: Demo | Tarih: 2026-06-27
 
@@ -170,7 +170,7 @@ Tür: Demo | Tarih: 2026-06-27
 
 [![Vaka 6 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-06-frame.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-06.mp4)
 
-[Video oynatma sayfasını aç](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-06.html)
+[Video oynatma sayfasını aç](https://evolink-ai.github.io/Awesome-Seed-Audio-1.5-Guide-and-Usecases/docs/player/case-06.html)
 
 Tür: Tutorial | Tarih: 2026-06-27
 
@@ -188,7 +188,7 @@ Tür: Tutorial | Tarih: 2026-06-27
 
 [![Vaka 7 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-07-frame.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-07.mp4)
 
-[Video oynatma sayfasını aç](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-07.html)
+[Video oynatma sayfasını aç](https://evolink-ai.github.io/Awesome-Seed-Audio-1.5-Guide-and-Usecases/docs/player/case-07.html)
 
 Tür: Integration | Tarih: 2026-06-27
 
@@ -206,7 +206,7 @@ Tür: Integration | Tarih: 2026-06-27
 
 [![Vaka 8 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-08-frame.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-08.mp4)
 
-[Video oynatma sayfasını aç](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-08.html)
+[Video oynatma sayfasını aç](https://evolink-ai.github.io/Awesome-Seed-Audio-1.5-Guide-and-Usecases/docs/player/case-08.html)
 
 Tür: Evaluation | Tarih: 2026-06-26
 
@@ -224,7 +224,7 @@ Tür: Evaluation | Tarih: 2026-06-26
 
 [![Vaka 9 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-09-frame.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-09.mp4)
 
-[Video oynatma sayfasını aç](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-09.html)
+[Video oynatma sayfasını aç](https://evolink-ai.github.io/Awesome-Seed-Audio-1.5-Guide-and-Usecases/docs/player/case-09.html)
 
 Tür: Demo | Tarih: 2026-06-29
 
@@ -258,7 +258,7 @@ Tür: Evaluation | Tarih: 2026-06-26
 
 [![Vaka 11 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-11-frame.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-11.mp4)
 
-[Video oynatma sayfasını aç](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-11.html)
+[Video oynatma sayfasını aç](https://evolink-ai.github.io/Awesome-Seed-Audio-1.5-Guide-and-Usecases/docs/player/case-11.html)
 
 Tür: Evaluation | Tarih: 2026-06-25
 
@@ -292,7 +292,7 @@ Tür: Tutorial | Tarih: 2026-07-12
 
 [![Vaka 13 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-13-frame.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-13-timing-fixed.mp4)
 
-[Video oynatma sayfasını aç](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-13.html)
+[Video oynatma sayfasını aç](https://evolink-ai.github.io/Awesome-Seed-Audio-1.5-Guide-and-Usecases/docs/player/case-13.html)
 
 Tür: Evaluation | Tarih: 2026-07-13
 
@@ -310,7 +310,7 @@ Tür: Evaluation | Tarih: 2026-07-13
 
 [![Vaka 14 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-14-frame.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-14.mp4)
 
-[Video oynatma sayfasını aç](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-14.html)
+[Video oynatma sayfasını aç](https://evolink-ai.github.io/Awesome-Seed-Audio-1.5-Guide-and-Usecases/docs/player/case-14.html)
 
 Tür: Tutorial | Tarih: 2026-07-16
 
@@ -328,7 +328,7 @@ Tür: Tutorial | Tarih: 2026-07-16
 
 [![Vaka 15 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-15-frame.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-15.mp4)
 
-[Video oynatma sayfasını aç](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-15.html)
+[Video oynatma sayfasını aç](https://evolink-ai.github.io/Awesome-Seed-Audio-1.5-Guide-and-Usecases/docs/player/case-15.html)
 
 Tür: Evaluation | Tarih: 2026-07-14
 
@@ -362,7 +362,7 @@ Tür: Integration | Tarih: 2026-07-17
 
 [![Vaka 17 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-17-frame.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-17.mp4)
 
-[Video oynatma sayfasını aç](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-17.html)
+[Video oynatma sayfasını aç](https://evolink-ai.github.io/Awesome-Seed-Audio-1.5-Guide-and-Usecases/docs/player/case-17.html)
 
 Tür: Tutorial | Tarih: 2026-07-17
 
@@ -380,7 +380,7 @@ Tür: Tutorial | Tarih: 2026-07-17
 
 [![Vaka 18 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-18-frame.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-18.mp4)
 
-[Video oynatma sayfasını aç](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-18.html)
+[Video oynatma sayfasını aç](https://evolink-ai.github.io/Awesome-Seed-Audio-1.5-Guide-and-Usecases/docs/player/case-18.html)
 
 Tür: Demo | Tarih: 2026-07-16
 
@@ -398,7 +398,7 @@ Tür: Demo | Tarih: 2026-07-16
 
 [![Vaka 19 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-19-frame.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-19.mp4)
 
-[Video oynatma sayfasını aç](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-19.html)
+[Video oynatma sayfasını aç](https://evolink-ai.github.io/Awesome-Seed-Audio-1.5-Guide-and-Usecases/docs/player/case-19.html)
 
 Tür: Evaluation | Tarih: 2026-07-20
 
@@ -416,7 +416,7 @@ Tür: Evaluation | Tarih: 2026-07-20
 
 [![Vaka 20 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-20-frame.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-20.mp4)
 
-[Video oynatma sayfasını aç](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-20.html)
+[Video oynatma sayfasını aç](https://evolink-ai.github.io/Awesome-Seed-Audio-1.5-Guide-and-Usecases/docs/player/case-20.html)
 
 Tür: Tutorial | Tarih: 2026-07-20
 
@@ -434,7 +434,7 @@ Tür: Tutorial | Tarih: 2026-07-20
 
 [![Vaka 21 video preview](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/posters/case-21-frame.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/Awesome-Seed-Audio-1.0-Guide-and-Usecases/assets/model-media/seed-audio-1.0/videos/case-21.mp4)
 
-[Video oynatma sayfasını aç](https://evolink-ai.github.io/Awesome-Seed-Audio-1.0-Guide-and-Usecases/docs/player/case-21.html)
+[Video oynatma sayfasını aç](https://evolink-ai.github.io/Awesome-Seed-Audio-1.5-Guide-and-Usecases/docs/player/case-21.html)
 
 Tür: Limit | Tarih: 2026-07-21
 

@@ -5,13 +5,18 @@ from __future__ import annotations
 import json
 import re
 from pathlib import Path
-from urllib.parse import urlencode
+from urllib.parse import urlencode, urlsplit, urlunsplit
 
 
 ROOT = Path(__file__).resolve().parents[1]
 EVOLINK_LANDING = "https://evolink.ai/seed-audio-1-5"
 EVOLINK_DOCS = "https://evolink.ai/docs/en/api-manual/audio-series/seed-audio-1.5"
 EVOLINK_MCP = "https://evolink.ai/mcp"
+EVOLINK_PLAYGROUND = EVOLINK_LANDING + "#playground"
+EVOLINK_KEYS = "https://evolink.ai/dashboard/keys"
+EVOLINK_API = "https://api.evolink.ai"
+REPOSITORY_SLUG = "Awesome-Seed-Audio-1.5-Guide-and-Usecases"
+REPOSITORY_URL = f"https://github.com/Evolink-AI/{REPOSITORY_SLUG}"
 EVOLINK_PROMPT_GUIDE = "https://evolink.ai/blog/how-to-use-seed-audio-1-5"
 EVOLINK_SEPARATION_GUIDE = "https://evolink.ai/blog/seed-audio-1-5-audio-separation-prompts"
 CAMPAIGN = "awesome-seed-audio-1-5-usecases"
@@ -43,7 +48,9 @@ def tracked_url(url: str, medium: str, content: str) -> str:
         "utm_campaign": CAMPAIGN,
         "utm_content": content,
     })
-    return f"{url}?{params}"
+    target = urlsplit(url)
+    query = "&".join(filter(None, (target.query, params)))
+    return urlunsplit(target._replace(query=query))
 
 
 def catalog_rows(current: list[dict], history: list[dict]) -> list[dict]:
@@ -57,6 +64,60 @@ def catalog_rows(current: list[dict], history: list[dict]) -> list[dict]:
     ]
 
 
+def render_curated_index(cases: list[dict]) -> str:
+    lines = [
+        "# Seed Audio use cases",
+        "",
+        f"{sum(case['model_version'] == '1.5' for case in cases)} Seed Audio 1.5 cases and "
+        f"{sum(case['model_version'] == '1.0' for case in cases)} Seed Audio 1.0 cases.",
+        "",
+        "| Case | Version | Takeaway | Type | Date | Source |",
+        "|---|---|---|---|---|---|",
+    ]
+    for case in cases:
+        page = "../README.md" if case["model_version"] == "1.5" else "../docs/seed-audio-1.0/README.md"
+        takeaway = case["takeaway"].replace("|", "&#124;").replace("\n", " ")
+        title = case["title"].replace("|", "&#124;")
+        lines.append(
+            f"| [{title}]({page}#case-{case['number']}) | {case['model_version']} | "
+            f"{takeaway} | {case['type']} | {case['date']} | "
+            f"[@{case['author']}]({case['source_url']}) |"
+        )
+    return "\n".join(lines) + "\n"
+
+
+def api_quick_start(copy: dict) -> list[str]:
+    body = json.dumps({
+        "model": WORKFLOWS["separation"],
+        "audio_urls": ["https://example.com/your-audio.wav"],
+        "prompt": "Separate the spoken voice, music, and other sounds. Keep all tracks time-aligned.",
+        "format": "wav",
+        "sample_rate": 44100,
+    }, indent=2)
+    continuation = " " + chr(92)
+    headers = '-H "Authorization: Bearer $EVOLINK_API_KEY"'
+    return [
+        copy["api_input"],
+        "",
+        "```bash",
+        f"curl --fail-with-body --request POST {EVOLINK_API}/v1/audios/generations" + continuation,
+        f"  {headers}" + continuation,
+        '  -H "Content-Type: application/json"' + continuation,
+        f"  -d '{body}'",
+        "```",
+        "",
+        f"`POST {EVOLINK_API}/v1/audios/generations`",
+        "",
+        copy["api_result"],
+        "",
+        "```bash",
+        "TASK_ID='paste-task-id-here'",
+        f'curl --fail-with-body "{EVOLINK_API}/v1/tasks/$TASK_ID"' + continuation,
+        f"  {headers}",
+        "```",
+    ]
+
+
 def render_homepage(locale: str, locales: dict, badge, cases: list[dict], copy: dict, banner: str) -> str:
     headings = copy["headings"]
     edition = locales[locale]["file"]
@@ -67,6 +128,13 @@ def render_homepage(locale: str, locales: dict, badge, cases: list[dict], copy: 
         ("related-repositories", headings["related"], copy["navigation_purposes"]["related"]),
         ("acknowledge", headings["ack"], copy["navigation_purposes"]["ack"]),
     ]
+    section_shortcuts = (
+        ("introduction", "intro"),
+        ("overview", "overview"),
+        ("how-to-write-prompts", "prompts"),
+        ("scene-audio", "workflows"),
+        ("seed-audio-1-0", "history_section"),
+    )
     current_count = sum(case["model_version"] == "1.5" for case in cases)
     lines = [
         '<div align="center">',
@@ -74,6 +142,8 @@ def render_homepage(locale: str, locales: dict, badge, cases: list[dict], copy: 
         f'<a href="{tracked_url(EVOLINK_LANDING, "banner", "readme_banner").replace("&", "&amp;")}"><img src="{banner}" alt="Seed Audio 1.5" width="760"></a>',
         "",
         "[![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](LICENSE)",
+        "",
+        badge(headings["try"], "3e64ff", tracked_url(EVOLINK_PLAYGROUND, "badge", "model_try")),
         "",
         navigation,
         "",
@@ -85,12 +155,14 @@ def render_homepage(locale: str, locales: dict, badge, cases: list[dict], copy: 
         ">",
         *(f"> {number}. {step}" for number, step in enumerate(copy["steps"], 1)),
         ">",
-        f"> [{headings['docs']}]({tracked_url(EVOLINK_DOCS + '/' + WORKFLOWS['scene'], 'readme', 'first_use_docs')}) · [{headings['mcp']}]({tracked_url(EVOLINK_MCP, 'readme', 'first_use_mcp')})",
+        f"> [{headings['quick']}](#quick-start) · [{headings['get_key']}]({tracked_url(EVOLINK_KEYS, 'readme', 'first_use_key')})",
         "",
+        '<a id="introduction"></a>',
         f"## 🍌 {headings['intro']}",
         "",
         copy["intro"],
         "",
+        '<a id="overview"></a>',
         f"## 📊 {headings['overview']}",
         "",
         copy["overview"],
@@ -114,13 +186,19 @@ def render_homepage(locale: str, locales: dict, badge, cases: list[dict], copy: 
         "",
         copy["quick_start"],
         "",
-        f"[{headings['tutorial']}]({tracked_url(EVOLINK_PROMPT_GUIDE, 'quickstart', 'first_task_guide')}) · [{headings['history']}]({HISTORY}/{edition})",
+        f"[{headings['try']}]({tracked_url(EVOLINK_PLAYGROUND, 'quickstart', 'quickstart_playground')}) · [{headings['get_key']}]({tracked_url(EVOLINK_KEYS, 'quickstart', 'api_key')})",
         "",
         f"**{headings['sample']}:**",
         "",
         "```",
         STARTER_PROMPT,
         "```",
+        "",
+        *api_quick_start(copy),
+        "",
+        f"[{headings['docs']}]({tracked_url(EVOLINK_DOCS + '/' + WORKFLOWS['scene'], 'quickstart', 'quickstart_docs')}) · "
+        f"[{headings['mcp']}]({tracked_url(EVOLINK_MCP, 'quickstart', 'quickstart_mcp')}) · "
+        f"[{headings['tutorial']}]({tracked_url(EVOLINK_PROMPT_GUIDE, 'quickstart', 'first_task_guide')})",
         "",
         '<a id="how-to-write-prompts"></a>',
         f"## ✍️ {headings['prompts']}",
@@ -136,6 +214,8 @@ def render_homepage(locale: str, locales: dict, badge, cases: list[dict], copy: 
         *(f"- {tip}" for tip in copy["prompt_tips"]),
         "",
         f"[{headings['separation_guide']}]({tracked_url(EVOLINK_SEPARATION_GUIDE, 'readme', 'prompt_separation_guide')})",
+        "",
+        " · ".join(f"[{headings[label]}](#{target})" for target, label in section_shortcuts),
         "",
         f"## 📑 {headings['menu']}",
         "",
@@ -172,6 +252,8 @@ def render_homepage(locale: str, locales: dict, badge, cases: list[dict], copy: 
                     label = headings[item["label"]]
                     media = f"![{label}]({item['image_url']})" if item["type"] == "image" else f"[![{label}]({item['poster_url']})]({item['playback_url']})"
                     lines.extend([media, ""])
+                if case.get("prompt"):
+                    lines.extend([f"**{headings['source_prompt']}:**", "", "```", case["prompt"], "```", ""])
                 if case["date_basis"] == "observed":
                     lines.extend([f"*{headings['observed']}*", ""])
             else:
@@ -197,7 +279,7 @@ def render_homepage(locale: str, locales: dict, badge, cases: list[dict], copy: 
         "",
         ", ".join(f"[@{author}]({url})" for url, author in credits.items()),
         "",
-        f"*{copy['corrections']} [GitHub Issues](https://github.com/Evolink-AI/Awesome-Seed-Audio-1.0-Guide-and-Usecases/issues/new/choose).*",
+        f"*{copy['corrections']} [GitHub Issues]({REPOSITORY_URL}/issues/new/choose).*",
         "",
     ])
     return "\n".join(lines)
